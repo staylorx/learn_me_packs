@@ -2,7 +2,7 @@
 
 ## What the deck is
 
-A graduate-level concept deck for the **foundations of quantum mechanics**: 254
+A graduate-level concept deck for the **foundations of quantum mechanics**: 306
 one-fact cards grouped into eight topic scopes, in the learn_me `DeckDocument`
 interchange format. It covers wave–particle duality, the time-dependent and
 time-independent Schrödinger equations, one-dimensional potential wells, and the
@@ -47,20 +47,23 @@ references:
   `normalization`, `completeness`, `operators`, `hilbert`.
 - **License:** `CC0-1.0` (facts, in original wording).
 
-## Revision — concept, then maths, then drills (2026-12-09)
+## Revision — concept, then maths, then drills, then connectors (2026-12-09)
 
-The first cut stated formulas in ASCII (`hbar`, `psi`, `E_n`). The second revision
-put every formula on its own card in proper Unicode notation and added a
+The first cut stated formulas in ASCII (`hbar`, `psi`, `E_n`). The second put
+every formula on its own card in proper Unicode notation and added a
 recognise-the-equation card per formula. The third added numerical **drill**
-cards (a computed value per topic) plus four constant cards. Card ids are the
-file's `id` (the engine matches on it), so a re-import refreshes the facts of the
-existing cards in place and adds the new ones — no duplicates.
+cards (a computed value per topic) plus four constant cards. The fourth filled
+structural gaps — the **postulates** (state, observables, measurement,
+dynamics), commutator algebra, adjoint/variance rules, parity, the harmonic
+oscillator, the probability continuity equation, kets/bras and the position
+basis — and added **connector** cards that weave several facts into one answer.
+Card ids are the file's `id` (the engine matches on it), so a re-import refreshes
+the facts of the existing cards in place and adds the new ones — no duplicates.
 
 ## Verification
 
 Imported end-to-end through the engine's own `JsonDeckParser` into a scratch
-store: all 254 cards imported with no issues; each of the eight scopes reads
-independently (`--scope`); and the update path was measured twice — importing the
-162-card file, then the 219-card file, then this one reuses every existing card
-(facts refreshed in place) and adds only the new ones, ending at 254 with no
-duplicated cards.
+store: all 306 cards imported with no issues; each of the eight scopes reads
+independently (`--scope`); and the update path was measured at every revision —
+importing each earlier file in turn reuses every existing card (facts refreshed
+in place) and adds only the new ones, ending at 306 with no duplicated cards.

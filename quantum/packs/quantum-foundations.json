@@ -1402,6 +1402,370 @@
       "scope": "orthogonality"
     },
     {
+      "id": "quantum-foundations-postulate-state",
+      "front": "State the quantum-mechanical postulate for the state of a system.",
+      "back": "A system's state is described by a normalised vector (a ray) |ψ⟩ in a complex Hilbert space H.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-postulate-observables",
+      "front": "State the postulate for observables.",
+      "back": "Every observable is represented by a Hermitian (self-adjoint) linear operator Â on H; its possible measured values are its eigenvalues.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-postulate-measurement",
+      "front": "State the measurement (Born) postulate.",
+      "back": "Measuring observable Â in state |ψ⟩ yields eigenvalue aₙ with probability |⟨n|ψ⟩|², and the state collapses to the corresponding eigenstate |n⟩.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-postulate-dynamics",
+      "front": "State the dynamical postulate.",
+      "back": "The state evolves by the Schrödinger equation iħ·∂ₜ|ψ⟩ = Ĥ|ψ⟩; equivalently |ψ(t)⟩ = Û(t)|ψ(0)⟩ with Û = e^(−iĤt/ħ), which is unitary.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-postulate-collapse",
+      "front": "What happens to a state immediately after a measurement of Â yields aₙ?",
+      "back": "It collapses to the corresponding eigenstate |n⟩ (the projection/collapse postulate).",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-postulate-probability-subset",
+      "front": "What is the probability that a measurement of Â yields a value in a set S?",
+      "back": "Σ_{n in S} |⟨n|ψ⟩|² — the Born probabilities summed over the subset S.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-postulate-expectation",
+      "front": "From the measurement postulate, write ⟨Â⟩ when |ψ⟩ is expanded in Â's eigenstates.",
+      "back": "⟨Â⟩ = Σₙ aₙ·|cₙ|² = Σₙ aₙ·|⟨n|ψ⟩|² — each eigenvalue weighted by its Born probability.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-commutator-identities",
+      "front": "State the basic commutator identities.",
+      "back": "[Â,B̂] = −[B̂,Â]; [Â,Â] = 0; [Â,B̂+Ĉ] = [Â,B̂]+[Â,Ĉ]; [Â,B̂Ĉ] = [Â,B̂]Ĉ + B̂[Â,Ĉ].",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-adjoint-of-product",
+      "front": "What is the adjoint of a product of operators?",
+      "back": "(ÂB̂)† = B̂†Â† — the adjoints reverse the order. Since x̂ and p̂ are Hermitian, x̂† = x̂ and p̂† = p̂.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-variance",
+      "front": "Define the variance (ΔA)² of an observable.",
+      "back": "(ΔA)² = ⟨Â²⟩ − ⟨Â⟩², so ΔA = √(⟨Â²⟩ − ⟨Â⟩²) is the standard deviation in a measurement of A.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-hermitian-expectation-real",
+      "front": "Why is ⟨Â⟩ real for a Hermitian observable?",
+      "back": "Â† = Â gives ⟨Â⟩ = ⟨ψ|Â|ψ⟩ = ⟨Âψ|ψ⟩ = ⟨ψ|Â|ψ⟩*, so the expectation value equals its own conjugate — it is real.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-commuting-shared-eigenbasis",
+      "front": "If [Â,B̂] = 0 for two Hermitian operators, what follows?",
+      "back": "They share a complete orthonormal eigenbasis and can be measured simultaneously (they are simultaneously diagonalizable).",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-unitary-preserves-inner-product",
+      "front": "What does a unitary operator preserve?",
+      "back": "Inner products: ⟨Ûψ|Ûφ⟩ = ⟨ψ|φ⟩ — hence norms, and therefore probabilities.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-heisenberg-picture",
+      "front": "State the Heisenberg-picture equation for an operator's time evolution.",
+      "back": "dÂ/dt = (i/ħ)·[Ĥ,Â] + ∂Â/∂t — operators carry the time dependence while the state stays fixed.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-csco",
+      "front": "What is a complete set of commuting observables (CSCO)?",
+      "back": "A maximal set of mutually commuting Hermitian operators whose joint eigenvalues label every state uniquely.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-continuity-equation",
+      "front": "Write the probability continuity equation in one dimension.",
+      "back": "∂P/∂t + ∂j/∂x = 0, with P = |ψ|² and the probability current j = (ħ/2mi)(ψ*·∂ₓψ − ψ·∂ₓψ*) = (ħ/m)·Im(ψ*∂ₓψ).",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-oscillator-energies",
+      "front": "Give the harmonic-oscillator energy levels.",
+      "back": "Eₙ = (n + ½)·ħω, n = 0,1,2,… — equally spaced, with zero-point energy ½ħω.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-oscillator-ground-state",
+      "front": "Give the harmonic-oscillator ground state and its energy.",
+      "back": "ψ₀(x) ∝ e^(−mωx²/(2ħ)), with E₀ = ½ħω — a Gaussian, and the minimum-uncertainty state.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-superposition-oscillation",
+      "front": "How does a superposition of two energy eigenstates evolve, and at what frequency does an observable oscillate?",
+      "back": "|Ψ|² and observables oscillate at the Bohr frequency (E₂ − E₁)/ħ; such a state is not stationary.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-parity-operator",
+      "front": "Define the parity operator and state when it commutes with Ĥ.",
+      "back": "P̂ψ(x) = ψ(−x); [P̂,Ĥ] = 0 whenever V(−x) = V(x), so parity is then a good quantum number.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-parity-of-eigenstates",
+      "front": "For a well symmetric about x = 0, what parity do the eigenstates have?",
+      "back": "Each eigenstate can be chosen even or odd: ψₙ(−x) = ±ψₙ(x); the ground state is even, and the parity alternates with n.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-centred-well-solutions",
+      "front": "Give the eigenfunctions of the infinite well on [−L/2, L/2].",
+      "back": "ψₙ ∝ cos(nπx/L) for the even (odd-n) states and sin(nπx/L) for the odd (even-n) states, with the same Eₙ = n²π²ħ²/(2mL²).",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-energy-width-scaling",
+      "front": "How does the ground-state energy of a well scale with its width?",
+      "back": "E₁ ∝ 1/L² — halving the width quadruples E₁. This 1/L² scaling is why confinement raises the energy.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-wavefunction-regularity",
+      "front": "What regularity conditions must a physical wavefunction satisfy?",
+      "back": "Single-valued, finite, continuous (with continuous dψ/dx where V is finite), and square-integrable (normalisable).",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-wavefunction-dimensions",
+      "front": "What are the dimensions of the wavefunction in one and three dimensions?",
+      "back": "1-D: [length]^(−1/2); 3-D: [length]^(−3/2) — set by ∫|ψ|² dᵛx being dimensionless.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-probability-interval",
+      "front": "Write the probability of finding the particle in the interval [a,b].",
+      "back": "P(a ≤ x ≤ b) = ∫ₐᵇ |ψ(x)|² dx.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-probability-density-vs-probability",
+      "front": "Distinguish a probability density from a probability.",
+      "back": "A density is per unit length (dimension [length]^(−1)); integrating it over a region gives a dimensionless probability.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-ket-definition",
+      "front": "What is a ket |ψ⟩?",
+      "back": "A vector in the Hilbert space representing a quantum state.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-bra-definition",
+      "front": "What is a bra ⟨ψ|?",
+      "back": "An element of the dual space — a linear functional; ⟨ψ| = (|ψ⟩)†, obtained by the antilinear Riesz map.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-overlap-amplitude",
+      "front": "What is the physical meaning of the complex number ⟨φ|ψ⟩?",
+      "back": "The overlap (transition) amplitude of the two states; its modulus squared is a probability and its phase carries interference.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-born-inner-product",
+      "front": "Express a measurement probability in terms of an inner product.",
+      "back": "P(aₙ) = |⟨n|ψ⟩|² — the squared overlap of the state with the eigenstate of that outcome.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-tensor-dimension",
+      "front": "What is the dimension of a composite Hilbert space H_A ⊗ H_B?",
+      "back": "dim H_A × dim H_B — the product of the two dimensions.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-superposition-vs-mixture",
+      "front": "Distinguish a coherent superposition from a statistical mixture.",
+      "back": "Superposition: complex amplitudes that interfere (off-diagonal coherences present). Mixture: classical probabilities pᵢ over states, described by a density operator with no interference terms.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-position-basis-completeness",
+      "front": "Write the completeness relation for the position basis, and ψ(x) in that notation.",
+      "back": "∫ |x⟩⟨x| dx = Î, and ψ(x) = ⟨x|ψ⟩ — the position-basis component of the state.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-wavefunction-as-component",
+      "front": "In Dirac notation, what is the wavefunction ψ(x)?",
+      "back": "The component of the state in the position basis: ψ(x) = ⟨x|ψ⟩.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-connector-energy-momentum-omega-k",
+      "front": "Give the pair of relations that tie energy and momentum to angular frequency and wavenumber.",
+      "back": "E = ħω and p = ħk — the Planck-Einstein relation and the de Broglie relation.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-connector-experiment-nature",
+      "front": "Match each experiment to the nature it revealed: Young's slits, photoelectric/Compton, Davisson-Germer.",
+      "back": "Young's slits → the wave nature of light; photoelectric effect and Compton scattering → the particle nature of light; Davisson-Germer → the wave nature of matter.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-connector-interference-coherence",
+      "front": "What two conditions must hold for two paths to interfere?",
+      "back": "The paths must be indistinguishable (no which-path information) and their amplitudes must be coherent, so the amplitudes add before squaring: I ∝ |a₁ + a₂|².",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-connector-two-schrodinger-equations",
+      "front": "State both Schrödinger equations and say when each applies.",
+      "back": "Time-dependent: iħ·∂ₜΨ = ĤΨ, always. Time-independent: Ĥψ = Eψ, when V is time-independent — its solutions are the stationary states that the general solution superposes.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-connector-unitary-probability",
+      "front": "Connect unitary time evolution to conservation of total probability.",
+      "back": "Ĥ Hermitian ⇒ Û(t) = e^(−iĤt/ħ) is unitary ⇒ ⟨ψ(t)|ψ(t)⟩ = ⟨ψ(0)|ψ(0)⟩ = 1, so total probability is conserved at all times.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-connector-quantisation-ingredients",
+      "front": "Which two ingredients together quantise the infinite-well energies?",
+      "back": "Confinement — the boundary conditions ψ(0) = ψ(L) = 0 — plus the standing-wave (de Broglie) condition k = nπ/L, which the boundary conditions force.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-connector-zero-point-two-facts",
+      "front": "Why must a confined particle have energy above zero? Use confinement and the uncertainty principle.",
+      "back": "Confinement makes Δx finite, so Δp ≥ ħ/(2Δx) is nonzero, and E = ⟨p²⟩/(2m) ≥ (Δp)²/(2m) > 0 — the zero-point energy E₁ = π²ħ²/(2mL²).",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-connector-basis-properties",
+      "front": "Which three properties make the eigenfunctions of an observable a usable measurement basis, and which theorem guarantees them?",
+      "back": "Real eigenvalues, mutual orthogonality (with normalisation) and completeness; the spectral theorem (Sturm-Liouville for the TISE) guarantees all three.",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
+      "id": "quantum-foundations-connector-orthogonality-relations",
+      "front": "Give both orthogonality relations — discrete and continuous — in Dirac notation.",
+      "back": "Discrete: ⟨m|n⟩ = δ_mn. Continuous: ⟨k|k′⟩ = δ(k − k′).",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
+      "id": "quantum-foundations-connector-probability-from-three",
+      "front": "How do normalisation, orthogonality and completeness combine so that |cₙ|² are probabilities?",
+      "back": "Completeness lets ψ = Σₙ cₙψₙ; orthogonality gives cₙ = ⟨n|ψ⟩ with no cross terms; normalisation gives Σₙ|cₙ|² = ⟨ψ|ψ⟩ = 1, so each |cₙ|² is the probability of outcome n.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-connector-wavefunction-requirements",
+      "front": "State what a wavefunction must satisfy and the three things that follow.",
+      "back": "Single-valued, continuous, square-integrable ⇒ it is normalisable, gives a well-defined probability density |ψ|², and evolves unitarily under the Schrödinger equation.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-connector-insert-identity",
+      "front": "What is the practical use of the completeness relation Σₙ|n⟩⟨n| = Î?",
+      "back": "Insert Î anywhere to expand a state or an operator in the basis — e.g. matrix elements ⟨m|Â|n⟩, or ψ = Σₙ|n⟩⟨n|ψ⟩.",
+      "domain": "quantum-mechanics",
+      "scope": "completeness"
+    },
+    {
+      "id": "quantum-foundations-connector-observable-properties",
+      "front": "List the properties a quantum observable's operator must have.",
+      "back": "Linear; Hermitian (real eigenvalues); its eigenfunctions are orthogonal and complete — the last two guaranteed by the spectral theorem.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-connector-commutator-uncertainty",
+      "front": "Connect the commutator to (a) the uncertainty relation and (b) simultaneous measurability.",
+      "back": "ΔA·ΔB ≥ ½|⟨[Â,B̂]⟩|; and [Â,B̂] = 0 ⇔ A and B share a complete eigenbasis ⇔ they can be measured simultaneously.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-connector-adjoint-rules",
+      "front": "Give (a) the adjoint reversal rule for products and (b) the adjoints of x̂ and p̂.",
+      "back": "(ÂB̂)† = B̂†Â†; and x̂† = x̂, p̂† = p̂ — both position and momentum are Hermitian.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-connector-object-role",
+      "front": "Match each mathematical object to its physical role: state, observable, outcome, probability, dynamics.",
+      "back": "State → a vector (ray) in H; observable → a Hermitian operator; outcome → an eigenvalue; probability → |⟨n|ψ⟩|²; dynamics → the Schrödinger equation (unitary evolution).",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-connector-why-formalism-works",
+      "front": "Which three structural features make the Hilbert-space formalism work?",
+      "back": "Linearity (superposition), the inner product (probabilities and orthogonality), and complete orthonormal eigenbases of Hermitian operators (the spectral theorem).",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
       "id": "quantum-foundations-interference-intensity-identify",
       "front": "I₁₂ = I₁ + I₂ + 2√(I₁I₂)·cos δ",
       "back": "The two-slit interference intensity (the fringe pattern); δ is the phase difference between the two slit amplitudes.",

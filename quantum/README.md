@@ -9,7 +9,7 @@ consume it without a custom import path.
 
 | Pack | License | Cards |
 |------|---------|-------|
-| `packs/quantum-foundations.json` | `CC0-1.0` | 254 |
+| `packs/quantum-foundations.json` | `CC0-1.0` | 306 |
 
 ## What is in it
 
@@ -19,14 +19,14 @@ independently (`--scope <name>`):
 
 | Scope | Topic | Cards |
 |-------|-------|-------|
-| `duality` | Wave–particle duality, de Broglie, complementarity, the classical limit | 47 |
-| `schrodinger` | The time-dependent and time-independent Schrödinger equation, stationary states, bound vs. scattering states | 29 |
-| `well` | The 1-D infinite and finite square wells, the 3-D box, zero-point energy, degeneracy | 40 |
-| `orthogonality` | Orthogonality and orthonormality of eigenfunctions, Sturm–Liouville, degeneracy | 24 |
-| `normalization` | The Born rule, the normalisation condition, unitary norm conservation | 24 |
-| `completeness` | Completeness and closure, the resolution of the identity, Parseval | 20 |
-| `operators` | Linear and Hermitian operators, commutators, uncertainty, the spectral theorem | 41 |
-| `hilbert` | The Hilbert space of states, the inner product, rays, tensor products, density operators | 29 |
+| `duality` | Wave–particle duality, de Broglie, complementarity, the classical limit | 50 |
+| `schrodinger` | The time-dependent and time-independent Schrödinger equation, stationary states, bound vs. scattering states | 36 |
+| `well` | The 1-D infinite and finite square wells, the 3-D box, zero-point energy, degeneracy, parity | 46 |
+| `orthogonality` | Orthogonality and orthonormality of eigenfunctions, Sturm–Liouville, degeneracy | 26 |
+| `normalization` | The Born rule, the normalisation condition, unitary norm conservation | 30 |
+| `completeness` | Completeness and closure, the resolution of the identity, Parseval | 21 |
+| `operators` | Linear and Hermitian operators, commutators, uncertainty, the spectral theorem | 57 |
+| `hilbert` | The Hilbert space of states, the inner product, rays, tensor products, density operators | 40 |
 
 ## The card shapes
 
@@ -43,6 +43,16 @@ builds recall rather than recognition:
 | **compute** | *"What is the first excited state energy of the infinite well, relative to the ground state?"* | *E₂ = 4·E₁ …* | a quantity, not a definition |
 | **distinguish** | *"Distinguish completeness from orthogonality."* | *Orthogonality: … Completeness: …* | contrast the two ideas that get conflated |
 | **drill** | *"An electron accelerates through 50 V. Find its de Broglie wavelength."* | *λ = h/√(2mₑE) ≈ 0.173 nm.* | a number, worked out |
+| **connector** | *"Connect the commutator to (a) the uncertainty relation and (b) simultaneous measurability."* | *ΔA·ΔB ≥ ½\|⟨[Â,B̂]⟩\|; and [Â,B̂]=0 ⇔ a shared eigenbasis ⇔ simultaneous measurement.* | several facts woven into one answer |
+
+**Connector cards.** A set of cards whose prompts and answers deliberately draw
+on **more than one fact at once** — the relations between ideas rather than the
+ideas alone: which pair of relations ties (E, p) to (ω, k), how normalisation +
+orthogonality + completeness make `|cₙ|²` probabilities, how the commutator
+underlies both uncertainty and non-simultaneous measurability, why confinement
+plus the uncertainty principle forces a zero-point energy, and a match of each
+mathematical object (state, observable, outcome, probability, dynamics) to its
+role. They are the deck's recap layer.
 
 **Numerical drills.** Alongside the concept cards, each topic carries **drill**
 cards that ask for a computed value — the de Broglie wavelength of a 100 eV
