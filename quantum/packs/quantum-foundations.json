@@ -2579,8 +2579,8 @@
     },
     {
       "id": "quantum-foundations-const-epsilon0",
-      "front": "Give the vacuum permittivity ε₀ (numerically).",
-      "back": "ε₀ = 8.85×10⁻¹² F/m.",
+      "front": "Give the vacuum permittivity ϵₒ (numerically).",
+      "back": "ϵₒ = 8.85×10⁻¹² F/m.",
       "domain": "quantum-mechanics",
       "scope": "constants"
     },
@@ -2607,22 +2607,22 @@
     },
     {
       "id": "quantum-foundations-const-charge",
-      "front": "Give the elementary charge e (numerically).",
-      "back": "e = 1.60×10⁻¹⁹ C.",
+      "front": "Give the electronic charge q (numerically).",
+      "back": "q = 1.60×10⁻¹⁹ C.",
       "domain": "quantum-mechanics",
       "scope": "constants"
     },
     {
       "id": "quantum-foundations-const-electron-mass",
-      "front": "Give the electron rest mass mₑ (numerically).",
-      "back": "mₑ = 9.11×10⁻³¹ kg.",
+      "front": "Give the electron rest mass mₒ (numerically).",
+      "back": "mₒ = 9.11×10⁻³¹ kg.",
       "domain": "quantum-mechanics",
       "scope": "constants"
     },
     {
       "id": "quantum-foundations-const-proton-mass",
-      "front": "Give the proton rest mass m_p (numerically).",
-      "back": "m_p = 1.67×10⁻²⁷ kg.",
+      "front": "Give the proton rest mass mₚ (numerically).",
+      "back": "mₚ = 1.67×10⁻²⁷ kg.",
       "domain": "quantum-mechanics",
       "scope": "constants"
     },
