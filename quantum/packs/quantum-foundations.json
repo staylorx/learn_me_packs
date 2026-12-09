@@ -2579,8 +2579,8 @@
     },
     {
       "id": "quantum-foundations-const-epsilon0",
-      "front": "Give the vacuum permittivity ϵₒ (numerically).",
-      "back": "ϵₒ = 8.85×10⁻¹² F/m.",
+      "front": "Give the vacuum permittivity εₒ (numerically).",
+      "back": "εₒ = 8.85×10⁻¹² F/m.",
       "domain": "quantum-mechanics",
       "scope": "constants"
     },

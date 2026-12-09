@@ -33,6 +33,10 @@ references:
   spectral theorem, bounded vs. unbounded operators, the rigged Hilbert space.
 - **Wikipedia**, *Mathematical formulation of quantum mechanics* — the open
   reference URL recorded at deck level, used as the accessible grounding.
+- **CU Boulder** — the `constants` scope comes from a Physical Constants course
+  sheet. Its values, and its notation (`q` for the electronic charge, the
+  subscript `o` on the permittivity and electron mass, `k_B`), are reproduced
+  verbatim.
 
 ## Conversion record
 
