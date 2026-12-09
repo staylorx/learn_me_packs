@@ -9,7 +9,7 @@ consume it without a custom import path.
 
 | Pack | License | Cards |
 |------|---------|-------|
-| `packs/quantum-foundations.json` | `CC0-1.0` | 251 |
+| `packs/quantum-foundations.json` | `CC0-1.0` | 254 |
 
 ## What is in it
 
@@ -22,7 +22,7 @@ independently (`--scope <name>`):
 | `duality` | Wave–particle duality, de Broglie, complementarity, the classical limit | 47 |
 | `schrodinger` | The time-dependent and time-independent Schrödinger equation, stationary states, bound vs. scattering states | 29 |
 | `well` | The 1-D infinite and finite square wells, the 3-D box, zero-point energy, degeneracy | 40 |
-| `orthogonality` | Orthogonality and orthonormality of eigenfunctions, Sturm–Liouville, degeneracy | 21 |
+| `orthogonality` | Orthogonality and orthonormality of eigenfunctions, Sturm–Liouville, degeneracy | 24 |
 | `normalization` | The Born rule, the normalisation condition, unitary norm conservation | 24 |
 | `completeness` | Completeness and closure, the resolution of the identity, Parseval | 20 |
 | `operators` | Linear and Hermitian operators, commutators, uncertainty, the spectral theorem | 41 |

@@ -2,7 +2,7 @@
 
 ## What the deck is
 
-A graduate-level concept deck for the **foundations of quantum mechanics**: 251
+A graduate-level concept deck for the **foundations of quantum mechanics**: 254
 one-fact cards grouped into eight topic scopes, in the learn_me `DeckDocument`
 interchange format. It covers wave–particle duality, the time-dependent and
 time-independent Schrödinger equations, one-dimensional potential wells, and the
@@ -59,8 +59,8 @@ existing cards in place and adds the new ones — no duplicates.
 ## Verification
 
 Imported end-to-end through the engine's own `JsonDeckParser` into a scratch
-store: all 251 cards imported with no issues; each of the eight scopes reads
+store: all 254 cards imported with no issues; each of the eight scopes reads
 independently (`--scope`); and the update path was measured twice — importing the
 162-card file, then the 219-card file, then this one reuses every existing card
-(facts refreshed in place) and adds only the new ones, ending at 251 with no
+(facts refreshed in place) and adds only the new ones, ending at 254 with no
 duplicated cards.

@@ -1381,6 +1381,27 @@
       "scope": "hilbert"
     },
     {
+      "id": "quantum-foundations-define-degeneracy",
+      "front": "What is degeneracy?",
+      "back": "Having more than one eigenfunction for a single eigenvalue; the eigenfunctions that share that eigenvalue are called degenerate.",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
+      "id": "quantum-foundations-degeneracy-number",
+      "front": "What is meant by 'the degeneracy' of an eigenvalue?",
+      "back": "The number of linearly independent eigenfunctions (states) that share that eigenvalue — e.g. three-fold degeneracy means three states with the same energy.",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
+      "id": "quantum-foundations-degenerate-eigenvalue",
+      "front": "Which eigenvalue is called degenerate?",
+      "back": "One that has more than one linearly independent eigenfunction.",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
       "id": "quantum-foundations-interference-intensity-identify",
       "front": "I₁₂ = I₁ + I₂ + 2√(I₁I₂)·cos δ",
       "back": "The two-slit interference intensity (the fringe pattern); δ is the phase difference between the two slit amplitudes.",
