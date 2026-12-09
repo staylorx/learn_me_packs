@@ -9,7 +9,7 @@ consume it without a custom import path.
 
 | Pack | License | Cards |
 |------|---------|-------|
-| `packs/quantum-foundations.json` | `CC0-1.0` | 162 |
+| `packs/quantum-foundations.json` | `CC0-1.0` | 219 |
 
 ## What is in it
 
@@ -19,28 +19,36 @@ independently (`--scope <name>`):
 
 | Scope | Topic | Cards |
 |-------|-------|-------|
-| `duality` | Wave–particle duality, de Broglie, complementarity, the classical limit | 25 |
-| `schrodinger` | The time-dependent and time-independent Schrödinger equation, stationary states, bound vs. scattering states | 20 |
-| `well` | The 1-D infinite and finite square wells, the 3-D box, zero-point energy, degeneracy | 26 |
-| `orthogonality` | Orthogonality and orthonormality of eigenfunctions, Sturm–Liouville, degeneracy | 14 |
-| `normalization` | The Born rule, the normalisation condition, unitary norm conservation | 13 |
-| `completeness` | Completeness and closure, the resolution of the identity, Parseval | 13 |
-| `operators` | Linear and Hermitian operators, commutators, uncertainty, the spectral theorem | 27 |
-| `hilbert` | The Hilbert space of states, the inner product, rays, tensor products, density operators | 24 |
+| `duality` | Wave–particle duality, de Broglie, complementarity, the classical limit | 35 |
+| `schrodinger` | The time-dependent and time-independent Schrödinger equation, stationary states, bound vs. scattering states | 27 |
+| `well` | The 1-D infinite and finite square wells, the 3-D box, zero-point energy, degeneracy | 36 |
+| `orthogonality` | Orthogonality and orthonormality of eigenfunctions, Sturm–Liouville, degeneracy | 19 |
+| `normalization` | The Born rule, the normalisation condition, unitary norm conservation | 18 |
+| `completeness` | Completeness and closure, the resolution of the identity, Parseval | 18 |
+| `operators` | Linear and Hermitian operators, commutators, uncertainty, the spectral theorem | 38 |
+| `hilbert` | The Hilbert space of states, the inner product, rays, tensor products, density operators | 28 |
 
 ## The card shapes
 
 Every card is a direct prompt with one unambiguous answer, and a concept is
 usually quizzed in **both directions** — from the name to its statement, and
-from a description back to the name — so the deck builds recall rather than
-recognition:
+from a description (or the equation itself) back to the name — so the deck
+builds recall rather than recognition:
 
 | Card | Front | Back | Why |
 |------|-------|------|-----|
-| **state** | *"State the de Broglie relation between a particle's momentum and its wavelength."* | *lambda = h/p …* | the fact is asked, not the formula's name |
+| **recognise the equation** | *I₁₂ = I₁ + I₂ + 2√(I₁I₂)·cos δ* | *The two-slit interference intensity (the fringe pattern) …* | the equation is the prompt |
+| **state the equation** | *"State the de Broglie relation between a particle's momentum and its wavelength."* | *λ = h/p …* | produce the formula |
 | **name** | *"Which effect (1923) demonstrated that X-ray photons carry momentum…?"* | *The Compton effect, …* | description → term |
-| **compute** | *"What is the first excited state energy of the infinite well, relative to the ground state?"* | *E_2 = 4*E_1 …* | a quantity, not a definition |
+| **compute** | *"What is the first excited state energy of the infinite well, relative to the ground state?"* | *E₂ = 4·E₁ …* | a quantity, not a definition |
 | **distinguish** | *"Distinguish completeness from orthogonality."* | *Orthogonality: … Completeness: …* | contrast the two ideas that get conflated |
+
+**Mathematics.** Every key formula appears **on its own card**, ready to
+recognise or to reproduce, in proper notation (ħ, ψ, ∫, Σ, ⟨·|·⟩, δ, ∂, ⊗) rather
+than LaTeX or ASCII. So a student meets λ = h/p, the Schrödinger equation,
+Eₙ = n²π²ħ²/(2mL²), the orthonormality integral, the resolution of the identity
+Σₙ|n⟩⟨n| = Î and the canonical commutator [x̂, p̂] = iħ as things to be read and
+written, not merely described.
 
 **Scope = topic.** Each card carries `domain: quantum-mechanics` and a `scope`
 naming one of the eight topics above. A deck that mixes scopes is read one scope
@@ -72,7 +80,7 @@ come back the same deck.
     {
       "id": "quantum-foundations-tise",
       "front": "Write the time-independent Schrodinger equation.",
-      "back": "-(hbar^2/2m)*d^2psi/dx^2 + V(x)*psi = E*psi, i.e. H*psi = E*psi.",
+      "back": "−(ħ²/2m)·d²ψ/dx² + V(x)·ψ = E·ψ,  i.e.  Ĥψ = Eψ.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     }
@@ -90,8 +98,9 @@ come back the same deck.
 | `domain` | `quantum-mechanics` for every card in this deck. |
 | `scope` | One of the eight topic scopes the deck studies under. |
 
-Equations are written in plain ASCII (`hbar`, `psi`, `^2`, `sqrt`, `sum_n`,
-`integral`) so they read correctly on a surface that cannot typeset LaTeX.
+Equations are written in Unicode maths (`ħ`, `ψ`, `²`, `√`, `∫`, `Σ`, `⟨ψ|φ⟩`,
+`∂`, `⊗`), so a formula reads as itself on any surface — no LaTeX to render and
+no ASCII transliteration to decode.
 
 ### Why JSON (not YAML)
 

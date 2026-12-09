@@ -18,28 +18,28 @@
     {
       "id": "quantum-foundations-de-broglie-wavelength",
       "front": "State the de Broglie relation between a particle's momentum and its wavelength.",
-      "back": "lambda = h/p. Equivalently the matter wave has wavenumber k = 2*pi/lambda = p/hbar.",
+      "back": "λ = h/p. Equivalently the matter wave has wavenumber k = 2π/λ = p/ħ.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-de-broglie-momentum-wavevector",
       "front": "Express momentum in terms of the wavevector k via de Broglie.",
-      "back": "p = hbar*k (so p = h/lambda).",
+      "back": "p = ħk  (so p = h/λ).",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-planck-einstein-relation",
       "front": "State the Planck-Einstein relation between a photon's energy and its frequency.",
-      "back": "E = h*nu = hbar*omega.",
+      "back": "E = hν = ħω.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-photon-momentum",
-      "front": "What is the momentum of a photon of wavelength lambda?",
-      "back": "p = h/lambda = E/c.",
+      "front": "What is the momentum of a photon of wavelength λ?",
+      "back": "p = h/λ = E/c.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
@@ -60,14 +60,14 @@
     {
       "id": "quantum-foundations-photoelectric-effect",
       "front": "Which 1905 work explained the photoelectric effect by treating light as discrete quanta?",
-      "back": "Einstein's light-quantum hypothesis: energy E = h*nu is delivered in packets, so electrons are ejected only above a threshold frequency, independent of intensity.",
+      "back": "Einstein's light-quantum hypothesis: energy E = hν is delivered in packets, so electrons are ejected only above a threshold frequency, independent of intensity.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-compton-effect",
       "front": "Which effect (1923) demonstrated that X-ray photons carry momentum and scatter like particles off electrons?",
-      "back": "The Compton effect, whose shift is dlambda = (h/m_e c)(1 - cos theta).",
+      "back": "The Compton effect, whose wavelength shift is Δλ = (h/m_e·c)(1 − cos θ).",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
@@ -102,42 +102,42 @@
     {
       "id": "quantum-foundations-phase-vs-group-velocity",
       "front": "Distinguish phase velocity from group velocity for a matter wave.",
-      "back": "v_phase = omega/k = E/p; v_group = domega/dk = p/m is the classical particle velocity. A localised particle is a wave packet that moves at the group velocity.",
+      "back": "v_phase = ω/k = E/p; v_group = dω/dk = p/m is the classical particle velocity. A localised particle is a wave packet that moves at the group velocity.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-free-particle-dispersion",
-      "front": "For a non-relativistic free particle, give the dispersion relation omega(k).",
-      "back": "hbar*omega = (hbar*k)^2/(2m), i.e. omega = hbar*k^2/(2m). The wave is dispersive: v_group = hbar*k/m = p/m and v_group = 2*v_phase.",
+      "front": "For a non-relativistic free particle, give the dispersion relation ω(k).",
+      "back": "ħω = (ħk)²/(2m), i.e. ω = ħk²/(2m). The wave is dispersive: v_group = ħk/m = p/m, and v_group = 2·v_phase.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-why-wave-packet",
       "front": "Why must a free particle be described by a wave packet rather than a single plane wave?",
-      "back": "A plane wave e^{i(kx-wt)} is not normalisable (infinite extent, uniform |psi|^2); a normalisable state is a superposition of plane waves - a localised wave packet.",
+      "back": "A plane wave e^{i(kx−ωt)} is not normalisable (infinite extent, uniform |ψ|²); a normalisable state is a superposition of plane waves — a localised wave packet.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-classical-limit-small-lambda",
       "front": "How does the classical limit emerge for a macroscopic object?",
-      "back": "Its de Broglie wavelength lambda = h/p is negligibly small, so the wave packet is far narrower than the apparatus scale and interference/wave effects are unobservable.",
+      "back": "Its de Broglie wavelength λ = h/p is negligibly small, so the wave packet is far narrower than the apparatus scale and interference/wave effects are unobservable.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-macroscopic-wavelength-value",
       "front": "The de Broglie wavelength of a 1 g object moving at 1 m/s is what order of magnitude?",
-      "back": "About 6.6e-31 m - utterly unobservable, which is why classical mechanics applies.",
+      "back": "About 6.6×10⁻³¹ m — utterly unobservable, which is why classical mechanics applies.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-what-oscillates",
       "front": "What physically oscillates in a matter wave?",
-      "back": "Nothing mechanical: the wavefunction psi is a complex probability amplitude, and |psi|^2 is a probability density. It is not a displacement field.",
+      "back": "Nothing mechanical: the wavefunction ψ is a complex probability amplitude, and |ψ|² is a probability density. It is not a displacement field.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
@@ -158,84 +158,91 @@
     {
       "id": "quantum-foundations-born-rule",
       "front": "Which principle states that the squared modulus of the wavefunction is a probability density?",
-      "back": "The Born rule.",
+      "back": "The Born rule (Born's postulate).",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-what-does-wavefunction-represent",
+      "front": "What does the wavefunction represent?",
+      "back": "The probability of finding the particle at position r is proportional to |ψ(r)|² — Born's postulate.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-born-rule-meaning",
-      "front": "What is the physical meaning of |psi(x)|^2?",
-      "back": "The probability density of finding the particle at position x; integral over [a,b] gives the probability of a position measurement landing there.",
+      "front": "What is the physical meaning of |ψ(x)|²?",
+      "back": "The probability density of finding the particle at position x; its integral over [a,b] gives the probability of a position measurement landing there.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-kinetic-energy-wavelength",
       "front": "State the non-relativistic relation between kinetic energy and de Broglie wavelength.",
-      "back": "lambda = h/sqrt(2*m*E_k).",
+      "back": "λ = h/√(2mE_k).",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-fringe-spacing",
-      "front": "Give the two-slit fringe condition and the on-screen fringe spacing.",
-      "back": "d*sin(theta) = n*lambda; fringe spacing is dy = lambda*L/d for slits spaced d on a screen distance L away.",
+      "front": "Give the two-slit maxima condition and the on-screen fringe spacing.",
+      "back": "d·sin θ = nλ (maxima); fringe spacing Δy = λL/d for slits spaced d on a screen distance L away.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-delayed-choice",
       "front": "What does Wheeler's delayed-choice experiment show?",
-      "back": "That whether interference appears can depend on a choice made after the particle has passed the slits - the wave/particle behaviour is decided by the total measurement context.",
+      "back": "That whether interference appears can depend on a choice made after the particle has passed the slits — the wave/particle behaviour is decided by the total measurement context.",
       "domain": "quantum-mechanics",
       "scope": "duality"
     },
     {
       "id": "quantum-foundations-tdse",
       "front": "Write the time-dependent Schrodinger equation for a particle in a potential V(x).",
-      "back": "i*hbar*dPsi/dt = -(hbar^2/2m)*d^2Psi/dx^2 + V(x)*Psi.",
+      "back": "iħ·∂Ψ/∂t = −(ħ²/2m)·∂²Ψ/∂x² + V(x)·Ψ.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-tise",
       "front": "Write the time-independent Schrodinger equation.",
-      "back": "-(hbar^2/2m)*d^2psi/dx^2 + V(x)*psi = E*psi, i.e. H*psi = E*psi.",
+      "back": "−(ħ²/2m)·d²ψ/dx² + V(x)·ψ = E·ψ,  i.e.  Ĥψ = Eψ.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-separation-ansatz",
-      "front": "For a time-independent potential, write the separation-of-variables ansatz for Psi(x,t).",
-      "back": "Psi(x,t) = psi(x)*e^{-i*E*t/hbar}, with psi(x) solving the TISE.",
+      "front": "For a time-independent potential, write the separation-of-variables ansatz for Ψ(x,t).",
+      "back": "Ψ(x,t) = ψ(x)·e^(−iEt/ħ), with ψ(x) solving the TISE.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-why-separation-works",
       "front": "Why can space and time be separated when V does not depend on time?",
-      "back": "Substituting Psi = psi(x)*T(t) makes the space-only and time-only parts each equal a constant E, giving the TISE for psi and T(t) = e^{-i*E*t/hbar}.",
+      "back": "Substituting Ψ = ψ(x)·T(t) makes the space-only and time-only parts each equal a constant E, giving the TISE for ψ and T(t) = e^(−iEt/ħ).",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-stationary-state",
       "front": "What is a stationary state?",
-      "back": "An eigenstate of the Hamiltonian. Its probability density |Psi|^2 = |psi(x)|^2 is time-independent because the time dependence is a pure phase e^{-i*E*t/hbar}.",
+      "back": "An eigenstate of the Hamiltonian. Its probability density |Ψ|² = |ψ(x)|² is time-independent because the time dependence is a pure phase e^(−iEt/ħ).",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-stationary-time-evolution",
       "front": "How does a stationary state evolve in time?",
-      "back": "It acquires only an overall phase e^{-i*E_n*t/hbar}; every observable stays constant.",
+      "back": "It acquires only an overall phase e^(−iEₙt/ħ); every observable stays constant.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-general-solution",
       "front": "Write the general solution of the time-dependent equation in terms of energy eigenstates.",
-      "back": "Psi(x,t) = sum_n c_n*psi_n(x)*e^{-i*E_n*t/hbar}.",
+      "back": "Ψ(x,t) = Σₙ cₙ·ψₙ(x)·e^(−iEₙt/ħ).",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
@@ -249,14 +256,14 @@
     {
       "id": "quantum-foundations-tise-eigenvalue",
       "front": "What is the eigenvalue-equation form of the TISE?",
-      "back": "H*psi = E*psi - an eigenvalue problem for the Hamiltonian operator.",
+      "back": "Ĥψ = Eψ — an eigenvalue problem for the Hamiltonian operator.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-boundary-conditions",
-      "front": "What conditions must psi satisfy at a boundary where V is finite?",
-      "back": "psi and dpsi/dx are continuous there. Where V is infinite, psi vanishes but dpsi/dx may be discontinuous (a kink).",
+      "front": "What conditions must ψ satisfy at a boundary where V is finite?",
+      "back": "ψ and dψ/dx are continuous there. Where V is infinite, ψ vanishes but dψ/dx may be discontinuous (a kink).",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
@@ -284,140 +291,140 @@
     {
       "id": "quantum-foundations-free-particle-tise",
       "front": "For a free particle (V = 0), write the TISE solutions and their energies.",
-      "back": "psi_k(x) = A*e^{ikx} + B*e^{-ikx} with E = (hbar*k)^2/(2m); every k is allowed (continuous spectrum).",
+      "back": "ψ_k(x) = A·e^{ikx} + B·e^{−ikx} with E = (ħk)²/(2m); every k is allowed (continuous spectrum).",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-curvature-form",
-      "front": "Rewrite the 1-D TISE to expose the curvature of psi.",
-      "back": "d^2psi/dx^2 = (2m/hbar^2)*(V(x) - E)*psi.",
+      "front": "Rewrite the 1-D TISE to expose the curvature of ψ.",
+      "back": "d²ψ/dx² = (2m/ħ²)·(V(x) − E)·ψ.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-forbidden-region-curvature",
-      "front": "In a classically forbidden region (E < V), what is the sign of d^2psi/dx^2 relative to psi?",
-      "back": "The same sign (since V - E > 0): psi curves away from zero, giving exponential behaviour - the basis of tunnelling.",
+      "front": "In a classically forbidden region (E < V), what is the sign of d²ψ/dx² relative to ψ?",
+      "back": "The same sign (since V − E > 0): ψ curves away from zero, giving exponential behaviour — the basis of tunnelling.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-allowed-region-curvature",
-      "front": "In a classically allowed region (E > V), what is the sign of d^2psi/dx^2?",
-      "back": "Opposite to psi (V - E < 0): psi oscillates sinusoidally.",
+      "front": "In a classically allowed region (E > V), what is the sign of d²ψ/dx²?",
+      "back": "Opposite to ψ (V − E < 0): ψ oscillates sinusoidally.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-hamiltonian-operator",
       "front": "Which operator appears in both the time-dependent and time-independent equations?",
-      "back": "The Hamiltonian H = p^2/(2m) + V(x).",
+      "back": "The Hamiltonian Ĥ = p̂²/(2m) + V(x̂).",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-tise-3d",
       "front": "Give the time-independent Schrodinger equation in three dimensions.",
-      "back": "-(hbar^2/2m)*laplacian(psi) + V(r)*psi = E*psi.",
+      "back": "−(ħ²/2m)·∇²ψ + V(r)·ψ = E·ψ.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-node-theorem",
       "front": "What theorem fixes the number of nodes of the nth bound state in 1-D?",
-      "back": "The node (oscillation) theorem: the nth bound state has n-1 interior nodes, and the ground state has none.",
+      "back": "The node (oscillation) theorem: the nth bound state has n−1 interior nodes, and the ground state has none.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     },
     {
       "id": "quantum-foundations-infinite-well-definition",
       "front": "Define the infinite square well (particle in a box).",
-      "back": "V(x) = 0 for 0 < x < L and V = infinity outside; the particle is confined to [0,L] with psi = 0 at and beyond the walls.",
+      "back": "V(x) = 0 for 0 < x < L and V = ∞ outside; the particle is confined to [0,L] with ψ = 0 at and beyond the walls.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-energy-levels",
       "front": "Give the allowed energies of the infinite square well of width L.",
-      "back": "E_n = n^2*pi^2*hbar^2/(2m*L^2) = n^2*h^2/(8m*L^2), n = 1,2,3,...",
+      "back": "Eₙ = n²π²ħ²/(2mL²) = n²h²/(8mL²),  n = 1,2,3,…",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-wavefunctions",
       "front": "Give the normalised wavefunctions of the infinite square well.",
-      "back": "psi_n(x) = sqrt(2/L)*sin(n*pi*x/L) on [0,L], and zero outside.",
+      "back": "ψₙ(x) = √(2/L)·sin(nπx/L) on [0,L], and zero outside.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-boundary-conditions-fix-k",
       "front": "What boundary conditions fix the infinite-well quantisation?",
-      "back": "psi(0) = 0 and psi(L) = 0, which force k = n*pi/L.",
+      "back": "ψ(0) = 0 and ψ(L) = 0, which force k = nπ/L.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-no-n-zero",
       "front": "Why is n = 0 not allowed in the infinite square well?",
-      "back": "It gives psi = 0 everywhere - the trivial, non-normalisable solution; the lowest state is n = 1.",
+      "back": "It gives ψ = 0 everywhere — the trivial, non-normalisable solution; the lowest state is n = 1.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-zero-point-energy",
       "front": "What is the zero-point energy of the infinite square well and why is it nonzero?",
-      "back": "E_1 = pi^2*hbar^2/(2m*L^2) > 0: confining the particle forces a nonzero momentum spread (uncertainty principle), so the energy cannot vanish.",
+      "back": "E₁ = π²ħ²/(2mL²) > 0: confining the particle forces a nonzero momentum spread (uncertainty principle), so the energy cannot vanish.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-node-count",
       "front": "How many interior nodes does the nth infinite-well eigenstate have?",
-      "back": "n - 1.",
+      "back": "n − 1.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-orthonormality",
       "front": "State the orthonormality of the infinite-well eigenfunctions.",
-      "back": "Integral from 0 to L of psi_m(x)*psi_n(x)dx = delta_{mn}.",
+      "back": "∫₀ᴸ ψₘ*(x)·ψₙ(x) dx = δ_mn.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-expectation-x",
-      "front": "What is <x> for any infinite-well eigenstate?",
-      "back": "<x> = L/2, by symmetry.",
+      "front": "What is ⟨x⟩ for any infinite-well eigenstate?",
+      "back": "⟨x⟩ = L/2, by symmetry.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-expectation-p",
-      "front": "What is <p> for any infinite-well eigenstate?",
-      "back": "<p> = 0.",
+      "front": "What is ⟨p⟩ for any infinite-well eigenstate?",
+      "back": "⟨p⟩ = 0.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-expectation-x2",
-      "front": "For the infinite square well, give <x^2> and (dx)^2.",
-      "back": "<x^2> = L^2*(1/3 - 1/(2*n^2*pi^2)); dx = L*sqrt(1/12 - 1/(2*n^2*pi^2)), tending to L/sqrt(12) for large n.",
+      "front": "For the infinite square well, give ⟨x²⟩ and (Δx)².",
+      "back": "⟨x²⟩ = L²(1/3 − 1/(2n²π²)); Δx = L·√(1/12 − 1/(2n²π²)), tending to L/√12 for large n.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-level-spacing",
       "front": "How does the gap between adjacent infinite-well levels depend on n and L?",
-      "back": "E_{n+1} - E_n = (2n+1)*pi^2*hbar^2/(2m*L^2): gaps grow with n and shrink as 1/L^2.",
+      "back": "ΔEₙ = E_{n+1} − Eₙ = (2n+1)π²ħ²/(2mL²): gaps grow with n and shrink as 1/L².",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-momentum-space-two-components",
       "front": "In momentum space, an infinite-well eigenstate is a superposition of which momentum components?",
-      "back": "Two equal-amplitude plane waves at +/-hbar*k_n (a standing wave), so <p> = 0 while <p^2> = (n*pi*hbar/L)^2.",
+      "back": "Two equal-amplitude plane waves at ±ħkₙ (a standing wave), so ⟨p⟩ = 0 while ⟨p²⟩ = (nπħ/L)².",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
@@ -431,21 +438,21 @@
     {
       "id": "quantum-foundations-finite-well-matching",
       "front": "What are the matching conditions for the finite square well, and what do they yield?",
-      "back": "psi and dpsi/dx continuous at the walls; solving the resulting transcendental equations gives the bound-state energies (no closed-form n^2 formula).",
+      "back": "ψ and dψ/dx continuous at the walls; solving the resulting transcendental equations gives the bound-state energies (no closed-form n² formula).",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-finite-well-tail",
-      "front": "Is psi zero outside a finite well?",
-      "back": "No - it decays exponentially (an evanescent tail) into the classically forbidden region; that nonzero tail is why tunnelling is possible.",
+      "front": "Is ψ zero outside a finite well?",
+      "back": "No — it decays exponentially (an evanescent tail) into the classically forbidden region; that nonzero tail is why tunnelling is possible.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-penetration-depth",
       "front": "Define the penetration depth of the evanescent tail outside a finite well.",
-      "back": "1/kappa with kappa = sqrt(2m*(V_0 - E))/hbar; outside the well psi varies as e^{-kappa*|x|}.",
+      "back": "1/κ with κ = √(2m(V₀ − E))/ħ; outside the well ψ ∝ e^(−κ|x|).",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
@@ -458,8 +465,8 @@
     },
     {
       "id": "quantum-foundations-3d-box-energies",
-      "front": "For a 3-D cubic box of side L, give E(n_x, n_y, n_z).",
-      "back": "E = (pi^2*hbar^2/(2m*L^2))*(n_x^2 + n_y^2 + n_z^2), n_i = 1,2,3,...",
+      "front": "For a 3-D cubic box of side L, give E(n₁, n₂, n₃).",
+      "back": "E = (π²ħ²/(2mL²))·(n₁² + n₂² + n₃²),  nᵢ = 1,2,3,…",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
@@ -473,63 +480,63 @@
     {
       "id": "quantum-foundations-correspondence-principle",
       "front": "State the correspondence principle for the particle in a box.",
-      "back": "For large n the probability density |psi_n|^2 averages to the classical uniform distribution; classical behaviour emerges in the large-quantum-number limit.",
+      "back": "For large n the probability density |ψₙ|² averages to the classical uniform distribution; classical behaviour emerges in the large-quantum-number limit.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-ground-state-density-peak",
       "front": "Where does the ground-state position density of the infinite well peak?",
-      "back": "At the centre x = L/2, where |psi_1|^2 = (2/L)*sin^2(pi*x/L) is maximal - unlike the classical uniform distribution.",
+      "back": "At the centre x = L/2, where |ψ₁|² = (2/L)·sin²(πx/L) is maximal — unlike the classical uniform distribution.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-two-state-oscillation",
       "front": "Describe the time evolution of a superposition of the two lowest infinite-well states.",
-      "back": "|Psi|^2 oscillates at frequency (E_2 - E_1)/hbar; the density sloshes from one side of the well to the other and back.",
+      "back": "|Ψ|² oscillates at frequency (E₂ − E₁)/ħ; the density sloshes from one side of the well to the other and back.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-wall-continuity",
-      "front": "At a finite step in the potential, which quantities are continuous, and when may dpsi/dx jump?",
-      "back": "Both psi and dpsi/dx are continuous at a finite step; dpsi/dx can be discontinuous only across an infinite jump (a hard wall).",
+      "front": "At a finite step in the potential, which quantities are continuous, and when may dψ/dx jump?",
+      "back": "Both ψ and dψ/dx are continuous at a finite step; dψ/dx can be discontinuous only across an infinite jump (a hard wall).",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-normalisation-constant",
       "front": "Give the infinite-well normalisation constant explicitly and justify it.",
-      "back": "A = sqrt(2/L), from A^2 * integral_0^L sin^2(pi*x/L)dx = A^2*(L/2) = 1.",
+      "back": "A = √(2/L), from A²·∫₀ᴸ sin²(πx/L) dx = A²·(L/2) = 1.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-first-excited-ratio",
       "front": "What is the first excited state energy of the infinite well, relative to the ground state?",
-      "back": "E_2 = 4*E_1 - four times the ground-state energy.",
+      "back": "E₂ = 4·E₁ — four times the ground-state energy.",
       "domain": "quantum-mechanics",
       "scope": "well"
     },
     {
       "id": "quantum-foundations-define-orthogonality",
       "front": "Define orthogonality of two wavefunctions.",
-      "back": "Their inner product vanishes: integral psi_m*(x)*psi_n(x)dx = 0 for m not equal to n, i.e. <m|n> = 0.",
+      "back": "Their inner product vanishes: ∫ ψₘ*(x)·ψₙ(x) dx = 0 for m ≠ n, i.e. ⟨m|n⟩ = 0.",
       "domain": "quantum-mechanics",
       "scope": "orthogonality"
     },
     {
       "id": "quantum-foundations-orthonormality-relation",
       "front": "State the orthonormality relation for a discrete eigenbasis.",
-      "back": "Integral psi_m*(x)*psi_n(x)dx = delta_{mn}: orthogonal for m not equal to n and normalised for m = n.",
+      "back": "∫ ψₘ*(x)·ψₙ(x) dx = δ_mn — orthogonal for m ≠ n and normalised for m = n.",
       "domain": "quantum-mechanics",
       "scope": "orthogonality"
     },
     {
       "id": "quantum-foundations-why-orthogonal",
       "front": "Why are eigenfunctions of a Hermitian operator with distinct eigenvalues orthogonal?",
-      "back": "From H*psi_n = E_n*psi_n and hermiticity, (E_m - E_n)*<psi_m|psi_n> = 0; with E_m not equal to E_n this forces <psi_m|psi_n> = 0.",
+      "back": "From Ĥψₙ = Eₙψₙ and hermiticity, (Eₘ − Eₙ)·⟨ψₘ|ψₙ⟩ = 0; with Eₘ ≠ Eₙ this forces ⟨ψₘ|ψₙ⟩ = 0.",
       "domain": "quantum-mechanics",
       "scope": "orthogonality"
     },
@@ -543,21 +550,21 @@
     {
       "id": "quantum-foundations-sturm-liouville",
       "front": "Which mathematical theory guarantees orthogonal eigenfunctions for the TISE?",
-      "back": "Sturm-Liouville theory, applied to the self-adjoint differential operator H.",
+      "back": "Sturm-Liouville theory, applied to the self-adjoint differential operator Ĥ.",
       "domain": "quantum-mechanics",
       "scope": "orthogonality"
     },
     {
       "id": "quantum-foundations-dirac-orthogonality",
       "front": "Give the orthogonality relation in Dirac notation.",
-      "back": "<m|n> = delta_{mn}.",
+      "back": "⟨m|n⟩ = δ_mn.",
       "domain": "quantum-mechanics",
       "scope": "orthogonality"
     },
     {
       "id": "quantum-foundations-continuous-delta-normalisation",
       "front": "How are eigenfunctions of the continuous spectrum normalised?",
-      "back": "To a Dirac delta: <k|k'> = delta(k - k'), because they are not square-integrable.",
+      "back": "To a Dirac delta: ⟨k|k′⟩ = δ(k − k′), because they are not square-integrable.",
       "domain": "quantum-mechanics",
       "scope": "orthogonality"
     },
@@ -570,36 +577,36 @@
     },
     {
       "id": "quantum-foundations-expansion-coefficient",
-      "front": "How do you find the expansion coefficient c_n of a state in an orthonormal basis?",
-      "back": "By projection: c_n = <n|psi> = integral psi_n*(x)*psi(x)dx.",
+      "front": "How do you find the expansion coefficient cₙ of a state in an orthonormal basis?",
+      "back": "By projection: cₙ = ⟨n|ψ⟩ = ∫ ψₙ*(x)·ψ(x) dx.",
       "domain": "quantum-mechanics",
       "scope": "orthogonality"
     },
     {
       "id": "quantum-foundations-why-needed-for-probabilities",
       "front": "Why is orthogonality essential to the probability interpretation of the expansion coefficients?",
-      "back": "It removes cross terms, so |c_n|^2 can be read directly as the probability of outcome n.",
+      "back": "It removes cross terms, so |cₙ|² can be read directly as the probability of outcome n.",
       "domain": "quantum-mechanics",
       "scope": "orthogonality"
     },
     {
       "id": "quantum-foundations-not-any-two-functions",
       "front": "Are any two different functions orthogonal? Explain.",
-      "back": "No - orthogonality depends on the inner product over a specified interval and weight; only eigenfunctions of the same self-adjoint operator there are guaranteed orthogonal.",
+      "back": "No — orthogonality depends on the inner product over a specified interval and weight; only eigenfunctions of the same self-adjoint operator there are guaranteed orthogonal.",
       "domain": "quantum-mechanics",
       "scope": "orthogonality"
     },
     {
       "id": "quantum-foundations-sine-integral",
-      "front": "Give the orthogonality integral that shows the infinite-well eigenfunctions are orthogonal for m not equal to n.",
-      "back": "Integral_0^L sin(m*pi*x/L)*sin(n*pi*x/L)dx = 0 for m not equal to n, and = L/2 for m = n.",
+      "front": "Give the orthogonality integral that shows the infinite-well eigenfunctions are orthogonal for m ≠ n.",
+      "back": "∫₀ᴸ sin(mπx/L)·sin(nπx/L) dx = 0 for m ≠ n, and = L/2 for m = n.",
       "domain": "quantum-mechanics",
       "scope": "orthogonality"
     },
     {
       "id": "quantum-foundations-spherical-harmonics",
       "front": "Give the orthogonality relation for the spherical harmonics.",
-      "back": "Integral Y_{l'm'}*(theta,phi)*Y_{lm}(theta,phi)dOmega = delta_{ll'}*delta_{mm'}.",
+      "back": "∫ Y*_{l′m′}(θ,φ)·Y_{lm}(θ,φ) dΩ = δ_{ll′}·δ_{mm′}.",
       "domain": "quantum-mechanics",
       "scope": "orthogonality"
     },
@@ -613,112 +620,112 @@
     {
       "id": "quantum-foundations-define-normalization",
       "front": "State the normalisation condition for a wavefunction.",
-      "back": "Integral over all space of |psi(x)|^2 dx = 1.",
+      "back": "∫ |ψ(x)|² dx = 1 over all space.",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-why-normalize",
       "front": "Why must a physical wavefunction be normalised?",
-      "back": "So that |psi|^2 is a probability density: the total probability of finding the particle somewhere equals 1.",
+      "back": "So that |ψ|² is a probability density: the total probability of finding the particle somewhere equals 1.",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-born-density",
-      "front": "Give the Born interpretation of |psi(x)|^2.",
+      "front": "Give the Born interpretation of |ψ(x)|².",
       "back": "It is the probability density for finding the particle at x; its integral over [a,b] is the probability of a measurement there.",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-fixing-A",
-      "front": "How does normalisation fix the constant A in psi = A*f(x)?",
-      "back": "A = 1/sqrt(integral |f|^2 dx), chosen so the integral of |psi|^2 is 1.",
+      "front": "How does normalisation fix the constant A in ψ = A·f(x)?",
+      "back": "A = 1/√(∫ |f|² dx), chosen so the integral of |ψ|² is 1.",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-normalize-sine",
-      "front": "Normalise psi(x) = A*sin(n*pi*x/L) on [0,L].",
-      "back": "A = sqrt(2/L).",
+      "front": "Normalise ψ(x) = A·sin(nπx/L) on [0,L].",
+      "back": "A = √(2/L).",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-superposition-condition",
-      "front": "For psi = sum_n c_n*psi_n in an orthonormal basis, what condition does normalisation impose?",
-      "back": "sum_n |c_n|^2 = 1 (Parseval); each |c_n|^2 is the probability of measuring E_n.",
+      "front": "For ψ = Σₙ cₙ·ψₙ in an orthonormal basis, what condition does normalisation impose?",
+      "back": "Σₙ |cₙ|² = 1 (Parseval); each |cₙ|² is the probability of measuring Eₙ.",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-norm-preserved",
       "front": "Is normalisation preserved as the state evolves under the Schrodinger equation?",
-      "back": "Yes: the evolution is unitary, so d/dt of the norm integral is zero - the norm is conserved automatically.",
+      "back": "Yes: the evolution is unitary, so d/dt of the norm integral is zero — the norm is conserved automatically.",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-plane-wave-not-normalizable",
       "front": "What is the status of a plane wave with respect to normalisation?",
-      "back": "e^{ikx} is not normalisable (uniform |psi|^2 over infinite space); one uses box normalisation (1/sqrt(L)) or delta normalisation <k|k'> = delta(k-k').",
+      "back": "e^{ikx} is not normalisable (uniform |ψ|² over infinite space); one uses box normalisation (1/√L) or delta normalisation ⟨k|k′⟩ = δ(k − k′).",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-global-phase",
-      "front": "Does multiplying psi by a global phase e^{i*theta} change the normalisation or any observable?",
-      "back": "No - the normalisation is unchanged and all physical predictions are identical; the global phase is unobservable.",
+      "front": "Does multiplying ψ by a global phase e^{iθ} change the normalisation or any observable?",
+      "back": "No — the normalisation is unchanged and all physical predictions are identical; the global phase is unobservable.",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-gaussian-constant",
-      "front": "Compute the normalisation constant of the Gaussian psi(x) = A*e^{-x^2/(2a^2)}.",
-      "back": "A = (pi*a^2)^{-1/4}.",
+      "front": "Compute the normalisation constant of the Gaussian ψ(x) = A·e^(−x²/(2a²)).",
+      "back": "A = (πa²)^(−1/4).",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-expectation-value",
       "front": "How do you compute an expectation value using a normalised wavefunction?",
-      "back": "<A> = integral psi*(x)*A_op*psi(x)dx, or <psi|A|psi> in Dirac notation.",
+      "back": "⟨A⟩ = ∫ ψ*(x)·Â·ψ(x) dx, or ⟨ψ|Â|ψ⟩ in Dirac notation.",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-truncation-renormalise",
       "front": "What goes wrong if a truncated expansion is used without renormalising?",
-      "back": "sum |c_n|^2 < 1, so the state is no longer normalised and probabilities do not sum to 1 until you divide by the norm.",
+      "back": "Σ |cₙ|² < 1, so the state is no longer normalised and probabilities do not sum to 1 until you divide by the norm.",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-dirac-normalized-state",
       "front": "Write the normalisation of an eigenstate in Dirac notation.",
-      "back": "<n|n> = 1.",
+      "back": "⟨n|n⟩ = 1.",
       "domain": "quantum-mechanics",
       "scope": "normalization"
     },
     {
       "id": "quantum-foundations-define-completeness",
       "front": "State the completeness of an orthonormal eigenbasis.",
-      "back": "Any square-integrable (physical) state can be expanded in it: psi = sum_n c_n*psi_n, with c_n = <n|psi>.",
+      "back": "Any square-integrable (physical) state can be expanded in it: ψ = Σₙ cₙ·ψₙ, with cₙ = ⟨n|ψ⟩.",
       "domain": "quantum-mechanics",
       "scope": "completeness"
     },
     {
       "id": "quantum-foundations-closure-position",
       "front": "Write the completeness (closure) relation in position space.",
-      "back": "sum_n psi_n*(x')*psi_n(x) = delta(x - x').",
+      "back": "Σₙ ψₙ*(x′)·ψₙ(x) = δ(x − x′).",
       "domain": "quantum-mechanics",
       "scope": "completeness"
     },
     {
       "id": "quantum-foundations-resolution-of-identity",
       "front": "Write the completeness relation in Dirac notation (resolution of the identity).",
-      "back": "sum_n |n><n| = I (discrete); integral |k><k| dk = I (continuous).",
+      "back": "Σₙ |n⟩⟨n| = Î (discrete);  ∫ |k⟩⟨k| dk = Î (continuous).",
       "domain": "quantum-mechanics",
       "scope": "completeness"
     },
@@ -739,21 +746,21 @@
     {
       "id": "quantum-foundations-plane-wave-closure",
       "front": "Give the completeness relation for the continuous basis of plane waves.",
-      "back": "integral (dk/2*pi)*e^{i*k*(x - x')} = delta(x - x').",
+      "back": "∫ (dk/2π)·e^{ik(x − x′)} = δ(x − x′).",
       "domain": "quantum-mechanics",
       "scope": "completeness"
     },
     {
       "id": "quantum-foundations-parseval",
       "front": "State Parseval's (Plancherel) theorem for an orthonormal expansion.",
-      "back": "Integral |psi(x)|^2 dx = sum_n |c_n|^2 - the norm is preserved between the position and eigenbasis representations.",
+      "back": "∫ |ψ(x)|² dx = Σₙ |cₙ|² — the norm is preserved between the position and eigenbasis representations.",
       "domain": "quantum-mechanics",
       "scope": "completeness"
     },
     {
       "id": "quantum-foundations-fourier-sine",
       "front": "Which classical orthogonal-series theorem is the completeness relation for the infinite-well eigenfunctions?",
-      "back": "The Fourier sine series: {sqrt(2/L)*sin(n*pi*x/L)} is a complete basis on [0,L].",
+      "back": "The Fourier sine series: {√(2/L)·sin(nπx/L)} is a complete basis on [0,L].",
       "domain": "quantum-mechanics",
       "scope": "completeness"
     },
@@ -766,7 +773,7 @@
     },
     {
       "id": "quantum-foundations-example-complete-set",
-      "front": "Give an example of a complete orthonormal set for L^2(R).",
+      "front": "Give an example of a complete orthonormal set for L²(R).",
       "back": "The Hermite-Gaussian functions (harmonic-oscillator eigenfunctions), or the plane waves with delta normalisation.",
       "domain": "quantum-mechanics",
       "scope": "completeness"
@@ -774,28 +781,28 @@
     {
       "id": "quantum-foundations-what-basis-buys",
       "front": "What does 'the eigenfunctions form a basis' let you compute?",
-      "back": "Any expectation value or dynamics via the expansion coefficients, e.g. <H> = sum |c_n|^2*E_n.",
+      "back": "Any expectation value or dynamics via the expansion coefficients, e.g. ⟨Ĥ⟩ = Σₙ |cₙ|²·Eₙ.",
       "domain": "quantum-mechanics",
       "scope": "completeness"
     },
     {
       "id": "quantum-foundations-projection-and-completeness",
       "front": "In what sense does a measurement 'project' a state, using completeness?",
-      "back": "Measurement projects onto the eigenstates of the measured observable; the resolution of the identity writes the probability of a subset of outcomes as <psi|P|psi>.",
+      "back": "Measurement projects onto the eigenstates of the measured observable; the resolution of the identity writes the probability of a subset of outcomes as ⟨ψ|P̂|ψ⟩.",
       "domain": "quantum-mechanics",
       "scope": "completeness"
     },
     {
       "id": "quantum-foundations-closure-proves-fourier",
       "front": "What does the closure/completeness relation prove in Fourier analysis?",
-      "back": "That any periodic function equals its Fourier series - the Dirichlet kernel tends to a delta function.",
+      "back": "That any periodic function equals its Fourier series — the Dirichlet kernel tends to a delta function.",
       "domain": "quantum-mechanics",
       "scope": "completeness"
     },
     {
       "id": "quantum-foundations-define-linear-operator",
-      "front": "Define a linear operator A.",
-      "back": "A map with A(alpha*psi + beta*phi) = alpha*A*psi + beta*A*phi for all complex alpha, beta and states psi, phi.",
+      "front": "Define a linear operator Â.",
+      "back": "A map with Â(α·ψ + β·φ) = α·Âψ + β·Âφ for all complex α, β and states ψ, φ.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
@@ -809,35 +816,35 @@
     {
       "id": "quantum-foundations-position-operator",
       "front": "Give the position operator and its action.",
-      "back": "The position operator acts by multiplication: X*psi(x) = x*psi(x).",
+      "back": "The position operator acts by multiplication: x̂·ψ(x) = x·ψ(x).",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-momentum-operator",
       "front": "Give the momentum operator in the position representation.",
-      "back": "p = -i*hbar*d/dx.",
+      "back": "p̂ = −iħ·∂/∂x.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-canonical-commutator",
       "front": "Write the canonical commutation relation.",
-      "back": "[x, p] = i*hbar.",
+      "back": "[x̂, p̂] = iħ.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-define-commutator",
-      "front": "Define the commutator [A, B].",
-      "back": "[A, B] = A*B - B*A.",
+      "front": "Define the commutator [Â, B̂].",
+      "back": "[Â, B̂] = ÂB̂ − B̂Â.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-define-hermitian",
       "front": "Define a Hermitian (self-adjoint) operator.",
-      "back": "A-dagger = A, equivalently <A*psi|phi> = <psi|A*phi> for all states psi, phi in the domain.",
+      "back": "Â† = Â, equivalently ⟨Âψ|φ⟩ = ⟨ψ|Âφ⟩ for all states ψ, φ in the domain.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
@@ -851,84 +858,84 @@
     {
       "id": "quantum-foundations-eigenvalue-equation",
       "front": "Write the eigenvalue equation for an observable operator.",
-      "back": "A*psi_a = a*psi_a; the a are the possible measured values.",
+      "back": "Â·ψ_a = a·ψ_a; the a are the possible measured values.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-adjoint-definition",
-      "front": "What is the adjoint A-dagger of an operator?",
-      "back": "The operator defined by <A-dagger*psi|phi> = <psi|A*phi> - the transpose conjugate in a matrix representation.",
+      "front": "What is the adjoint Â† of an operator?",
+      "back": "The operator defined by ⟨Â†ψ|φ⟩ = ⟨ψ|Âφ⟩ — the transpose conjugate in a matrix representation.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-product-hermitian",
       "front": "When is the product of two Hermitian operators Hermitian?",
-      "back": "Only when they commute ([A, B] = 0); otherwise the product is not Hermitian, though its symmetrised combination is.",
+      "back": "Only when they commute ([Â, B̂] = 0); otherwise the product is not Hermitian, though its symmetrised combination is.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-general-uncertainty",
-      "front": "Give the general uncertainty relation for two observables.",
-      "back": "dA*dB >= (1/2)*|<[A, B]>|; for position and momentum, dx*dp >= hbar/2.",
+      "front": "Give the general (Robertson) uncertainty relation for two observables.",
+      "back": "ΔA·ΔB ≥ ½·|⟨[Â, B̂]⟩|; for position and momentum, Δx·Δp ≥ ħ/2.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-expectation-dirac",
       "front": "Write the expectation value of an observable in Dirac notation.",
-      "back": "<A> = <psi|A|psi>.",
+      "back": "⟨Â⟩ = ⟨ψ|Â|ψ⟩.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-time-evolution-operator",
       "front": "State the time-evolution (unitary) operator and its form.",
-      "back": "|psi(t)> = U(t)|psi(0)> with U(t) = e^{-i*H*t/hbar}, unitary: U-dagger*U = I.",
+      "back": "|ψ(t)⟩ = Û(t)|ψ(0)⟩ with Û(t) = e^(−iĤt/ħ), unitary: Û†Û = Î.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-schrodinger-picture",
       "front": "Give the Schrodinger-picture equation for the state's time evolution.",
-      "back": "i*hbar*d/dt|psi(t)> = H|psi(t)>.",
+      "back": "iħ·d/dt|ψ(t)⟩ = Ĥ|ψ(t)⟩.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-ehrenfest",
       "front": "State the Ehrenfest theorem for position and momentum.",
-      "back": "d<x>/dt = <p>/m and d<p>/dt = -<dV/dx>, so expectation values obey Newton-like equations.",
+      "back": "d⟨x̂⟩/dt = ⟨p̂⟩/m and d⟨p̂⟩/dt = −⟨dV/dx⟩, so expectation values obey Newton-like equations.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-ladder-operators",
       "front": "Define the ladder (creation/annihilation) operators for the harmonic oscillator.",
-      "back": "a ~ (m*omega*x + i*p) and a-dagger ~ (m*omega*x - i*p), with [a, a-dagger] = 1; they change n by one: a-dagger|n> = sqrt(n+1)|n+1>.",
+      "back": "â ∝ (mω·x̂ + i·p̂) and â† ∝ (mω·x̂ − i·p̂), with [â, â†] = 1; they change n by one: â†|n⟩ = √(n+1)·|n+1⟩.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-angular-momentum-commutators",
       "front": "Give the angular-momentum commutators.",
-      "back": "[L_x, L_y] = i*hbar*L_z and cyclic permutations; [L^2, L_z] = 0.",
+      "back": "[L̂_x, L̂_y] = iħ·L̂_z and cyclic permutations; [L̂², L̂_z] = 0.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-projection-operator",
       "front": "What is a projection operator and its key property?",
-      "back": "P_n = |n><n|; it is Hermitian and idempotent (P^2 = P), with eigenvalues 0 and 1.",
+      "back": "P̂ₙ = |n⟩⟨n|; it is Hermitian and idempotent (P̂² = P̂), with eigenvalues 0 and 1.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-function-of-operator",
       "front": "How is a function of an operator defined?",
-      "back": "Via its spectral decomposition: f(A) = sum_n f(a_n)|n><n|, or by a power series for analytic f.",
+      "back": "Via its spectral decomposition: f(Â) = Σₙ f(aₙ)·|n⟩⟨n|, or by a power series for analytic f.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
@@ -949,13 +956,13 @@
     {
       "id": "quantum-foundations-bounded-unbounded",
       "front": "Distinguish bounded from unbounded operators and give a QM example.",
-      "back": "Bounded: ||A*psi|| <= C*||psi|| (e.g. a projection, a unitary). Unbounded: no such C, e.g. x, p, H - defined only on a dense domain, and domain subtleties govern self-adjointness.",
+      "back": "Bounded: ‖Âψ‖ ≤ C·‖ψ‖ (e.g. a projection, a unitary). Unbounded: no such C, e.g. x̂, p̂, Ĥ — defined only on a dense domain, and domain subtleties govern self-adjointness.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-nonzero-commutator-meaning",
-      "front": "What is the physical meaning of [A, B] not equal to 0?",
+      "front": "What is the physical meaning of [Â, B̂] ≠ 0?",
       "back": "A and B cannot be simultaneously measured to arbitrary precision: they have no common eigenbasis.",
       "domain": "quantum-mechanics",
       "scope": "operators"
@@ -963,21 +970,21 @@
     {
       "id": "quantum-foundations-momentum-generates-translations",
       "front": "Show that momentum is the generator of spatial translations.",
-      "back": "e^{-i*a*p/hbar}*psi(x) = psi(x - a): the momentum operator generates translations in x.",
+      "back": "e^(−i·a·p̂/ħ)·ψ(x) = ψ(x − a): the momentum operator generates translations in x.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-kinetic-energy-operator",
       "front": "What operator represents kinetic energy?",
-      "back": "T = p^2/(2m) = -(hbar^2/2m)*d^2/dx^2.",
+      "back": "T̂ = p̂²/(2m) = −(ħ²/2m)·∂²/∂x².",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
     {
       "id": "quantum-foundations-commutator-poisson",
       "front": "How is a commutator related to the classical Poisson bracket?",
-      "back": "Dirac's rule: [A, B] corresponds to i*hbar*{A, B}_PB - the commutator is (i*hbar) times the Poisson bracket.",
+      "back": "Dirac's rule: [Â, B̂] ↔ iħ·{A, B}_PB — the commutator is (iħ) times the Poisson bracket.",
       "domain": "quantum-mechanics",
       "scope": "operators"
     },
@@ -991,48 +998,48 @@
     {
       "id": "quantum-foundations-state-space-1d",
       "front": "What is the physical state space of a 1-D particle?",
-      "back": "The Hilbert space L^2(R) of square-integrable complex functions (up to a set of measure zero and a global phase).",
+      "back": "The Hilbert space L²(R) of square-integrable complex functions (up to a set of measure zero and a global phase).",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-inner-product",
       "front": "State the inner product of two wavefunctions.",
-      "back": "<phi|psi> = integral phi*(x)*psi(x)dx.",
+      "back": "⟨φ|ψ⟩ = ∫ φ*(x)·ψ(x) dx.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-inner-product-axioms",
       "front": "List the axioms of an inner product.",
-      "back": "Conjugate symmetry <phi|psi> = <psi|phi>*; linearity in the second argument; positive-definiteness <psi|psi> >= 0 with equality iff psi = 0.",
+      "back": "Conjugate symmetry ⟨φ|ψ⟩ = ⟨ψ|φ⟩*; linearity in the second argument; positive-definiteness ⟨ψ|ψ⟩ ≥ 0 with equality iff ψ = 0.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-completeness-meaning",
       "front": "What does 'complete' mean for a Hilbert space?",
-      "back": "Every Cauchy sequence in the norm converges to a limit inside the space - no holes. This is what distinguishes a Hilbert space from a mere inner-product space.",
+      "back": "Every Cauchy sequence in the norm converges to a limit inside the space — no holes. This is what distinguishes a Hilbert space from a mere inner-product space.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-norm-unity",
       "front": "What does the norm of a physical state vector equal?",
-      "back": "||psi|| = sqrt(<psi|psi>) = 1 (normalised).",
+      "back": "‖ψ‖ = √⟨ψ|ψ⟩ = 1 (normalised).",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-state-is-a-ray",
       "front": "Explain the physical equivalence of vectors differing by a global phase.",
-      "back": "psi and e^{i*theta}*psi give identical probabilities and expectation values, so a physical state is a ray - a one-dimensional subspace of the Hilbert space.",
+      "back": "ψ and e^{iθ}·ψ give identical probabilities and expectation values, so a physical state is a ray — a one-dimensional subspace of the Hilbert space.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-dimension",
-      "front": "What is the dimension of L^2(R)?",
+      "front": "What is the dimension of L²(R)?",
       "back": "Infinite-dimensional but separable: it admits a countable orthonormal basis.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
@@ -1040,42 +1047,42 @@
     {
       "id": "quantum-foundations-dual-space",
       "front": "Define the dual (bra) space.",
-      "back": "The space of continuous linear functionals on the Hilbert space; in Dirac notation each ket |psi> corresponds to a bra <psi|, its image under the antilinear Riesz map.",
+      "back": "The space of continuous linear functionals on the Hilbert space; in Dirac notation each ket |ψ⟩ corresponds to a bra ⟨ψ|, its image under the antilinear Riesz map.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-tensor-product",
       "front": "How is a composite system's Hilbert space built from its parts?",
-      "back": "As a tensor product H = H_A (x) H_B; product states are unentangled, and states not expressible as a product are entangled.",
+      "back": "As a tensor product H = H_A ⊗ H_B; product states are unentangled, and states not expressible as a product are entangled.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-why-complex",
       "front": "Why is the state space complex rather than real?",
-      "back": "Interference and time evolution (e^{-i*H*t/hbar}) require complex amplitudes; a real space cannot carry the phase relationships that produce interference.",
+      "back": "Interference and time evolution (e^(−iĤt/ħ)) require complex amplitudes; a real space cannot carry the phase relationships that produce interference.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-superposition-principle",
       "front": "State the superposition principle in Hilbert-space terms.",
-      "back": "Any normalised linear combination alpha|psi> + beta|phi> of physical states is again a physical state - the state space is a vector space.",
+      "back": "Any normalised linear combination α|ψ⟩ + β|φ⟩ of physical states is again a physical state — the state space is a vector space.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-rigged-hilbert",
       "front": "What subtlety do the non-normalisable eigenstates of the continuous spectrum create for the Hilbert space?",
-      "back": "Plane waves are not in L^2(R); they are handled with box or delta normalisation, or rigorously by the rigged Hilbert space (the Gelfand triple Phi subset H subset Phi').",
+      "back": "Plane waves are not in L²(R); they are handled with box or delta normalisation, or rigorously by the rigged Hilbert space (the Gelfand triple Φ ⊂ H ⊂ Φ′).",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-distinguishing-states",
       "front": "How do you distinguish two states in Hilbert space?",
-      "back": "By their inner product: orthogonal states (<phi|psi> = 0) are perfectly distinguishable; non-orthogonal states are not.",
+      "back": "By their inner product: orthogonal states (⟨φ|ψ⟩ = 0) are perfectly distinguishable; non-orthogonal states are not.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
@@ -1089,21 +1096,21 @@
     {
       "id": "quantum-foundations-density-operator",
       "front": "How are mixed (statistical) states represented, as opposed to pure states?",
-      "back": "By density operators rho (Hermitian, unit trace, positive semidefinite); a pure state is rho = |psi><psi|.",
+      "back": "By density operators ρ̂ (Hermitian, unit trace, positive semidefinite); a pure state is ρ̂ = |ψ⟩⟨ψ|.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-basis-closure",
       "front": "Give the closure of an orthonormal Hilbert-space basis.",
-      "back": "sum_n |n><n| = I, so any |psi> = sum_n |n><n|psi>.",
+      "back": "Σₙ |n⟩⟨n| = Î, so any |ψ⟩ = Σₙ |n⟩⟨n|ψ⟩.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
     {
       "id": "quantum-foundations-separability-significance",
       "front": "What is the physical significance of the Hilbert space being separable?",
-      "back": "It has a countable basis, so a state can be specified or approximated by countably many amplitudes - the theory is computable and measurable in principle.",
+      "back": "It has a countable basis, so a state can be specified or approximated by countably many amplitudes — the theory is computable and measurable in principle.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     },
@@ -1144,8 +1151,400 @@
     },
     {
       "id": "quantum-foundations-l2-meaning",
-      "front": "What does 'psi is in L^2' mean concretely?",
-      "back": "psi is square-integrable: integral |psi|^2 dx < infinity - exactly the condition that psi be normalisable.",
+      "front": "What does 'ψ ∈ L²' mean concretely?",
+      "back": "ψ is square-integrable: ∫ |ψ|² dx < ∞ — exactly the condition that ψ be normalisable.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-interference-intensity-identify",
+      "front": "I₁₂ = I₁ + I₂ + 2√(I₁I₂)·cos δ",
+      "back": "The two-slit interference intensity (the fringe pattern); δ is the phase difference between the two slit amplitudes.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-interference-intensity-state",
+      "front": "Write the intensity of a two-slit interference pattern as a function of the phase difference δ.",
+      "back": "I₁₂ = I₁ + I₂ + 2√(I₁I₂)·cos δ",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-eq-de-broglie-identify",
+      "front": "λ = h/p",
+      "back": "The de Broglie relation (matter wavelength).",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-eq-planck-einstein-identify",
+      "front": "E = hν = ħω",
+      "back": "The Planck-Einstein relation (photon energy).",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-eq-photon-momentum-identify",
+      "front": "p = h/λ = E/c",
+      "back": "The momentum of a photon.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-eq-fringe-maxima-identify",
+      "front": "d·sin θ = nλ",
+      "back": "The two-slit (grating) maxima condition.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-eq-fringe-spacing-identify",
+      "front": "Δy = λL/d",
+      "back": "The two-slit fringe spacing on a screen a distance L from slits spaced d.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-eq-de-broglie-energy-identify",
+      "front": "λ = h/√(2mE_k)",
+      "back": "The de Broglie wavelength expressed through kinetic energy.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-eq-free-dispersion-identify",
+      "front": "ħω = (ħk)²/(2m)",
+      "back": "The free-particle dispersion relation.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-eq-tdse-identify",
+      "front": "iħ·∂Ψ/∂t = −(ħ²/2m)·∂²Ψ/∂x² + V(x)·Ψ",
+      "back": "The (one-dimensional) time-dependent Schrodinger equation.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-eq-tise-identify",
+      "front": "−(ħ²/2m)·d²ψ/dx² + V(x)·ψ = E·ψ",
+      "back": "The time-independent Schrodinger equation.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-eq-tise-eigenvalue-identify",
+      "front": "Ĥψ = Eψ",
+      "back": "The TISE as a Hamiltonian eigenvalue equation.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-eq-stationary-solution-identify",
+      "front": "Ψ(x,t) = ψ(x)·e^(−iEt/ħ)",
+      "back": "The stationary-state (separation-of-variables) solution.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-eq-general-solution-identify",
+      "front": "Ψ(x,t) = Σₙ cₙ·ψₙ(x)·e^(−iEₙt/ħ)",
+      "back": "The general solution as a superposition of stationary states.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-eq-curvature-identify",
+      "front": "d²ψ/dx² = (2m/ħ²)·(V(x) − E)·ψ",
+      "back": "The curvature form of the TISE.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-eq-free-solution-identify",
+      "front": "ψ_k(x) = A·e^{ikx} + B·e^{−ikx},  E = (ħk)²/(2m)",
+      "back": "The free-particle TISE solution.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-eq-energy-levels-identify",
+      "front": "Eₙ = n²π²ħ²/(2mL²) = n²h²/(8mL²)",
+      "back": "The infinite square-well energy levels.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-eq-wavefunctions-identify",
+      "front": "ψₙ(x) = √(2/L)·sin(nπx/L)",
+      "back": "The normalised infinite square-well wavefunctions.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-eq-zero-point-identify",
+      "front": "E₁ = π²ħ²/(2mL²)",
+      "back": "The infinite-well zero-point energy.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-eq-level-spacing-identify",
+      "front": "ΔEₙ = (2n+1)π²ħ²/(2mL²)",
+      "back": "The spacing between adjacent infinite-well levels.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-eq-3d-box-identify",
+      "front": "E = (π²ħ²/(2mL²))·(n₁² + n₂² + n₃²)",
+      "back": "The 3-D cubic box energy levels.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-eq-expectation-position-identify",
+      "front": "⟨x⟩ = L/2,  ⟨p⟩ = 0",
+      "back": "The position and momentum expectation values in any infinite-well eigenstate.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-eq-expectation-position-state",
+      "front": "Write ⟨x⟩ and ⟨p⟩ for an infinite-well eigenstate.",
+      "back": "⟨x⟩ = L/2,  ⟨p⟩ = 0",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-eq-expectation-x2-identify",
+      "front": "⟨x²⟩ = L²·(1/3 − 1/(2n²π²))",
+      "back": "The mean-square position in the infinite well.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-eq-evanescent-tail-identify",
+      "front": "ψ ∝ e^(−κ|x|),  κ = √(2m(V₀ − E))/ħ",
+      "back": "The evanescent (exponentially decaying) tail of a bound state in a classically forbidden region.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-eq-normalisation-constant-identify",
+      "front": "A = √(2/L)",
+      "back": "The normalisation constant of the infinite-well eigenfunctions.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-eq-orthonormality-identify",
+      "front": "∫ ψₘ*(x)·ψₙ(x) dx = δ_mn",
+      "back": "The orthonormality relation of a discrete eigenbasis.",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
+      "id": "quantum-foundations-eq-dirac-orthonormality-identify",
+      "front": "⟨m|n⟩ = δ_mn",
+      "back": "Orthonormality in Dirac notation.",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
+      "id": "quantum-foundations-eq-delta-normalisation-identify",
+      "front": "⟨k|k′⟩ = δ(k − k′)",
+      "back": "The delta-function normalisation of continuous-spectrum states.",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
+      "id": "quantum-foundations-eq-sine-orthogonality-identify",
+      "front": "∫₀ᴸ sin(mπx/L)·sin(nπx/L) dx = (L/2)·δ_mn",
+      "back": "The orthogonality integral of the infinite-well sine functions.",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
+      "id": "quantum-foundations-eq-spherical-harmonics-identify",
+      "front": "∫ Y*_{l′m′}·Y_{lm} dΩ = δ_{ll′}·δ_{mm′}",
+      "back": "The orthonormality of the spherical harmonics.",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
+      "id": "quantum-foundations-eq-normalisation-identify",
+      "front": "∫ |ψ(x)|² dx = 1",
+      "back": "The normalisation condition for a wavefunction.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-eq-superposition-normalisation-identify",
+      "front": "Σₙ |cₙ|² = 1",
+      "back": "The normalisation of a superposition (Parseval).",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-eq-born-density-identify",
+      "front": "P(x) = |ψ(x)|²",
+      "back": "The Born probability density.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-eq-sine-normalisation-identify",
+      "front": "A = √(2/L)",
+      "back": "The normalisation constant of the infinite-well sine eigenstate.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-eq-gaussian-normalisation-identify",
+      "front": "A = (πa²)^(−1/4)",
+      "back": "The normalisation constant of a Gaussian wavefunction.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-eq-closure-identify",
+      "front": "Σₙ ψₙ*(x′)·ψₙ(x) = δ(x − x′)",
+      "back": "The completeness (closure) relation in position space.",
+      "domain": "quantum-mechanics",
+      "scope": "completeness"
+    },
+    {
+      "id": "quantum-foundations-eq-resolution-identity-identify",
+      "front": "Σₙ |n⟩⟨n| = Î",
+      "back": "The resolution of the identity (discrete completeness).",
+      "domain": "quantum-mechanics",
+      "scope": "completeness"
+    },
+    {
+      "id": "quantum-foundations-eq-continuous-identity-identify",
+      "front": "∫ |k⟩⟨k| dk = Î",
+      "back": "The resolution of the identity for a continuous basis.",
+      "domain": "quantum-mechanics",
+      "scope": "completeness"
+    },
+    {
+      "id": "quantum-foundations-eq-parseval-identify",
+      "front": "∫ |ψ(x)|² dx = Σₙ |cₙ|²",
+      "back": "Parseval's theorem.",
+      "domain": "quantum-mechanics",
+      "scope": "completeness"
+    },
+    {
+      "id": "quantum-foundations-eq-fourier-completeness-identify",
+      "front": "∫ (dk/2π)·e^{ik(x − x′)} = δ(x − x′)",
+      "back": "The completeness of the plane-wave (Fourier) basis.",
+      "domain": "quantum-mechanics",
+      "scope": "completeness"
+    },
+    {
+      "id": "quantum-foundations-eq-momentum-operator-identify",
+      "front": "p̂ = −iħ·∂/∂x",
+      "back": "The momentum operator in the position representation.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-eq-canonical-commutator-identify",
+      "front": "[x̂, p̂] = iħ",
+      "back": "The canonical commutation relation.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-eq-uncertainty-general-identify",
+      "front": "ΔA·ΔB ≥ ½·|⟨[Â, B̂]⟩|",
+      "back": "The general (Robertson) uncertainty relation.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-eq-uncertainty-heisenberg-identify",
+      "front": "Δx·Δp ≥ ħ/2",
+      "back": "The Heisenberg position-momentum uncertainty relation.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-eq-angular-momentum-commutator-identify",
+      "front": "[L̂_x, L̂_y] = iħ·L̂_z",
+      "back": "The angular-momentum commutator (and its cyclic permutations).",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-eq-time-evolution-operator-identify",
+      "front": "Û(t) = e^(−iĤt/ħ)",
+      "back": "The time-evolution (unitary) operator.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-eq-hermitian-condition-identify",
+      "front": "Â† = Â",
+      "back": "The Hermitian (self-adjoint) condition for an observable.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-eq-projection-operator-identify",
+      "front": "P̂ₙ = |n⟩⟨n|",
+      "back": "A projection operator.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-eq-spectral-decomposition-identify",
+      "front": "f(Â) = Σₙ f(aₙ)·|n⟩⟨n|",
+      "back": "The spectral decomposition of a function of an operator.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-eq-ehrenfest-identify",
+      "front": "d⟨x̂⟩/dt = ⟨p̂⟩/m,  d⟨p̂⟩/dt = −⟨∂V/∂x⟩",
+      "back": "The Ehrenfest theorem.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-eq-commutator-poisson-identify",
+      "front": "[Â, B̂] = iħ·{A, B}_PB",
+      "back": "Dirac's correspondence between the commutator and the Poisson bracket.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-eq-inner-product-identify",
+      "front": "⟨φ|ψ⟩ = ∫ φ*(x)·ψ(x) dx",
+      "back": "The inner product of two states.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-eq-norm-identify",
+      "front": "‖ψ‖ = √⟨ψ|ψ⟩ = 1",
+      "back": "Normalisation as unit norm.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-eq-density-operator-identify",
+      "front": "ρ̂ = Σᵢ pᵢ·|ψᵢ⟩⟨ψᵢ|",
+      "back": "A density operator (mixed state).",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
+      "id": "quantum-foundations-eq-tensor-product-identify",
+      "front": "H = H_A ⊗ H_B",
+      "back": "The tensor-product Hilbert space of a composite system.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
     }
