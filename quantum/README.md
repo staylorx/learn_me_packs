@@ -9,7 +9,7 @@ consume it without a custom import path.
 
 | Pack | License | Cards |
 |------|---------|-------|
-| `packs/quantum-foundations.json` | `CC0-1.0` | 219 |
+| `packs/quantum-foundations.json` | `CC0-1.0` | 251 |
 
 ## What is in it
 
@@ -19,14 +19,14 @@ independently (`--scope <name>`):
 
 | Scope | Topic | Cards |
 |-------|-------|-------|
-| `duality` | Wave–particle duality, de Broglie, complementarity, the classical limit | 35 |
-| `schrodinger` | The time-dependent and time-independent Schrödinger equation, stationary states, bound vs. scattering states | 27 |
-| `well` | The 1-D infinite and finite square wells, the 3-D box, zero-point energy, degeneracy | 36 |
-| `orthogonality` | Orthogonality and orthonormality of eigenfunctions, Sturm–Liouville, degeneracy | 19 |
-| `normalization` | The Born rule, the normalisation condition, unitary norm conservation | 18 |
-| `completeness` | Completeness and closure, the resolution of the identity, Parseval | 18 |
-| `operators` | Linear and Hermitian operators, commutators, uncertainty, the spectral theorem | 38 |
-| `hilbert` | The Hilbert space of states, the inner product, rays, tensor products, density operators | 28 |
+| `duality` | Wave–particle duality, de Broglie, complementarity, the classical limit | 47 |
+| `schrodinger` | The time-dependent and time-independent Schrödinger equation, stationary states, bound vs. scattering states | 29 |
+| `well` | The 1-D infinite and finite square wells, the 3-D box, zero-point energy, degeneracy | 40 |
+| `orthogonality` | Orthogonality and orthonormality of eigenfunctions, Sturm–Liouville, degeneracy | 21 |
+| `normalization` | The Born rule, the normalisation condition, unitary norm conservation | 24 |
+| `completeness` | Completeness and closure, the resolution of the identity, Parseval | 20 |
+| `operators` | Linear and Hermitian operators, commutators, uncertainty, the spectral theorem | 41 |
+| `hilbert` | The Hilbert space of states, the inner product, rays, tensor products, density operators | 29 |
 
 ## The card shapes
 
@@ -42,6 +42,14 @@ builds recall rather than recognition:
 | **name** | *"Which effect (1923) demonstrated that X-ray photons carry momentum…?"* | *The Compton effect, …* | description → term |
 | **compute** | *"What is the first excited state energy of the infinite well, relative to the ground state?"* | *E₂ = 4·E₁ …* | a quantity, not a definition |
 | **distinguish** | *"Distinguish completeness from orthogonality."* | *Orthogonality: … Completeness: …* | contrast the two ideas that get conflated |
+| **drill** | *"An electron accelerates through 50 V. Find its de Broglie wavelength."* | *λ = h/√(2mₑE) ≈ 0.173 nm.* | a number, worked out |
+
+**Numerical drills.** Alongside the concept cards, each topic carries **drill**
+cards that ask for a computed value — the de Broglie wavelength of a 100 eV
+electron, `E₁` for an electron in a 1 nm well, the normalisation constant of
+`ψ = A·x`, the minimum `Δp` for a given `Δx`, and so on — each with the worked
+result. Four constant cards (ħ, hc ≈ 1240 eV·nm, mₑ, 1 eV in joules) give the
+numbers the drills need.
 
 **Mathematics.** Every key formula appears **on its own card**, ready to
 recognise or to reproduce, in proper notation (ħ, ψ, ∫, Σ, ⟨·|·⟩, δ, ∂, ⊗) rather

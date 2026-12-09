@@ -2,14 +2,15 @@
 
 ## What the deck is
 
-A graduate-level concept deck for the **foundations of quantum mechanics**: 219
+A graduate-level concept deck for the **foundations of quantum mechanics**: 251
 one-fact cards grouped into eight topic scopes, in the learn_me `DeckDocument`
 interchange format. It covers wave–particle duality, the time-dependent and
 time-independent Schrödinger equations, one-dimensional potential wells, and the
 linear-algebraic structure of the theory (Hilbert space, linear operators,
 orthogonality, normalisation, completeness). Every key equation appears on its
 own card, in Unicode maths, in both directions (recognise the equation, and
-state it from the name).
+state it from the name), and each topic carries numerical **drill** cards with
+worked values.
 
 ## Sources
 
@@ -46,19 +47,20 @@ references:
   `normalization`, `completeness`, `operators`, `hilbert`.
 - **License:** `CC0-1.0` (facts, in original wording).
 
-## Revision — the maths pass (2026-12-09)
+## Revision — concept, then maths, then drills (2026-12-09)
 
-The first cut stated formulas in ASCII (`hbar`, `psi`, `E_n`). This revision
-puts every formula on its own card in proper Unicode notation and adds a
-recognise-the-equation card per formula, so a student meets the equations as
-things to read and write rather than only to describe. Card ids are the file's
-`id` (the engine matches on it), so a re-import refreshes the facts of the
-existing 162 cards in place and adds the new equation cards — no duplicates.
+The first cut stated formulas in ASCII (`hbar`, `psi`, `E_n`). The second revision
+put every formula on its own card in proper Unicode notation and added a
+recognise-the-equation card per formula. The third added numerical **drill**
+cards (a computed value per topic) plus four constant cards. Card ids are the
+file's `id` (the engine matches on it), so a re-import refreshes the facts of the
+existing cards in place and adds the new ones — no duplicates.
 
 ## Verification
 
 Imported end-to-end through the engine's own `JsonDeckParser` into a scratch
-store: all 219 cards imported with no issues; each of the eight scopes reads
-independently (`--scope`); and the update path was measured — importing the
-earlier 162-card file and then this one reuses all 162 (facts refreshed in
-place) and adds 57, for 219 total, with no duplicated cards.
+store: all 251 cards imported with no issues; each of the eight scopes reads
+independently (`--scope`); and the update path was measured twice — importing the
+162-card file, then the 219-card file, then this one reuses every existing card
+(facts refreshed in place) and adds only the new ones, ending at 251 with no
+duplicated cards.

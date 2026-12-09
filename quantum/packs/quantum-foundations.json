@@ -1157,6 +1157,230 @@
       "scope": "hilbert"
     },
     {
+      "id": "quantum-foundations-const-hbar",
+      "front": "What is the reduced Planck constant ħ (numerically)?",
+      "back": "ħ = h/2π = 1.055×10⁻³⁴ J·s.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-const-hc",
+      "front": "Give the product hc in eV·nm, handy for photon energies.",
+      "back": "hc ≈ 1240 eV·nm, so E[eV] ≈ 1240/λ[nm].",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-const-electron-mass",
+      "front": "Give the electron rest mass in kilograms.",
+      "back": "mₑ = 9.109×10⁻³¹ kg.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-const-ev",
+      "front": "Convert 1 eV into joules.",
+      "back": "1 eV = 1.602×10⁻¹⁹ J.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-drill-electron-wavelength",
+      "front": "An electron (mₑ = 9.109×10⁻³¹ kg) moves at 1.0×10⁶ m/s. Find its de Broglie wavelength.",
+      "back": "λ = h/(mₑv) = 6.626×10⁻³⁴/(9.109×10⁻³¹ × 1.0×10⁶) ≈ 7.3×10⁻¹⁰ m ≈ 0.73 nm.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-drill-electron-100ev",
+      "front": "Find the de Broglie wavelength of an electron with kinetic energy 100 eV.",
+      "back": "λ = h/√(2mₑE) = 1.226 nm/√(V) = 1.226/10 ≈ 0.123 nm.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-drill-ball-wavelength",
+      "front": "A 1.0 kg ball moves at 10 m/s. Find its de Broglie wavelength and interpret it.",
+      "back": "λ = h/(mv) = 6.626×10⁻³⁴/10 ≈ 6.6×10⁻³⁵ m — unmeasurably small; classical behaviour.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-drill-photon-energy-500nm",
+      "front": "Find the photon energy (in eV) of 500 nm light.",
+      "back": "E = hc/λ = 1240 eV·nm / 500 nm ≈ 2.48 eV.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-drill-photon-momentum",
+      "front": "Find the momentum of a photon of wavelength 0.10 nm.",
+      "back": "p = h/λ = 6.626×10⁻³⁴/1.0×10⁻¹⁰ ≈ 6.6×10⁻²⁴ kg·m/s.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-drill-fringe-spacing",
+      "front": "Two slits 0.50 mm apart, screen 2.0 m away, λ = 600 nm. Find the fringe spacing.",
+      "back": "Δy = λL/d = (600×10⁻⁹ × 2.0)/(0.50×10⁻³) ≈ 2.4×10⁻³ m = 2.4 mm.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-drill-electron-50v",
+      "front": "An electron is accelerated through 50 V. Find its de Broglie wavelength.",
+      "back": "λ = 1.226 nm/√(V) = 1.226/√50 ≈ 0.173 nm.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-drill-electron-speed-1nm",
+      "front": "Find the speed of an electron whose de Broglie wavelength is 1.0 nm.",
+      "back": "v = h/(mₑλ) = 6.626×10⁻³⁴/(9.109×10⁻³¹ × 1.0×10⁻⁹) ≈ 7.3×10⁵ m/s.",
+      "domain": "quantum-mechanics",
+      "scope": "duality"
+    },
+    {
+      "id": "quantum-foundations-drill-free-wavenumber",
+      "front": "A free electron has energy 2.0 eV. Find its wavenumber k.",
+      "back": "k = p/ħ = √(2mₑE)/ħ; p ≈ 7.6×10⁻²⁵ kg·m/s, so k ≈ 7.2×10⁹ m⁻¹.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-drill-phase-frequency",
+      "front": "A stationary state has E = 3.0 eV. Find the angular frequency of its phase e^(−iEt/ħ).",
+      "back": "ω = E/ħ = (3.0 × 1.602×10⁻¹⁹)/1.055×10⁻³⁴ ≈ 4.6×10¹⁵ rad/s.",
+      "domain": "quantum-mechanics",
+      "scope": "schrodinger"
+    },
+    {
+      "id": "quantum-foundations-drill-e1-1nm",
+      "front": "Find the ground-state energy E₁ of an electron in an infinite well of width L = 1.0 nm.",
+      "back": "E₁ = h²/(8mₑL²) = 6.02×10⁻²⁰ J ≈ 0.38 eV.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-drill-e2-gap-1nm",
+      "front": "For that 1.0 nm well, find E₂ and the gap E₂ − E₁.",
+      "back": "E₂ = 4E₁ ≈ 1.51 eV; the gap E₂ − E₁ = 3E₁ ≈ 1.13 eV.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-drill-e1-01nm",
+      "front": "Find E₁ for an electron in an infinite well of width L = 0.10 nm.",
+      "back": "E₁ = h²/(8mₑL²) = 6.02×10⁻¹⁸ J ≈ 37.6 eV.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-drill-classical-ball-well",
+      "front": "A 1.0 g particle is in a 10 cm infinite well. Find E₁ and interpret it.",
+      "back": "E₁ = h²/(8mL²) ≈ 5.5×10⁻⁶³ J ≈ 3.4×10⁻⁴⁴ eV — unobservably small; the classical limit.",
+      "domain": "quantum-mechanics",
+      "scope": "well"
+    },
+    {
+      "id": "quantum-foundations-drill-sine-orthogonal",
+      "front": "Evaluate ∫₀ᴸ sin(2πx/L)·sin(3πx/L) dx.",
+      "back": "0 — different m and n are orthogonal (m ≠ n makes the integral vanish).",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
+      "id": "quantum-foundations-drill-sine-normalised",
+      "front": "Evaluate ∫₀ᴸ sin²(2πx/L) dx.",
+      "back": "L/2 — the normalisation of an infinite-well eigenfunction.",
+      "domain": "quantum-mechanics",
+      "scope": "orthogonality"
+    },
+    {
+      "id": "quantum-foundations-drill-normalize-x",
+      "front": "Normalise ψ(x) = A·x on 0 ≤ x ≤ a.",
+      "back": "∫₀^a A²x² dx = A²a³/3 = 1 ⇒ A = √(3/a³).",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-drill-normalize-x-mean",
+      "front": "For the normalised ψ = √(3/a³)·x on 0 ≤ x ≤ a, find ⟨x⟩.",
+      "back": "⟨x⟩ = ∫₀^a x·|ψ|² dx = (3/a³)·(a⁴/4) = 3a/4.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-drill-normalize-quadratic",
+      "front": "Normalise ψ(x) = A·x(1−x) on 0 ≤ x ≤ 1.",
+      "back": "∫₀¹ A²x²(1−x)² dx = A²/30 = 1 ⇒ A = √30.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-drill-normalize-gaussian",
+      "front": "Normalise ψ(x) = A·e^(−x²/(2a²)) over all x.",
+      "back": "A = (πa²)^(−1/4).",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-drill-superposition-c",
+      "front": "For ψ = (1/√3)ψ₁ + c·ψ₂ with orthonormal ψₙ, find |c|.",
+      "back": "|c|² = 1 − 1/3 = 2/3 ⇒ |c| = √(2/3) ≈ 0.82.",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-drill-sine-constant",
+      "front": "Normalise ψ(x) = A·sin(πx/L) on [0,L].",
+      "back": "A = √(2/L).",
+      "domain": "quantum-mechanics",
+      "scope": "normalization"
+    },
+    {
+      "id": "quantum-foundations-drill-missing-coefficient",
+      "front": "A normalised state has |c₁|² = 0.5 and |c₂|² = 0.3, with one further coefficient c₃. Find |c₃|².",
+      "back": "|c₃|² = 1 − 0.5 − 0.3 = 0.2.",
+      "domain": "quantum-mechanics",
+      "scope": "completeness"
+    },
+    {
+      "id": "quantum-foundations-drill-verify-normalisation",
+      "front": "Verify that ψ = ½ψ₁ + (√3/2)ψ₂ is normalised (orthonormal basis).",
+      "back": "|c₁|² + |c₂|² = ¼ + ¾ = 1 — normalised.",
+      "domain": "quantum-mechanics",
+      "scope": "completeness"
+    },
+    {
+      "id": "quantum-foundations-drill-compute-commutator",
+      "front": "Compute [x̂, p̂]ψ for p̂ = −iħ·d/dx.",
+      "back": "x̂p̂ψ − p̂x̂ψ = −iħxψ′ + iħ(xψ)′ = iħψ, so [x̂, p̂] = iħ.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-drill-momentum-expectation",
+      "front": "Find ⟨p̂⟩ for the state ψ(x) = e^{ikx}.",
+      "back": "p̂ψ = ħk·e^{ikx}, so ⟨p̂⟩ = ħk.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-drill-minimum-dp",
+      "front": "If Δx = 0.10 nm, find the minimum Δp from Δx·Δp ≥ ħ/2.",
+      "back": "Δp ≥ ħ/(2Δx) = 1.055×10⁻³⁴/(2×10⁻¹⁰) ≈ 5.3×10⁻²⁵ kg·m/s.",
+      "domain": "quantum-mechanics",
+      "scope": "operators"
+    },
+    {
+      "id": "quantum-foundations-drill-orthogonal-probability",
+      "front": "Two states satisfy ⟨ψ|φ⟩ = 0. The system is prepared in |ψ⟩. Find the probability of measuring |φ⟩.",
+      "back": "0 — orthogonal states are perfectly distinguishable; the projection ⟨φ|ψ⟩ vanishes.",
+      "domain": "quantum-mechanics",
+      "scope": "hilbert"
+    },
+    {
       "id": "quantum-foundations-interference-intensity-identify",
       "front": "I₁₂ = I₁ + I₂ + 2√(I₁I₂)·cos δ",
       "back": "The two-slit interference intensity (the fringe pattern); δ is the phase difference between the two slit amplitudes.",
