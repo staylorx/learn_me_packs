@@ -2,7 +2,7 @@
   "deck": "quantum-foundations",
   "source_license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-  "source": "Curated graduate-level foundations of quantum mechanics: wave-particle duality, the time-independent Schrodinger equation, one-dimensional potential wells, and the linear-algebraic structure (Hilbert space, operators, orthogonality, normalisation, completeness)",
+  "source": "Curated graduate-level foundations of quantum mechanics for engineers, scientists and programmers: wave-particle duality, the Schrodinger equation, one-dimensional wells, the linear-algebraic structure (Hilbert space, operators, orthogonality, normalisation, completeness), spin, perturbation theory, quantum computing, numerical methods, the hydrogen atom, and the physical constants",
   "provenance": {
     "source_url": "https://en.wikipedia.org/wiki/Mathematical_formulation_of_quantum_mechanics",
     "generated_by": "learn_me pack curator (hand-authored DeckDocument)",
@@ -1155,34 +1155,6 @@
       "back": "ψ is square-integrable: ∫ |ψ|² dx < ∞ — exactly the condition that ψ be normalisable.",
       "domain": "quantum-mechanics",
       "scope": "hilbert"
-    },
-    {
-      "id": "quantum-foundations-const-hbar",
-      "front": "What is the reduced Planck constant ħ (numerically)?",
-      "back": "ħ = h/2π = 1.055×10⁻³⁴ J·s.",
-      "domain": "quantum-mechanics",
-      "scope": "duality"
-    },
-    {
-      "id": "quantum-foundations-const-hc",
-      "front": "Give the product hc in eV·nm, handy for photon energies.",
-      "back": "hc ≈ 1240 eV·nm, so E[eV] ≈ 1240/λ[nm].",
-      "domain": "quantum-mechanics",
-      "scope": "duality"
-    },
-    {
-      "id": "quantum-foundations-const-electron-mass",
-      "front": "Give the electron rest mass in kilograms.",
-      "back": "mₑ = 9.109×10⁻³¹ kg.",
-      "domain": "quantum-mechanics",
-      "scope": "duality"
-    },
-    {
-      "id": "quantum-foundations-const-ev",
-      "front": "Convert 1 eV into joules.",
-      "back": "1 eV = 1.602×10⁻¹⁹ J.",
-      "domain": "quantum-mechanics",
-      "scope": "duality"
     },
     {
       "id": "quantum-foundations-drill-electron-wavelength",
@@ -2604,6 +2576,76 @@
       "back": "2n² = 18.",
       "domain": "quantum-mechanics",
       "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-const-epsilon0",
+      "front": "Give the vacuum permittivity ε₀ (numerically).",
+      "back": "ε₀ = 8.85×10⁻¹² F/m.",
+      "domain": "quantum-mechanics",
+      "scope": "constants"
+    },
+    {
+      "id": "quantum-foundations-const-h",
+      "front": "Give the Planck constant h (numerically).",
+      "back": "h = 6.63×10⁻³⁴ J·s.",
+      "domain": "quantum-mechanics",
+      "scope": "constants"
+    },
+    {
+      "id": "quantum-foundations-const-hbar",
+      "front": "Give the reduced Planck constant ħ (numerically).",
+      "back": "ħ = h/2π = 1.05×10⁻³⁴ J·s.",
+      "domain": "quantum-mechanics",
+      "scope": "constants"
+    },
+    {
+      "id": "quantum-foundations-const-c",
+      "front": "Give the speed of light in vacuum c (numerically).",
+      "back": "c = 3.00×10⁸ m/s.",
+      "domain": "quantum-mechanics",
+      "scope": "constants"
+    },
+    {
+      "id": "quantum-foundations-const-charge",
+      "front": "Give the elementary charge e (numerically).",
+      "back": "e = 1.60×10⁻¹⁹ C.",
+      "domain": "quantum-mechanics",
+      "scope": "constants"
+    },
+    {
+      "id": "quantum-foundations-const-electron-mass",
+      "front": "Give the electron rest mass mₑ (numerically).",
+      "back": "mₑ = 9.11×10⁻³¹ kg.",
+      "domain": "quantum-mechanics",
+      "scope": "constants"
+    },
+    {
+      "id": "quantum-foundations-const-proton-mass",
+      "front": "Give the proton rest mass m_p (numerically).",
+      "back": "m_p = 1.67×10⁻²⁷ kg.",
+      "domain": "quantum-mechanics",
+      "scope": "constants"
+    },
+    {
+      "id": "quantum-foundations-const-kboltzmann",
+      "front": "Give the Boltzmann constant k_B (numerically).",
+      "back": "k_B = 1.38×10⁻²³ J/K.",
+      "domain": "quantum-mechanics",
+      "scope": "constants"
+    },
+    {
+      "id": "quantum-foundations-const-ev",
+      "front": "Give the electronvolt in joules.",
+      "back": "1 eV = 1.60×10⁻¹⁹ J.",
+      "domain": "quantum-mechanics",
+      "scope": "constants"
+    },
+    {
+      "id": "quantum-foundations-const-hc",
+      "front": "Give the product hc in eV·nm, handy for photon energies.",
+      "back": "hc ≈ 1240 eV·nm, so E[eV] ≈ 1240/λ[nm].",
+      "domain": "quantum-mechanics",
+      "scope": "constants"
     },
     {
       "id": "quantum-foundations-interference-intensity-identify",

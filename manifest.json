@@ -15,8 +15,8 @@
       ],
       "age": "18+",
       "license": "CC0-1.0",
-      "cards": 426,
-      "source": "Curated graduate-level foundations of quantum mechanics: wave-particle duality, the time-independent Schrodinger equation, one-dimensional potential wells, and the linear-algebraic structure (Hilbert space, operators, orthogonality, normalisation, completeness)",
+      "cards": 432,
+      "source": "Curated graduate-level foundations of quantum mechanics for engineers, scientists and programmers: wave-particle duality, the Schrodinger equation, one-dimensional wells, the linear-algebraic structure (Hilbert space, operators, orthogonality, normalisation, completeness), spin, perturbation theory, quantum computing, numerical methods, the hydrogen atom, and the physical constants",
       "source_url": "https://en.wikipedia.org/wiki/Mathematical_formulation_of_quantum_mechanics"
     },
     {

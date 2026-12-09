@@ -3,7 +3,7 @@
 ## What the deck is
 
 A graduate-level concept deck for the **foundations of quantum mechanics**:
-426 one-fact cards grouped into thirteen topic scopes, in the learn_me
+432 one-fact cards grouped into fourteen topic scopes, in the learn_me
 `DeckDocument` interchange format. Written for **engineers, scientists and
 programmers**: the formalism as usable linear algebra, carried through the
 canonical solvable systems (wells, the oscillator, the hydrogen atom), the
@@ -47,7 +47,7 @@ references:
   not already asked for by a prose card, `-state` (front = the prompt).
 - **Scopes:** `duality`, `schrodinger`, `well`, `orthogonality`,
   `normalization`, `completeness`, `operators`, `hilbert`, `spin`, `perturbation`,
-  `qinfo`, `computational`, `hydrogen`.
+  `qinfo`, `computational`, `hydrogen`, `constants`.
 - **License:** `CC0-1.0` (facts, in original wording).
 
 ## Revision history (2026-12-09)
@@ -71,6 +71,11 @@ references:
    split-operator evolution) and the **hydrogen** scope (the atom, `Eₙ = −13.6/n²`,
    degeneracy, spectra, selection rules). The pack is then closed — further
    topics (scattering, path integrals, relativistic QM) belong in separate packs.
+7. Constants: a dedicated **constants** scope holding the physical constants in
+   Unicode notation — ε₀, h, ħ, c, e, mₑ, m_p, k_B, the electronvolt and hc
+   (values checked against CODATA to three significant figures). The four that
+   had lived inside `duality` were moved here under their existing ids, so a
+   re-import refreshes them in place rather than duplicating them.
 
 Card ids are the file's `id` (the engine matches on it), so a re-import refreshes
 the facts of the existing cards in place and adds the new ones — no duplicates.
@@ -78,7 +83,7 @@ the facts of the existing cards in place and adds the new ones — no duplicates
 ## Verification
 
 Imported end-to-end through the engine's own `JsonDeckParser` into a scratch
-store: all 426 cards imported with no issues; each of the thirteen scopes reads
+store: all 432 cards imported with no issues; each of the fourteen scopes reads
 independently (`--scope`); and the update path was measured at every revision —
 importing each earlier file in turn reuses every existing card (facts refreshed
-in place) and adds only the new ones, ending at 426 with no duplicated cards.
+in place) and adds only the new ones, ending at 432 with no duplicated cards.

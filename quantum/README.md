@@ -16,12 +16,12 @@ assumes no physics beyond the motivation.
 
 | Pack | License | Cards |
 |------|---------|-------|
-| `packs/quantum-foundations.json` | `CC0-1.0` | 426 |
+| `packs/quantum-foundations.json` | `CC0-1.0` | 432 |
 
 ## What is in it
 
 The deck teaches the **conceptual and linear-algebraic core** of quantum
-mechanics, one fact per card, grouped into thirteen scopes a student can study
+mechanics, one fact per card, grouped into fourteen scopes a student can study
 independently (`--scope <name>`):
 
 | Scope | Topic | Cards |
@@ -39,6 +39,7 @@ independently (`--scope <name>`):
 | `qinfo` | Quantum information and computing: qubits, the Bloch sphere, gates, entanglement, no-cloning, teleportation, Grover and Shor | 25 |
 | `computational` | Numerical quantum mechanics: the discrete Hamiltonian, finite differences, FFT/momentum space, sparse diagonalization, time evolution | 21 |
 | `hydrogen` | The hydrogen atom: the radial equation, quantum numbers, `Eₙ = −13.6/n²`, degeneracy `n²`, spectra, allowed transitions | 25 |
+| `constants` | The physical constants: ε₀, h, ħ, c, e, mₑ, m_p, k_B, the electronvolt, and hc | 10 |
 
 ## The card shapes
 
@@ -81,7 +82,7 @@ Eₙ = n²π²ħ²/(2mL²), the orthonormality integral, the resolution of the i
 written, not merely described.
 
 **Scope = topic.** Each card carries `domain: quantum-mechanics` and a `scope`
-naming one of the thirteen topics above. A deck that mixes scopes is read one scope
+naming one of the fourteen topics above. A deck that mixes scopes is read one scope
 at a time (`learn_me … study due --deck quantum-foundations --scope well`); the
 scope is the unit the deck is studied under.
 
