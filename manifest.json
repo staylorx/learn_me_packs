@@ -3,6 +3,23 @@
   "version": 1,
   "packs": [
     {
+      "id": "quantum-foundations",
+      "file": "quantum/packs/quantum-foundations.json",
+      "title": "Foundations of Quantum Mechanics",
+      "subject": "physics",
+      "tags": [
+        "physics",
+        "quantum-mechanics",
+        "graduate",
+        "linear-algebra"
+      ],
+      "age": "18+",
+      "license": "CC0-1.0",
+      "cards": 162,
+      "source": "Curated graduate-level foundations of quantum mechanics: wave-particle duality, the time-independent Schrodinger equation, one-dimensional potential wells, and the linear-algebraic structure (Hilbert space, operators, orthogonality, normalisation, completeness)",
+      "source_url": "https://en.wikipedia.org/wiki/Mathematical_formulation_of_quantum_mechanics"
+    },
+    {
       "id": "us-extra-2020-2024",
       "file": "fcc_radio/packs/extra_2020-2024.json",
       "title": "US Amateur Radio Extra (2020-2024)",
