@@ -1766,6 +1766,349 @@
       "scope": "hilbert"
     },
     {
+      "id": "quantum-foundations-spin-half-value",
+      "front": "What is the spin quantum number of an electron, and what values can mₛ take?",
+      "back": "s = ½; mₛ = +½ or −½, so S_z = ±ħ/2.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-commutators",
+      "front": "Give the commutation relations for the spin operators.",
+      "back": "[Ŝᵢ, Ŝⱼ] = iħ·εᵢⱼₖ·Ŝₖ — the same su(2) algebra as orbital angular momentum.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-s-squared",
+      "front": "What is the eigenvalue of Ŝ² for a spin-½ particle?",
+      "back": "s(s+1)·ħ² = (3/4)·ħ².",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-sz-eigenvalues",
+      "front": "What are the eigenvalues of Ŝ_z for spin ½?",
+      "back": "±ħ/2, with eigenstates |↑⟩ (mₛ=+½) and |↓⟩ (mₛ=−½).",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-pauli-matrices",
+      "front": "Write the three Pauli matrices.",
+      "back": "σₓ = [[0,1],[1,0]], σᵧ = [[0,−i],[i,0]], σ_z = [[1,0],[0,−1]].",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-as-pauli",
+      "front": "Express the spin operator Ŝ in terms of the Pauli matrices.",
+      "back": "Ŝ = (ħ/2)·σ, where σ is the vector of Pauli matrices (σₓ, σᵧ, σ_z).",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-pauli-square-anticommutator",
+      "front": "What is σᵢ², and what is the anticommutator of two Pauli matrices?",
+      "back": "σᵢ² = I, and {σᵢ, σⱼ} = 2·δᵢⱼ·I.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-pauli-commutator",
+      "front": "Give the commutator of two Pauli matrices.",
+      "back": "[σᵢ, σⱼ] = 2i·εᵢⱼₖ·σₖ.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spinor",
+      "front": "How is a spin-½ state written?",
+      "back": "As a two-component spinor χ = a|↑⟩ + b|↓⟩ = (a, b)ᵀ, normalised: |a|² + |b|² = 1.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-measurement-probability",
+      "front": "For χ = a|↑⟩ + b|↓⟩, give the probability of measuring S_z = +ħ/2.",
+      "back": "|a|² = |⟨↑|χ⟩|² (and |b|² for −ħ/2).",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-ladder",
+      "front": "What do the spin ladder operators do to |↑⟩ and |↓⟩?",
+      "back": "S₊|↓⟩ = ħ|↑⟩ and S₋|↑⟩ = ħ|↓⟩ — S₊ raises mₛ, S₋ lowers it.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-stern-gerlach",
+      "front": "What did the Stern-Gerlach experiment demonstrate?",
+      "back": "That spin is quantised: a beam of atoms splits into a discrete number of components (two, for spin ½), with no classical analogue.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-intrinsic",
+      "front": "How does spin differ from orbital angular momentum?",
+      "back": "Spin is intrinsic — not a function of position or momentum — has no classical counterpart, and admits half-integer values.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-magnetic-moment",
+      "front": "Give the electron's spin magnetic moment in terms of its spin.",
+      "back": "μ = −g·(e/2mₑ)·S with g ≈ 2, so μ_z = ∓(eħ/2mₑ) = ∓μ_B for mₛ = ±½.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-bohr-magneton",
+      "front": "Define the Bohr magneton.",
+      "back": "μ_B = eħ/(2mₑ) = 9.274×10⁻²⁴ J/T — the natural unit of atomic magnetic moments.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-gyromagnetic-ratio",
+      "front": "What is the gyromagnetic ratio relating the electron's spin to its magnetic moment?",
+      "back": "γ = −g·(e/2mₑ) with g ≈ 2; the relation is μ = γ·S.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-total-j",
+      "front": "How are orbital and spin angular momentum combined?",
+      "back": "Into total angular momentum Ĵ = L̂ + Ŝ, with eigenvalues j and mⱼ and the same algebra [Ĵᵢ, Ĵⱼ] = iħ·εᵢⱼₖ·Ĵₖ.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-two-spin-singlet-triplet",
+      "front": "Combining two spin-½ particles gives which total spins?",
+      "back": "s = 1 (a triplet: m = −1, 0, +1) and s = 0 (a singlet) — four states in total.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-qubit",
+      "front": "Why is a spin-½ a natural qubit?",
+      "back": "Its two orthonormal states |↑⟩, |↓⟩ span a 2-D Hilbert space — exactly a qubit; any state is a point on the Bloch sphere.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-zeeman-hamiltonian",
+      "front": "Write the Zeeman Hamiltonian for a spin in a magnetic field B along z.",
+      "back": "Ĥ = −μ·B = γ·B·Ŝ_z, giving energies ±½·γ·B·ħ, i.e. a splitting g·μ_B·B.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-spin-basis-orthonormal",
+      "front": "Are |↑⟩ and |↓⟩ orthonormal?",
+      "back": "Yes: ⟨↑|↑⟩ = ⟨↓|↓⟩ = 1 and ⟨↑|↓⟩ = 0 — an orthonormal basis of the spin space.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-pt-setup",
+      "front": "State the setup of time-independent perturbation theory.",
+      "back": "Split Ĥ = Ĥ₀ + λĤ′, where Ĥ₀ is exactly solvable and λĤ′ is a small perturbation; expand the energies and states in powers of λ.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-first-order-energy",
+      "front": "Give the first-order energy shift.",
+      "back": "Eₙ⁽¹⁾ = ⟨n⁰|Ĥ′|n⁰⟩ — the perturbation's expectation value in the unperturbed state.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-first-order-state",
+      "front": "Give the first-order correction to the wavefunction.",
+      "back": "|n⁽¹⁾⟩ = Σ_{m≠n} (⟨m⁰|Ĥ′|n⁰⟩ / (Eₙ⁰ − Eₘ⁰))·|m⁰⟩.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-second-order-energy",
+      "front": "Give the second-order energy shift.",
+      "back": "Eₙ⁽²⁾ = Σ_{m≠n} |⟨m⁰|Ĥ′|n⁰⟩|² / (Eₙ⁰ − Eₘ⁰).",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-second-order-ground",
+      "front": "What is the sign of the second-order shift for the non-degenerate ground state?",
+      "back": "It is ≤ 0 — the ground state is always pushed down at second order (no first-order shift cancels it).",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-validity",
+      "front": "When is perturbation theory valid?",
+      "back": "When the perturbation is small compared with the level spacings — |⟨m|Ĥ′|n⟩| ≪ |Eₙ⁰ − Eₘ⁰|; the series is asymptotic.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-degenerate-why",
+      "front": "Why does the non-degenerate formula fail for a degenerate level?",
+      "back": "Because Eₙ⁰ = Eₘ⁰ for degenerate partner states, so the energy denominators vanish and the expansion is singular.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-degenerate-method",
+      "front": "How is degenerate perturbation theory done?",
+      "back": "Diagonalize Ĥ′ within the degenerate subspace: its eigenvalues are the first-order splittings, and its eigenvectors are the correct zeroth-order states.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-secular-equation",
+      "front": "What is the secular equation in degenerate perturbation theory?",
+      "back": "det(H′ − E⁽¹⁾·I) = 0 within the degenerate subspace — its roots are the first-order energy shifts.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-degeneracy-lifted",
+      "front": "What does a perturbation do to a degenerate level?",
+      "back": "It generically lifts (partially or fully) the degeneracy, splitting it by the eigenvalues of Ĥ′ in the degenerate subspace.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-two-level-example",
+      "front": "Two degenerate states are coupled by an off-diagonal H′₁₂ = V (diagonal entries 0). Give the first-order shifts and the good states.",
+      "back": "E⁽¹⁾ = ±|V|; the good states are (1/√2)(|1⟩ ± |2⟩), the symmetric and antisymmetric combinations.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-zeeman-effect",
+      "front": "What is the Zeeman effect?",
+      "back": "The splitting of atomic levels by a magnetic field; to first order ΔE = −μ·B = μ_B·B·mₗ (normal Zeeman) — a first-order perturbation.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-pt-stark-effect",
+      "front": "What is the Stark effect?",
+      "back": "The shifting/splitting of levels by an electric field; ΔE⁽¹⁾ = −⟨d⟩·E, which vanishes for a definite-parity state, so the shift is second order there.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-variational-principle",
+      "front": "State the variational principle.",
+      "back": "For any normalised trial state ψ, ⟨ψ|Ĥ|ψ⟩ ≥ E₀ — the expectation is an upper bound on the ground-state energy.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-fermi-golden-rule",
+      "front": "State Fermi's golden rule for a transition rate.",
+      "back": "Γ_{i→f} = (2π/ħ)·|⟨f|Ĥ′|i⟩|²·ρ(E_f) — from first-order time-dependent perturbation theory.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-electric-dipole-interaction",
+      "front": "Give the electric-dipole interaction of an atom with an electromagnetic field.",
+      "back": "Ĥ′ = −d·E(t), with the dipole moment d = −e·r (the long-wavelength approximation).",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-selection-rule-l",
+      "front": "State the electric-dipole selection rule for l.",
+      "back": "Δl = ±1; the transition matrix element ⟨f|r|i⟩ vanishes for any other change in l.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-selection-rule-m",
+      "front": "State the electric-dipole selection rule for m.",
+      "back": "Δm = 0, ±1 — depending on the polarisation of the light.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-selection-rule-parity",
+      "front": "Why does the electric-dipole operator force Δl = ±1?",
+      "back": "Because r is odd under parity, so ⟨f|r|i⟩ is nonzero only when the initial and final states have opposite parity.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-dipole-matrix-element",
+      "front": "When is an electric-dipole transition allowed?",
+      "back": "When the dipole matrix element ⟨f|d|i⟩ ≠ 0; if it vanishes the transition is 'forbidden' and can only proceed via higher multipoles.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-laporte-rule",
+      "front": "State the Laporte rule.",
+      "back": "In electric-dipole transitions the parity must change (gerade ↔ ungerade).",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-einstein-coefficients",
+      "front": "Which three radiative processes did Einstein identify?",
+      "back": "Spontaneous emission, stimulated emission, and absorption — related by the Einstein A and B coefficients.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-connector-spin-data",
+      "front": "Match the spin-½ data: Ŝ², Ŝ_z, the operator algebra, and the basis.",
+      "back": "Ŝ² = (3/4)ħ²; Ŝ_z = ±ħ/2; [Ŝᵢ, Ŝⱼ] = iħ·εᵢⱼₖ·Ŝₖ; basis {|↑⟩, |↓⟩}.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-drill-spin-probability",
+      "front": "For χ = (1/√2)(|↑⟩ + |↓⟩), find P(S_z = +ħ/2) and P(S_z = −ħ/2).",
+      "back": "|a|² = |b|² = ½ each — a 50/50 state.",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-drill-spin-sx",
+      "front": "For χ = (1/√2)(|↑⟩ + |↓⟩), find ⟨S_x⟩.",
+      "back": "This is the S_x = +ħ/2 eigenstate, so ⟨S_x⟩ = +ħ/2 (while ⟨S_z⟩ = 0).",
+      "domain": "quantum-mechanics",
+      "scope": "spin"
+    },
+    {
+      "id": "quantum-foundations-connector-pt-orders",
+      "front": "Give the first- and second-order energy shifts together, and what each captures.",
+      "back": "Eₙ⁽¹⁾ = ⟨n|Ĥ′|n⟩ (the mean shift); Eₙ⁽²⁾ = Σ_{m≠n} |⟨m|Ĥ′|n⟩|²/(Eₙ⁰−Eₘ⁰) (level repulsion from mixing with other states).",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-connector-degenerate-vs-nondegenerate",
+      "front": "Contrast non-degenerate and degenerate perturbation theory.",
+      "back": "Non-degenerate: additive shifts from expectation values, no vanishing denominators. Degenerate: first diagonalize Ĥ′ in the subspace (secular equation) — this picks the good states and lifts the degeneracy.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
+      "id": "quantum-foundations-connector-rate-and-selection-rule",
+      "front": "Connect a transition rate to a selection rule.",
+      "back": "Γ ∝ |⟨f|Ĥ′|i⟩|²; because the dipole operator r is parity-odd, ⟨f|r|i⟩ vanishes unless Δl = ±1 — that is why the selection rule forbids certain transitions.",
+      "domain": "quantum-mechanics",
+      "scope": "perturbation"
+    },
+    {
       "id": "quantum-foundations-interference-intensity-identify",
       "front": "I₁₂ = I₁ + I₂ + 2√(I₁I₂)·cos δ",
       "back": "The two-slit interference intensity (the fringe pattern); δ is the phase difference between the two slit amplitudes.",

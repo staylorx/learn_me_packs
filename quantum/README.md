@@ -9,12 +9,12 @@ consume it without a custom import path.
 
 | Pack | License | Cards |
 |------|---------|-------|
-| `packs/quantum-foundations.json` | `CC0-1.0` | 306 |
+| `packs/quantum-foundations.json` | `CC0-1.0` | 355 |
 
 ## What is in it
 
 The deck teaches the **conceptual and linear-algebraic core** of quantum
-mechanics, one fact per card, grouped into eight scopes a student can study
+mechanics, one fact per card, grouped into ten scopes a student can study
 independently (`--scope <name>`):
 
 | Scope | Topic | Cards |
@@ -27,6 +27,8 @@ independently (`--scope <name>`):
 | `completeness` | Completeness and closure, the resolution of the identity, Parseval | 21 |
 | `operators` | Linear and Hermitian operators, commutators, uncertainty, the spectral theorem | 57 |
 | `hilbert` | The Hilbert space of states, the inner product, rays, tensor products, density operators | 40 |
+| `spin` | Spin-½: the spin operators, Pauli matrices, spinors, Stern–Gerlach, the magnetic moment | 24 |
+| `perturbation` | Time-independent and degenerate perturbation theory, the variational principle, Fermi's golden rule, electric-dipole selection rules | 25 |
 
 ## The card shapes
 
@@ -69,7 +71,7 @@ Eₙ = n²π²ħ²/(2mL²), the orthonormality integral, the resolution of the i
 written, not merely described.
 
 **Scope = topic.** Each card carries `domain: quantum-mechanics` and a `scope`
-naming one of the eight topics above. A deck that mixes scopes is read one scope
+naming one of the ten topics above. A deck that mixes scopes is read one scope
 at a time (`learn_me … study due --deck quantum-foundations --scope well`); the
 scope is the unit the deck is studied under.
 
