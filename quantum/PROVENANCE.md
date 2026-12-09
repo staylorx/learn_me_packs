@@ -2,16 +2,17 @@
 
 ## What the deck is
 
-A graduate-level concept deck for the **foundations of quantum mechanics**: 355
-one-fact cards grouped into ten topic scopes, in the learn_me `DeckDocument`
-interchange format. It covers wave–particle duality, the time-dependent and
-time-independent Schrödinger equations, one-dimensional potential wells, the
-linear-algebraic structure of the theory (Hilbert space, linear operators,
-orthogonality, normalisation, completeness), spin-½, and perturbation theory with
-its transitions. Every key equation appears on its own card, in Unicode maths, in
-both directions (recognise the equation, and state it from the name), each topic
-carries numerical **drill** cards with worked values, and a set of connector
-cards weaves several facts into one answer.
+A graduate-level concept deck for the **foundations of quantum mechanics**:
+426 one-fact cards grouped into thirteen topic scopes, in the learn_me
+`DeckDocument` interchange format. Written for **engineers, scientists and
+programmers**: the formalism as usable linear algebra, carried through the
+canonical solvable systems (wells, the oscillator, the hydrogen atom), the
+modern applications (spin, qubits and quantum computing) and the computational
+bridge (the discrete Hamiltonian, FFT, diagonalization). Every key equation
+appears on its own card, in Unicode maths, in both directions (recognise the
+equation, and state it from the name), each topic carries numerical **drill**
+cards with worked values, and a set of connector cards weaves several facts into
+one answer.
 
 ## Sources
 
@@ -45,7 +46,8 @@ references:
   equation cards add `-identify` (front = the equation) and, where the formula is
   not already asked for by a prose card, `-state` (front = the prompt).
 - **Scopes:** `duality`, `schrodinger`, `well`, `orthogonality`,
-  `normalization`, `completeness`, `operators`, `hilbert`, `spin`, `perturbation`.
+  `normalization`, `completeness`, `operators`, `hilbert`, `spin`, `perturbation`,
+  `qinfo`, `computational`, `hydrogen`.
 - **License:** `CC0-1.0` (facts, in original wording).
 
 ## Revision history (2026-12-09)
@@ -62,6 +64,13 @@ references:
    spinors, Stern–Gerlach, the magnetic moment, Zeeman) and the **perturbation**
    scope (first/second-order and degenerate perturbation theory, the variational
    principle, Fermi's golden rule, electric-dipole selection rules).
+6. Final pass, aimed at the declared audience (engineers, scientists,
+   programmers): the **qinfo** scope (qubits, Bloch sphere, gates, entanglement,
+   no-cloning, teleportation, Grover, Shor), the **computational** scope
+   (discrete Hamiltonian, finite differences, FFT, sparse eigensolvers,
+   split-operator evolution) and the **hydrogen** scope (the atom, `Eₙ = −13.6/n²`,
+   degeneracy, spectra, selection rules). The pack is then closed — further
+   topics (scattering, path integrals, relativistic QM) belong in separate packs.
 
 Card ids are the file's `id` (the engine matches on it), so a re-import refreshes
 the facts of the existing cards in place and adds the new ones — no duplicates.
@@ -69,7 +78,7 @@ the facts of the existing cards in place and adds the new ones — no duplicates
 ## Verification
 
 Imported end-to-end through the engine's own `JsonDeckParser` into a scratch
-store: all 355 cards imported with no issues; each of the ten scopes reads
+store: all 426 cards imported with no issues; each of the thirteen scopes reads
 independently (`--scope`); and the update path was measured at every revision —
 importing each earlier file in turn reuses every existing card (facts refreshed
-in place) and adds only the new ones, ending at 355 with no duplicated cards.
+in place) and adds only the new ones, ending at 426 with no duplicated cards.

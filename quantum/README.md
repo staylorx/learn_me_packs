@@ -5,16 +5,23 @@ learn_me `DeckDocument` interchange format — one JSON file. A pack is exactly
 what `learn_me deck import --format json` reads, so any learn_me install can
 consume it without a custom import path.
 
+**Audience: engineers, scientists and programmers.** The deck presents the
+formalism as *usable linear algebra* — states as vectors, observables as
+Hermitian matrices, measurement as projection, evolution as a unitary matrix —
+and carries the bridge to computation and to the systems a technical reader will
+actually meet (the atom, the qubit). It is not a physics-major course, and it
+assumes no physics beyond the motivation.
+
 ## Packs
 
 | Pack | License | Cards |
 |------|---------|-------|
-| `packs/quantum-foundations.json` | `CC0-1.0` | 355 |
+| `packs/quantum-foundations.json` | `CC0-1.0` | 426 |
 
 ## What is in it
 
 The deck teaches the **conceptual and linear-algebraic core** of quantum
-mechanics, one fact per card, grouped into ten scopes a student can study
+mechanics, one fact per card, grouped into thirteen scopes a student can study
 independently (`--scope <name>`):
 
 | Scope | Topic | Cards |
@@ -29,6 +36,9 @@ independently (`--scope <name>`):
 | `hilbert` | The Hilbert space of states, the inner product, rays, tensor products, density operators | 40 |
 | `spin` | Spin-½: the spin operators, Pauli matrices, spinors, Stern–Gerlach, the magnetic moment | 24 |
 | `perturbation` | Time-independent and degenerate perturbation theory, the variational principle, Fermi's golden rule, electric-dipole selection rules | 25 |
+| `qinfo` | Quantum information and computing: qubits, the Bloch sphere, gates, entanglement, no-cloning, teleportation, Grover and Shor | 25 |
+| `computational` | Numerical quantum mechanics: the discrete Hamiltonian, finite differences, FFT/momentum space, sparse diagonalization, time evolution | 21 |
+| `hydrogen` | The hydrogen atom: the radial equation, quantum numbers, `Eₙ = −13.6/n²`, degeneracy `n²`, spectra, allowed transitions | 25 |
 
 ## The card shapes
 
@@ -71,7 +81,7 @@ Eₙ = n²π²ħ²/(2mL²), the orthonormality integral, the resolution of the i
 written, not merely described.
 
 **Scope = topic.** Each card carries `domain: quantum-mechanics` and a `scope`
-naming one of the ten topics above. A deck that mixes scopes is read one scope
+naming one of the thirteen topics above. A deck that mixes scopes is read one scope
 at a time (`learn_me … study due --deck quantum-foundations --scope well`); the
 scope is the unit the deck is studied under.
 

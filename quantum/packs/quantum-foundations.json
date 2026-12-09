@@ -2109,6 +2109,503 @@
       "scope": "perturbation"
     },
     {
+      "id": "quantum-foundations-qubit-definition",
+      "front": "What is a qubit?",
+      "back": "A two-state quantum system: a vector α|0⟩ + β|1⟩ in a 2-D complex Hilbert space, with |α|² + |β|² = 1.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-qubit-vs-bit",
+      "front": "How does a qubit differ from a classical bit?",
+      "back": "A bit is 0 or 1; a qubit is a superposition α|0⟩ + β|1⟩, measurement returns 0 or 1 with probability |α|², |β|², and you cannot read it out without disturbing it.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-bloch-sphere",
+      "front": "What is the Bloch sphere?",
+      "back": "The geometric picture of a qubit: any pure state is a unit vector (θ, φ) on a sphere, with |0⟩ at the north pole and |1⟩ at the south.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-bloch-vector",
+      "front": "How does a qubit state map to the Bloch vector?",
+      "back": "ψ(θ,φ) = cos(θ/2)|0⟩ + e^(iφ)·sin(θ/2)|1⟩; the Bloch vector has components (⟨σₓ⟩, ⟨σᵧ⟩, ⟨σ_z⟩).",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-pauli-gates",
+      "front": "Name the three Pauli gates and what each does.",
+      "back": "X = σₓ (bit flip), Y = σᵧ, Z = σ_z (phase flip) — each unitary and Hermitian, and each its own inverse.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-hadamard-gate",
+      "front": "What does the Hadamard gate do?",
+      "back": "H = (1/√2)[[1,1],[1,−1]]; it maps |0⟩ → (|0⟩+|1⟩)/√2, creating an equal superposition.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-cnot-gate",
+      "front": "What is the CNOT gate?",
+      "back": "A two-qubit gate that flips the target qubit if (and only if) the control is |1⟩; it is entangling.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-universal-gates",
+      "front": "What makes a set of gates universal?",
+      "back": "Any unitary on any number of qubits can be built from it to arbitrary accuracy — e.g. all single-qubit gates plus CNOT, or the set {H, T, CNOT}.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-no-cloning",
+      "front": "State the no-cloning theorem.",
+      "back": "An unknown quantum state cannot be copied: no unitary maps |ψ⟩|0⟩ → |ψ⟩|ψ⟩ for all ψ, because that would violate linearity.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-entanglement-definition",
+      "front": "What is entanglement?",
+      "back": "A composite state that is not a product: |Φ⟩ ≠ |a⟩ ⊗ |b⟩ — the parts have no individually definite states and show correlations stronger than any classical model.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-bell-states",
+      "front": "Give the four Bell (maximally entangled) two-qubit states.",
+      "back": "|Φ±⟩ = (|00⟩ ± |11⟩)/√2 and |Ψ±⟩ = (|01⟩ ± |10⟩)/√2.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-bell-inequality",
+      "front": "What does violating Bell's inequality show?",
+      "back": "That the correlations cannot be reproduced by any local hidden-variable model — entanglement is nonlocal (but cannot signal faster than light).",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-reduced-density-operator",
+      "front": "How is one subsystem's state described when the pair is entangled?",
+      "back": "By a reduced density operator ρ_A = Tr_B|Ψ⟩⟨Ψ| — mixed, even when the whole state is pure.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-teleportation",
+      "front": "Outline quantum teleportation.",
+      "back": "With a shared Bell pair, Alice measures the unknown qubit and her half in the Bell basis and sends 2 classical bits; Bob applies a correction and the state appears — 2 classical bits + 1 entangled bit.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-superdense-coding",
+      "front": "What is superdense coding?",
+      "back": "Using a pre-shared Bell pair, sending one qubit conveys two classical bits.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-deutsch-jozsa",
+      "front": "What problem does the Deutsch-Jozsa algorithm solve?",
+      "back": "Deciding whether a function is constant or balanced in a single query — the canonical first speedup.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-grover",
+      "front": "What does Grover's algorithm do?",
+      "back": "Searches an unstructured space of N entries in O(√N) queries — a quadratic speedup, via amplitude amplification.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-shor",
+      "front": "What does Shor's algorithm do?",
+      "back": "Factors integers in polynomial time using the quantum Fourier transform — breaking RSA-type public-key cryptography.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-quantum-fourier-transform",
+      "front": "What is the quantum Fourier transform?",
+      "back": "The discrete Fourier transform acting on the amplitudes of a quantum register; the core of Shor's algorithm and of phase estimation.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-measurement-basis",
+      "front": "How do you measure a qubit in a basis other than {|0⟩, |1⟩}?",
+      "back": "Apply the unitary that rotates that basis to the computational basis (e.g. H for the X basis), then measure in the computational basis.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-speedup-source",
+      "front": "What is the source of quantum computational speedup?",
+      "back": "Superposition and interference of amplitudes (and entanglement) — not parallel classical evaluation; a good algorithm makes the wrong answers cancel.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-interference-computation",
+      "front": "How does a quantum algorithm use interference?",
+      "back": "It engineers the amplitudes so wrong paths cancel destructively and right paths add constructively, then measures.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-decoherence",
+      "front": "What is decoherence?",
+      "back": "Loss of quantum coherence through entanglement with the environment; it suppresses interference and is the main obstacle to building quantum computers.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-quantum-error-correction",
+      "front": "Why is quantum error correction possible despite the no-cloning theorem?",
+      "back": "One logical qubit is encoded in many physical qubits, and error syndromes (stabilizers) are measured without measuring the data; the threshold theorem then gives fault tolerance.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-connector-qubit-is-spin",
+      "front": "What connects a qubit to the spin you studied?",
+      "back": "A spin-½ is a qubit: |↑⟩, |↓⟩ ↔ |0⟩, |1⟩, and the Pauli matrices are the gates — the same su(2) algebra.",
+      "domain": "quantum-mechanics",
+      "scope": "qinfo"
+    },
+    {
+      "id": "quantum-foundations-discretize-tise",
+      "front": "How do you solve the time-independent Schrödinger equation numerically?",
+      "back": "Discretize x on a grid; the kinetic operator −(ħ²/2m)d²/dx² becomes a tridiagonal matrix; diagonalize the full Hamiltonian for the energies and states.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-finite-difference-second-derivative",
+      "front": "Give the finite-difference form of ψ″.",
+      "back": "ψ″(xᵢ) ≈ (ψ_{i+1} − 2ψᵢ + ψ_{i−1})/h², which turns the kinetic operator into a tridiagonal matrix.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-hamiltonian-matrix",
+      "front": "Write the discrete Hamiltonian matrix for a 1-D grid.",
+      "back": "H = (ħ²/2mh²)·tridiag(−1, 2, −1) + diag(V(xᵢ)) — a real symmetric (Hermitian) matrix.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-diagonalization",
+      "front": "How do you get energies and states from the discrete Hamiltonian?",
+      "back": "Eigen-decomposition Hv = Ev (e.g. numpy.linalg.eigh): eigenvalues are the energies, eigenvectors the discretized wavefunctions.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-eigh-choice",
+      "front": "Which eigensolver should you use for a quantum Hamiltonian, and why?",
+      "back": "A symmetric/Hermitian solver (eigh) — the Hamiltonian is Hermitian, so eigenvalues are real and the solver is faster and more stable than a general one.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-infinite-wall-in-matrix",
+      "front": "How do you impose an infinite wall in a matrix code?",
+      "back": "Set ψ = 0 at the boundaries (drop the boundary grid points); the lowest eigenvectors then approximate ψₙ of the box.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-grid-accuracy",
+      "front": "How does the finite-difference accuracy scale with grid spacing h?",
+      "back": "The second-order scheme has error O(h²); halving h cuts the error roughly 4× (until round-off dominates).",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-sparse-hamiltonian",
+      "front": "Why are quantum Hamiltonian matrices sparse?",
+      "back": "The kinetic operator couples only neighbouring grid points (tridiagonal), so sparse storage and solvers scale to very large grids.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-momentum-space-fft",
+      "front": "How do you represent momentum space numerically?",
+      "back": "Take an FFT of the position samples — the discrete Fourier transform approximates the momentum-space wavefunction, with p = ħk.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-kinetic-diagonal-in-k",
+      "front": "Why compute the kinetic energy in k-space?",
+      "back": "In k-space the kinetic operator is diagonal (ħ²k²/2m), so FFT → multiply → inverse FFT beats forming a finite-difference Laplacian for many operations.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-split-operator-method",
+      "front": "What is the split-operator method for time evolution?",
+      "back": "Approximate e^(−iĤdt/ħ) ≈ e^(−iVdt/2ħ)·e^(−iTdt/ħ)·e^(−iVdt/2ħ), evaluating T with FFTs — marching a wavepacket in time.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-krylov-exponential",
+      "front": "How do you evolve a large sparse system in time?",
+      "back": "Krylov/Arnoldi methods (e.g. expm_multiply) approximate the action of e^(−iĤt/ħ) on a vector — matrix-free, never forming the dense exponential.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-normalization-numeric",
+      "front": "How do you normalise a discretized wavefunction?",
+      "back": "Divide by √(Σᵢ |ψᵢ|²·h) — the grid Riemann sum of |ψ|².",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-expectation-numeric",
+      "front": "How do you compute ⟨x⟩ numerically?",
+      "back": "Σᵢ xᵢ·|ψᵢ|²·h — the grid sum of x times the probability density.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-dimensionless-units",
+      "front": "Why scale to dimensionless units before coding?",
+      "back": "In units ħ = m = 1 (or atomic units) the numbers are O(1) and numerically stable; the physics lives in the scaling, not the arithmetic.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-operator-as-matrix",
+      "front": "How is an operator represented in a discrete basis?",
+      "back": "As a matrix A_{mn} = ⟨m|Â|n⟩; composition is matrix multiplication, and Hermitian ⇔ the matrix equals its conjugate transpose.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-degeneracy-from-eigenvalues",
+      "front": "Why build the Hamiltonian matrix to study degeneracy?",
+      "back": "Degenerate energies appear as repeated eigenvalues; their eigenvectors span the degenerate subspace — exactly the structure perturbation theory works in.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-ground-state-numeric",
+      "front": "How do you find a ground state numerically?",
+      "back": "Take the smallest eigenvalue of the Hamiltonian (exact grid), or minimize ⟨ψ|Ĥ|ψ⟩ (variational) / imaginary-time evolution for large systems.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-circuit-model-program",
+      "front": "In the circuit model, what is a quantum 'program'?",
+      "back": "A sequence of unitary gates applied to a register of qubits, terminated by a measurement — a factorization of one big unitary.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-connector-quantum-is-linear-algebra",
+      "front": "Complete the analogy: a quantum simulation is, computationally, what?",
+      "back": "Linear algebra on ℂ^N: states = vectors, operators = matrices, measurement = |⟨n|ψ⟩|², time evolution = the matrix exponential e^(−iHt/ħ)ψ.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-drill-tridiagonal",
+      "front": "On a grid, how many non-zero entries are there in a typical row of the discrete kinetic matrix (1-D, second-order)?",
+      "back": "Three: the tridiagonal (−1, 2, −1) stencil.",
+      "domain": "quantum-mechanics",
+      "scope": "computational"
+    },
+    {
+      "id": "quantum-foundations-coulomb-potential",
+      "front": "Give the potential energy of the electron in a hydrogen atom.",
+      "back": "V(r) = −e²/(4πε₀·r) — the Coulomb attraction to the proton.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-separation",
+      "front": "How is the hydrogen Schrodinger equation solved?",
+      "back": "Separate into radial and angular parts: ψ = R(r)·Y_lm(θ,φ), which reduces the problem to a radial equation for R(r).",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-quantum-numbers",
+      "front": "Which quantum numbers label a hydrogen state?",
+      "back": "n (principal, 1,2,…), l (orbital, 0…n−1), m (magnetic, −l…+l), plus spin mₛ = ±½.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-energies",
+      "front": "Give the hydrogen energy levels.",
+      "back": "Eₙ = −(mₑ·e⁴)/(2·(4πε₀)²·ħ²·n²) = −13.6 eV / n², n = 1,2,3,…",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-bohr-radius",
+      "front": "What is the Bohr radius?",
+      "back": "a₀ = 4πε₀·ħ²/(mₑ·e²) = 0.529 Å — the ground-state length scale.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-degeneracy",
+      "front": "What is the degeneracy of the nth hydrogen level (excluding spin)?",
+      "back": "n² (l = 0…n−1, with (2l+1) m-values each); counting spin it is 2n².",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-ground-state",
+      "front": "Give the hydrogen ground-state wavefunction.",
+      "back": "ψ₁₀₀ = (1/√(π·a₀³))·e^(−r/a₀) — spherically symmetric, peaked at the nucleus.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-l-degeneracy-cause",
+      "front": "Why are different-l states degenerate in hydrogen?",
+      "back": "The 1/r potential has an extra symmetry (the Coulomb/Runge-Lenz symmetry, SO(4)); the 1/r form is special — other central potentials split the l values.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-angular-part",
+      "front": "What is the angular part of the hydrogen wavefunction?",
+      "back": "The spherical harmonics Y_lm(θ,φ) — the same for every central potential.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-radial-nodes",
+      "front": "How many radial nodes does a hydrogen state have?",
+      "back": "n − l − 1.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-orbital-labels",
+      "front": "What do the labels s, p, d, f correspond to?",
+      "back": "l = 0, 1, 2, 3: s is spherical, p has one nodal plane, d and f more — orbital angular momentum sets the shape.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-angular-momentum-magnitude",
+      "front": "What is the magnitude of the orbital angular momentum in a hydrogen state?",
+      "back": "|L| = √(l(l+1))·ħ.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-lz-value",
+      "front": "What is L_z for a hydrogen state?",
+      "back": "L_z = m·ħ, with m = −l, …, +l.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-orbital-magnetic-moment",
+      "front": "Give the orbital magnetic moment of the electron.",
+      "back": "μ = −μ_B·L/ħ, so μ_z = −μ_B·m.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-spectral-series",
+      "front": "Name hydrogen's spectral series and where each lies.",
+      "back": "Lyman (n → 1, ultraviolet), Balmer (n → 2, visible), Paschen (n → 3, infrared).",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-rydberg-formula",
+      "front": "Give the Rydberg formula and the Rydberg constant.",
+      "back": "1/λ = R_H·(1/n_f² − 1/n_i²), with R_H ≈ 1.097×10⁷ m⁻¹.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-central-potential-operators",
+      "front": "For a central potential, which operators commute with Ĥ?",
+      "back": "L̂² and L̂_z (and parity), so l and m are good quantum numbers; only the radial part feels V(r).",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-radial-equation",
+      "front": "Write the effective 1-D radial equation for a central potential (with u = r·R).",
+      "back": "−(ħ²/2m)·u″ + [V(r) + ħ²·l(l+1)/(2mr²)]·u = E·u — the bracket includes the centrifugal barrier.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-ionization-energy",
+      "front": "What is the ionization energy of hydrogen?",
+      "back": "13.6 eV — the binding energy of the n = 1 state.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-radius-scaling",
+      "front": "How does the size of a hydrogen state scale with n?",
+      "back": "The mean radius grows as ⟨r⟩ ~ n²·a₀, so higher-n states are larger and less tightly bound.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-allowed-transitions",
+      "front": "Which hydrogen transitions are allowed by the electric-dipole rule, and give an example of a forbidden one?",
+      "back": "Δl = ±1, Δm = 0, ±1 (Lyman-α, 2p → 1s, is allowed); the 1s → 2s transition has Δl = 0 and is forbidden.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-many-electron",
+      "front": "How does the hydrogen picture extend to many-electron atoms?",
+      "back": "Approximately a central potential with screening; the l-degeneracy is broken (levels depend on both n and l) — this gives the shell structure behind the periodic table.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-connector-quantum-numbers",
+      "front": "List the four hydrogen quantum numbers with their allowed ranges.",
+      "back": "n = 1, 2, 3, …; l = 0 … n−1; m = −l … +l; mₛ = ±½.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-drill-hydrogen-n2",
+      "front": "Find the energy of the n = 2 hydrogen level.",
+      "back": "E₂ = −13.6/2² = −3.4 eV.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
+      "id": "quantum-foundations-drill-hydrogen-degeneracy",
+      "front": "How many hydrogen states are there in the n = 3 shell, counting spin?",
+      "back": "2n² = 18.",
+      "domain": "quantum-mechanics",
+      "scope": "hydrogen"
+    },
+    {
       "id": "quantum-foundations-interference-intensity-identify",
       "front": "I₁₂ = I₁ + I₂ + 2√(I₁I₂)·cos δ",
       "back": "The two-slit interference intensity (the fringe pattern); δ is the phase difference between the two slit amplitudes.",

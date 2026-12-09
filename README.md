@@ -51,7 +51,7 @@ called out explicitly so terms never get mixed or lost across packs:
 |------------|---------|---------|
 | [`fcc_radio/`](fcc_radio/) | U.S. Amateur Radio FCC/NCVEC question pools (Technician / General / Extra) | `CC0-1.0` |
 | [`skeleton/`](skeleton/) | Illustrated human skeletal anatomy: the skeleton hierarchy, one fact per card (UBERON + Gray's Anatomy plates) | `CC0-1.0` (derived from CC-BY-3.0) |
-| [`quantum/`](quantum/) | Foundations of quantum mechanics: wave–particle duality, the Schrödinger equation, 1-D wells, the Hilbert-space/operator formalism, spin-½, and perturbation theory | `CC0-1.0` |
+| [`quantum/`](quantum/) | Foundations of quantum mechanics for engineers, scientists and programmers: the Schrödinger equation, 1-D wells, the Hilbert-space/operator formalism, spin-½, perturbation theory, quantum computing, numerical methods, and the hydrogen atom | `CC0-1.0` |
 
 Each group has:
 - **`packs/`** — the JSON `DeckDocument` packs,
