@@ -101,6 +101,12 @@ any single source. The conceptual references are:
    fact per card, with both-directions cards for the key formulas and
    definitions, execute/solve drill cards with worked answers, and connector
    cards that tie several facts into one answer.
+2. Mathematics re-set in **LaTeX**: every mathematical expression in the deck
+   (356 of the 493 cards carry one) was moved from Unicode symbols plus the
+   interim `_{…}` / `^{…}` / `^(…)` script markup to LaTeX inside `$…$` runs, so
+   each formula is typeset by the app's bundled math engine rather than shown as
+   flat text. The card ids, wording, answers and card counts are unchanged —
+   only the notation moved.
 
 Card ids are the file's `id` (the engine matches on it), so a re-import
 refreshes the facts of the existing cards in place and adds the new ones — no

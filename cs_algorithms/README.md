@@ -57,12 +57,12 @@ recall rather than recognition:
 
 | Card | Front | Back | Why |
 |------|-------|------|-----|
-| **recognise the term** | *Adjacency list* | *A graph representation storing, for each vertex, a list of its neighbours; total space Θ(V + E).* | the term is the prompt |
-| **state the equation** | *"State the Master Theorem for T(n) = a·T(n/b) + f(n)."* | *Let c = log_b a. Case 1: … Case 2: … Case 3: …* | produce the formula |
-| **state a definition** | *"State the formal definition of O(f(n))."* | *g(n) ∈ O(f(n)) iff ∃ constants c > 0 and n₀ ≥ 0 such that 0 ≤ g(n) ≤ c·f(n) for all n ≥ n₀.* | produce the formal statement |
-| **compute** | *"What is the worst-case number of comparisons binary search performs on a sorted array of n elements?"* | *⌈log₂ n⌉ + 1 comparisons, i.e. Θ(log n).* | a quantity, not a definition |
-| **execute** | *"Execute BFS from vertex A on edges A–B, A–C, B–D, C–D, D–E. Give the discovery distances from A."* | *dist[A] = 0, dist[B] = 1, dist[C] = 1, dist[D] = 2, dist[E] = 3.* | run the algorithm on a small instance |
-| **solve** | *"Solve T(n) = 2T(n/2) + n²."* | *Case 3 (log_b a = 1, f(n) = Ω(n^(1+ε))): T(n) = Θ(n²).* | apply the theorem to a concrete recurrence |
+| **recognise the term** | *Adjacency list* | *A graph representation storing, for each vertex, a list of its neighbours; total space $\Theta(V + E)$.* | the term is the prompt |
+| **state the equation** | *"State the Master Theorem for $T(n) = a \cdot T(n/b) + f(n)$."* | *Let $\log_b a = c$. Case 1: … Case 2: … Case 3: …* | produce the formula |
+| **state a definition** | *"State the formal definition of $O(f(n))$."* | *$g(n) \in O(f(n))$ iff $\exists$ constants $c > 0$ and $n_0 \ge 0$ such that $0 \le g(n) \le c \cdot f(n)$ for all $n \ge n_0$.* | produce the formal statement |
+| **compute** | *"What is the worst-case number of comparisons binary search performs on a sorted array of n elements?"* | *$\lceil \log_2 n \rceil + 1$ comparisons, i.e. $\Theta(\log n)$.* | a quantity, not a definition |
+| **execute** | *"Execute BFS from vertex A on edges A–B, A–C, B–D, C–D, D–E. Give the discovery distances from A."* | *$\mathrm{dist}[A] = 0$, $\mathrm{dist}[B] = 1$, $\mathrm{dist}[C] = 1$, $\mathrm{dist}[D] = 2$, $\mathrm{dist}[E] = 3$.* | run the algorithm on a small instance |
+| **solve** | *"Solve $T(n) = 2T(n/2) + n^2$."* | *Case 3 ($\log_b a = 1$, $f(n) = \Omega(n^{1+\varepsilon})$): $T(n) = \Theta(n^2)$.* | apply the theorem to a concrete recurrence |
 | **connect** | *"Connect the cut property to Kruskal's algorithm."* | *Kruskal's edge choice is safe precisely by the cut property: the lightest edge joining two components is a minimum-weight edge across the cut separating them. …* | several facts woven into one answer |
 
 **Execute and solve cards.** Alongside the concept cards, every algorithmic
@@ -74,8 +74,8 @@ They are the deck's problem-solving layer, and the answer always shows the work.
 
 **Connect cards.** A set of cards whose prompts and answers deliberately draw on
 **more than one fact at once** — the relations between ideas rather than the
-ideas alone: how the Master-theorem cases are chosen by comparing f(n) with
-n^(log_b a), how the exchange argument proves both interval scheduling's
+ideas alone: how the Master-theorem cases are chosen by comparing $f(n)$ with
+$\log_b a$, how the exchange argument proves both interval scheduling's
 correctness and a greedy algorithm's failure mode, how the cut property backs
 Kruskal while the cycle property explains the edge it rejects, how Dijkstra's
 non-negative-weight requirement is exactly what Bellman-Ford relaxes, how LP
@@ -83,13 +83,19 @@ relaxation and duality underwrite the approximation ratios. They are the deck's
 recap layer.
 
 **Mathematics.** Every key formula appears **on its own card**, ready to
-recognise or to reproduce, in proper notation (Θ, Ω, O, Σ, ⌈ ⌉, ⌊ ⌋, √, ², ≤,
-≥, →, ∈, ⊆, ∪, ∩, ∅, ∞, log₂, log₃, ln) rather than LaTeX or ASCII
-transliteration. So a student meets the recursion-tree bound T(n) = a·T(n/b) +
-f(n), the Master theorem's three cases, the arithmetic and geometric sums, the
-Ω(n log n) comparison lower bound, the master recurrence for Strassen
-(T(n) = 7T(n/2) + Θ(n²) → Θ(n^2.807)) and the max-flow min-cut statement as
-things to be read and written, not merely described.
+recognise or to reproduce, as **real typeset mathematics**. Each mathematical
+expression is a LaTeX `$…$` run that the learn_me app renders with its bundled
+math engine (`flutter_math_fork`, a KaTeX port): a summation grades its limits, a
+fraction gets a real bar, and bounds carry true sub- and superscripts — rather
+than flat `_{…}` / `^{…}` markup or ASCII transliteration. So a student meets the
+recursion-tree bound $T(n) = a\,T(n/b) + f(n)$, the Master theorem's three
+cases, the arithmetic and geometric sums ($\sum_{i=1}^{n} i = n(n+1)/2$,
+$\sum_{i=0}^{n} r^{i}$), the $\Omega(n \log n)$ comparison lower bound,
+Strassen's recurrence
+($T(n) = 7T(n/2) + \Theta(n^2) \to \Theta(n^{2.807})$) and the max-flow
+min-cut statement as things to be read and written, not merely described. The
+maths sits inside ordinary prose — the words around each formula stay plain
+text, so a card reads as a sentence with formulas in it.
 
 **Scope = topic.** Each card carries `domain: computer-science` and a `scope`
 naming one of the eighteen topics above. A deck that mixes scopes is read one
@@ -121,7 +127,7 @@ come back the same deck.
     {
       "id": "cs-algorithms-foundations-big-o-state",
       "front": "State the formal definition of O(f(n)).",
-      "back": "g(n) ∈ O(f(n)) iff ∃ constants c > 0 and n₀ ≥ 0 such that 0 ≤ g(n) ≤ c·f(n) for all n ≥ n₀.",
+      "back": "$g(n) \\in O(f(n))$ iff $\\exists$ constants $c > 0$ and $n_0 \\ge 0$ such that $0 \\le g(n) \\le c \\cdot f(n)$ for all $n \\ge n_0$.",
       "domain": "computer-science",
       "scope": "foundations"
     }
@@ -139,10 +145,13 @@ come back the same deck.
 | `domain` | `computer-science` for every card in this deck. |
 | `scope` | One of the eighteen topic scopes the deck studies under. |
 
-Formulas are written in Unicode maths (`Θ`, `Ω`, `Σ`, `⌈ ⌉`, `²`, `≤`, `→`),
-so a formula reads as itself on any surface — no LaTeX to render and no ASCII
-transliteration to decode. Plain-text `^` is used only for exponents that have
-no single Unicode superscript (e.g. `n^(log_b a)`, `n^c`).
+Formulas are written in **LaTeX inside `$…$`**; the learn_me app typesets each
+run with its bundled math engine and leaves the English prose around it as plain
+text. `$…$` and `\(…\)` set inline math, `$$…$$` and `\[…\]` a display line —
+the same delimiters Anki's math tool writes, so an imported Anki deck renders its
+math the same way. A multi-letter name inside maths is set upright with
+`\mathrm{}` (e.g. `\mathrm{dist}[v]`, `\mathrm{cost}(I)`), and an ordinary
+dollar sign in prose is not treated as math.
 
 ### Why JSON (not YAML)
 
