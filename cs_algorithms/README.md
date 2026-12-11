@@ -19,7 +19,7 @@ programming language, which is how the course itself is run.
 
 | Pack | License | Cards |
 |------|---------|-------|
-| `packs/cs-algorithms.json` | `CC0-1.0` | 493 |
+| `packs/cs-algorithms.json` | `CC0-1.0` | 495 |
 
 ## What is in it
 
@@ -29,7 +29,7 @@ independently (`--scope <name>`):
 
 | Scope | Topic | Cards |
 |-------|-------|-------|
-| `foundations` | What an algorithm is, pseudocode, correctness and loop invariants, the RAM cost model, best/worst/average case | 22 |
+| `foundations` | What an algorithm is, pseudocode, correctness and loop invariants, the RAM cost model, best/worst/average case | 24 |
 | `complexity` | Asymptotic notation (O, Ω, Θ, o, ω), growth-rate ordering, proving bounds, summations, amortized analysis, space complexity | 31 |
 | `recurrences` | Recursion trees, the substitution method, the Master theorem and its three cases, change of variable | 25 |
 | `divide-conquer` | The divide-and-conquer paradigm, induction, merge sort, binary search, Strassen, closest pair, FFT | 29 |

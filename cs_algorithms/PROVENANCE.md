@@ -2,7 +2,7 @@
 
 ## What the deck is
 
-An undergraduate concept deck for **computer science algorithms**: 493 one-fact
+An undergraduate concept deck for **computer science algorithms**: 495 one-fact
 cards grouped into eighteen topic scopes, in the learn_me `DeckDocument`
 interchange format. Written for **undergraduate CS students**, and aligned to
 the **CU Boulder CSCI 3104 / CSPB 3104 "Algorithms"** course — the seven
@@ -83,7 +83,7 @@ any single source. The conceptual references are:
 
 | Scope | Cards | Scope | Cards |
 |-------|-------|-------|-------|
-| `foundations` | 22 | `dynamic-programming` | 36 |
+| `foundations` | 24 | `dynamic-programming` | 36 |
 | `complexity` | 31 | `graphs` | 29 |
 | `recurrences` | 25 | `graph-traversal` | 29 |
 | `divide-conquer` | 29 | `shortest-paths` | 26 |
@@ -93,7 +93,7 @@ any single source. The conceptual references are:
 | `hashing` | 26 | `approximation` | 17 |
 | `greedy` | 26 | `np-completeness` | 42 |
 
-**Total: 493 cards.**
+**Total: 495 cards.**
 
 ## Revision history
 
@@ -107,6 +107,12 @@ any single source. The conceptual references are:
    each formula is typeset by the app's bundled math engine rather than shown as
    flat text. The card ids, wording, answers and card counts are unchanged —
    only the notation moved.
+3. Added two `foundations` cards separating the two asymptotic axes: an
+   operator map ($O \leftrightarrow \le$, $\Omega \leftrightarrow \ge$,
+   $\Theta \leftrightarrow =$, $o \leftrightarrow <$, $\omega \leftrightarrow >$)
+   and a card stating that case (best/worst/average) and bound
+   ($O$/$\Omega$/$\Theta$) are independent axes — the notation does not pick the
+   case, and any case can be written in any notation. 493 → 495 cards.
 
 Card ids are the file's `id` (the engine matches on it), so a re-import
 refreshes the facts of the existing cards in place and adds the new ones — no
@@ -117,6 +123,6 @@ duplicates.
 Imported end-to-end through the engine's own `JsonDeckParser` into a scratch
 store (`LEARN_ME_DB_PATH` pinned to a temp dir): all 493 cards imported with no
 issues; each of the eighteen scopes reads independently (`--scope`) and the
-per-scope counts sum to 493; the imported cards schedule on **SM-2** (the
+per-scope counts sum to 495; the imported cards schedule on **SM-2** (the
 engine's default when a pack states no algorithm), matching the house
 `sm2` convention.

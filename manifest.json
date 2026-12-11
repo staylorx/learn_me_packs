@@ -20,7 +20,7 @@
       ],
       "age": "16+",
       "license": "CC0-1.0",
-      "cards": 493,
+      "cards": 495,
       "source": "Curated undergraduate algorithms core aligned to CU Boulder CSCI 3104 (Algorithms): complexity analysis and Big-O, recurrences and the Master theorem, divide and conquer, sorting and order statistics, advanced data structures, hashing, greedy algorithms, dynamic programming, graph algorithms (traversal, shortest paths, minimum spanning trees, network flows), linear and integer programming, approximation algorithms, and the theory of P vs NP.",
       "source_url": "https://www.colorado.edu/cs/cspb-3104-algorithms"
     },

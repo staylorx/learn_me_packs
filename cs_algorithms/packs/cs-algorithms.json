@@ -93,6 +93,20 @@
       "scope": "foundations"
     },
     {
+      "id": "cs-algorithms-foundations-asymptotic-operator-map-identify",
+      "front": "Which comparison relation does each asymptotic notation mirror: $O$, $\\Omega$, $\\Theta$, $o$, $\\omega$?",
+      "back": "$O \\leftrightarrow \\le$ (upper bound), $\\Omega \\leftrightarrow \\ge$ (lower bound), $\\Theta \\leftrightarrow =$ (tight: both $O$ and $\\Omega$), $o \\leftrightarrow <$ (strict upper bound), $\\omega \\leftrightarrow >$ (strict lower bound).",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-bound-vs-case-state",
+      "front": "Is $O(f(n))$ the same thing as an algorithm's worst case?",
+      "back": "No — case and bound are independent axes. The case (best, worst, average) selects which input the cost $T(n)$ is measured over; the notation ($O$ upper, $\\Omega$ lower, $\\Theta$ tight) says how tightly that $T(n)$ is bounded. Any case can be written in any notation: insertion sort is $\\Theta(n)$ best case and $\\Theta(n^{2})$ worst case, both $\\Theta$.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
       "id": "cs-algorithms-foundations-connector-comparison-model",
       "front": "How do $O$, $\\Omega$, and $\\Theta$ relate asymptotically, and which one describes a sorting algorithm's guaranteed time?",
       "back": "$\\Theta$ is the intersection of $O$ and $\\Omega$ ($O$ gives upper bound, $\\Omega$ lower bound); a sorting algorithm's worst-case time is usually stated with $\\Theta$ (e.g. merge sort is $\\Theta(n \\log n)$), while $O$ alone only promises it is no worse.",
