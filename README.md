@@ -52,6 +52,7 @@ called out explicitly so terms never get mixed or lost across packs:
 | [`fcc_radio/`](fcc_radio/) | U.S. Amateur Radio FCC/NCVEC question pools (Technician / General / Extra) | `CC0-1.0` |
 | [`skeleton/`](skeleton/) | Illustrated human skeletal anatomy: the skeleton hierarchy, one fact per card (UBERON + Gray's Anatomy plates) | `CC0-1.0` (derived from CC-BY-3.0) |
 | [`quantum/`](quantum/) | Foundations of quantum mechanics for engineers, scientists and programmers: the Schrödinger equation, 1-D wells, the Hilbert-space/operator formalism, spin-½, perturbation theory, quantum computing, numerical methods, the hydrogen atom, and the physical constants | `CC0-1.0` |
+| [`cs_algorithms/`](cs_algorithms/) | Undergraduate computer science algorithms (aligned to CU Boulder CSCI 3104): complexity and Big-O, recurrences and the Master theorem, divide and conquer, sorting and order statistics, data structures, hashing, greedy, dynamic programming, graph algorithms (traversal, shortest paths, minimum spanning trees, max flow), linear and integer programming, approximation, and P vs NP | `CC0-1.0` |
 
 Each group has:
 - **`packs/`** — the JSON `DeckDocument` packs,

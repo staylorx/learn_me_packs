@@ -1,0 +1,116 @@
+# Provenance — computer science algorithms pack
+
+## What the deck is
+
+An undergraduate concept deck for **computer science algorithms**: 493 one-fact
+cards grouped into eighteen topic scopes, in the learn_me `DeckDocument`
+interchange format. Written for **undergraduate CS students**, and aligned to
+the **CU Boulder CSCI 3104 / CSPB 3104 "Algorithms"** course — the seven
+standards it is built on (big-O and complexity, divide and conquer, graph
+traversal, greedy, max flow, dynamic programming, hash tables and P vs NP) plus
+the extra material its catalogue description lists (advanced data structures,
+sorting and order statistics, linear and integer programming, approximation
+algorithms).
+
+The deck presents algorithms as provable procedures: state the problem, give
+the algorithm, argue correctness, bound the cost. Every key formula and
+definition appears on its own card, several are quizzed in both directions
+(recognise the term, state the definition), the algorithmic scopes carry cards
+that **execute** an algorithm on a small instance or **solve** a particular
+recurrence with a worked answer, and a layer of connector cards weaves several
+facts into one answer (the Master-theorem cases, the exchange argument, the cut
+and cycle properties, Dijkstra vs. Bellman-Ford, LP duality and approximation).
+
+## Curriculum alignment (CU Boulder CSCI 3104)
+
+The scope set follows the course's own topic list and its seven graded
+standards. Mapping from the course topics to this deck's scopes:
+
+| CU Boulder topic / standard | Deck scope(s) |
+|-----------------------------|---------------|
+| A — Big-O and Complexity | `foundations`, `complexity` |
+| B — Divide and Conquer (induction, recurrences) | `recurrences`, `divide-conquer` |
+| Sorting and Order Statistics | `sorting`, `order-statistics` |
+| Advanced Data Structures (heaps, balanced trees, hash functions) | `data-structures`, `hashing` |
+| D — Greedy Algorithms (incl. minimum spanning tree) | `greedy`, `mst` |
+| Dynamic Programming | `dynamic-programming` |
+| C — Graph Traversal; Shortest Paths | `graphs`, `graph-traversal`, `shortest-paths` |
+| E — Max Flow | `max-flow` |
+| Linear and Integer Programming | `linear-programming` |
+| Approximation Algorithms | `approximation` |
+| G — P vs NP (hash tables, reducibility) | `np-completeness` |
+
+## Sources
+
+The deck is a **hand-authored curation**: the algorithms, theorems and
+complexity results are standard and appear in every undergraduate algorithms
+text; the prompts and answers were written for this deck rather than copied from
+any single source. The conceptual references are:
+
+- **Cormen, Leiserson, Rivest & Stein**, *Introduction to Algorithms* (CLRS) —
+  the standard course text for CSCI/CSPB 3104: complexity analysis, sorting and
+  order statistics, data structures, graph algorithms, network flow, NP-complete-
+  ness, approximation.
+- **Kleinberg & Tardos**, *Algorithm Design* — greedy algorithms and exchange
+  arguments, divide and conquer, dynamic programming, network flow, NP and
+  computational intractability.
+- **Roughgarden**, *Algorithms Illuminated* — asymptotic analysis, the Master
+  theorem, graph and DP formulations.
+- **Erickson**, *Algorithms* (freely available course notes) — the accessible
+  open reference; used as the grounding complement to CLRS.
+- **CU Boulder**, CSCI/CSPB 3104 course description and syllabus — the topic
+  list and the seven graded standards the scope set is aligned to. Recorded at
+  deck level as `provenance.source_url`.
+
+## Conversion record
+
+- **Tool:** hand-authored in the learn_me `DeckDocument` JSON interchange
+  format (`packages/parser-json`), then checked by importing it through the
+  engine. No upstream source adapter was used, because the corpus is curated
+  concept cards rather than a scraped question pool.
+- **Deck id:** `cs-algorithms` (stable — a regenerated corpus keeps the same id).
+- **Card ids:** `cs-algorithms-<scope>-<slug>`, unique and stable per fact.
+  Definition/formula cards add `-identify` (front = the term or formula) and,
+  where the fact is not already asked for by a prose card, `-state`
+  (front = the prompt).
+- **Scopes:** `foundations`, `complexity`, `recurrences`, `divide-conquer`,
+  `sorting`, `order-statistics`, `data-structures`, `hashing`, `greedy`,
+  `dynamic-programming`, `graphs`, `graph-traversal`, `shortest-paths`, `mst`,
+  `max-flow`, `linear-programming`, `approximation`, `np-completeness`.
+- **License:** `CC0-1.0` (facts, in original wording).
+
+### Card counts by scope
+
+| Scope | Cards | Scope | Cards |
+|-------|-------|-------|-------|
+| `foundations` | 22 | `dynamic-programming` | 36 |
+| `complexity` | 31 | `graphs` | 29 |
+| `recurrences` | 25 | `graph-traversal` | 29 |
+| `divide-conquer` | 29 | `shortest-paths` | 26 |
+| `sorting` | 39 | `mst` | 20 |
+| `order-statistics` | 16 | `max-flow` | 26 |
+| `data-structures` | 35 | `linear-programming` | 19 |
+| `hashing` | 26 | `approximation` | 17 |
+| `greedy` | 26 | `np-completeness` | 42 |
+
+**Total: 493 cards.**
+
+## Revision history
+
+1. First cut: eighteen scopes covering the CU Boulder CSCI 3104 topic list, one
+   fact per card, with both-directions cards for the key formulas and
+   definitions, execute/solve drill cards with worked answers, and connector
+   cards that tie several facts into one answer.
+
+Card ids are the file's `id` (the engine matches on it), so a re-import
+refreshes the facts of the existing cards in place and adds the new ones — no
+duplicates.
+
+## Verification
+
+Imported end-to-end through the engine's own `JsonDeckParser` into a scratch
+store (`LEARN_ME_DB_PATH` pinned to a temp dir): all 493 cards imported with no
+issues; each of the eighteen scopes reads independently (`--scope`) and the
+per-scope counts sum to 493; the imported cards schedule on **SM-2** (the
+engine's default when a pack states no algorithm), matching the house
+`sm2` convention.

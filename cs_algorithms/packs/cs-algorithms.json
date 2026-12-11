@@ -1,0 +1,3470 @@
+{
+  "deck": "cs-algorithms",
+  "source_license": "CC0-1.0",
+  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "source": "Curated undergraduate algorithms core aligned to CU Boulder CSCI 3104 (Algorithms): complexity analysis and Big-O, recurrences and the Master theorem, divide and conquer, sorting and order statistics, advanced data structures, hashing, greedy algorithms, dynamic programming, graph algorithms (traversal, shortest paths, minimum spanning trees, network flows), linear and integer programming, approximation algorithms, and the theory of P vs NP.",
+  "provenance": {
+    "source_url": "https://www.colorado.edu/cs/cspb-3104-algorithms",
+    "generated_by": "learn_me pack curator (hand-authored DeckDocument)",
+    "sources": [
+      "texts:Cormen, Leiserson, Rivest and Stein, Introduction to Algorithms (CLRS)",
+      "texts:Kleinberg and Tardos, Algorithm Design",
+      "texts:Roughgarden, Algorithms Illuminated",
+      "texts:Erickson, Algorithms (jeffe.cs.illinois.edu/teaching/algorithms)",
+      "curriculum:CU Boulder CSCI/CSPB 3104 Algorithms"
+    ]
+  },
+  "cards": [
+    {
+      "id": "cs-algorithms-foundations-algorithm-define",
+      "front": "Define the term 'algorithm' precisely.",
+      "back": "A finite sequence of well-defined, mechanical instructions that, given an input, produces a specified output and terminates.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-algorithm-identify",
+      "front": "What does the term 'algorithm' mean?",
+      "back": "A finite, unambiguous, step-by-step procedure that transforms an input into a desired output, halting after finitely many steps.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-asymptotic-growth-order",
+      "front": "Order these growth rates from smallest to largest: n, log n, n log n, n², 2ⁿ, √n, n³, 1.",
+      "back": "1 < log n < √n < n < n log n < n² < n³ < 2ⁿ (2ⁿ dominates any polynomial).",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-average-case-identify",
+      "front": "What is the average-case running time of an algorithm?",
+      "back": "The expected number of operations when inputs are drawn from a stated probability distribution; it depends on the assumed distribution.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-best-case-identify",
+      "front": "What is the best-case running time of an algorithm?",
+      "back": "The minimum number of basic operations over all inputs of size n; the most favourable input, rarely a useful guarantee.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-big-o-identify",
+      "front": "What does O(f(n)) denote?",
+      "back": "An asymptotic upper bound: O(f(n)) = { g(n) : ∃ c > 0, n₀ ≥ 0 with 0 ≤ g(n) ≤ c·f(n) for all n ≥ n₀ }.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-big-o-state",
+      "front": "State the formal definition of O(f(n)).",
+      "back": "g(n) ∈ O(f(n)) iff ∃ constants c > 0 and n₀ ≥ 0 such that 0 ≤ g(n) ≤ c·f(n) for all n ≥ n₀.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-big-omega-identify",
+      "front": "What does Ω(f(n)) denote?",
+      "back": "An asymptotic lower bound: Ω(f(n)) = { g(n) : ∃ c > 0, n₀ ≥ 0 with 0 ≤ c·f(n) ≤ g(n) for all n ≥ n₀ }.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-big-omega-state",
+      "front": "State the formal definition of Ω(f(n)).",
+      "back": "g(n) ∈ Ω(f(n)) iff ∃ constants c > 0 and n₀ ≥ 0 such that 0 ≤ c·f(n) ≤ g(n) for all n ≥ n₀.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-big-theta-identify",
+      "front": "What does Θ(f(n)) denote?",
+      "back": "A tight asymptotic bound: g(n) ∈ Θ(f(n)) iff g(n) ∈ O(f(n)) and g(n) ∈ Ω(f(n)) — same growth order up to constants.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-big-theta-state",
+      "front": "State the formal definition of Θ(f(n)).",
+      "back": "g(n) ∈ Θ(f(n)) iff ∃ c₁, c₂ > 0 and n₀ ≥ 0 such that c₁·f(n) ≤ g(n) ≤ c₂·f(n) for all n ≥ n₀.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-connector-comparison-model",
+      "front": "How do O, Ω, and Θ relate asymptotically, and which one describes a sorting algorithm's guaranteed time?",
+      "back": "Θ is the intersection of O and Ω (O gives upper bound, Ω lower bound); a sorting algorithm's worst-case time is usually stated with Θ (e.g. merge sort is Θ(n log n)), while O alone only promises it is no worse.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-correctness-identify",
+      "front": "What does it mean for an algorithm to be correct?",
+      "back": "For every legal input it halts and produces the output specified by the problem statement.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-input-size-define",
+      "front": "Define the input size of a problem.",
+      "back": "The number of bits (or elements, for array-based problems) needed to encode the input; the parameter n that the running time is expressed in terms of.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-invariant-identify",
+      "front": "What is a loop invariant?",
+      "back": "A property that holds before the loop, is preserved by each iteration, and (with loop termination) proves the algorithm's correctness.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-invariant-state",
+      "front": "State the three properties that make a loop invariant prove correctness.",
+      "back": "Initialization: it holds before the first iteration. Maintenance: if it holds before an iteration it holds after. Termination: when the loop ends, the invariant yields the desired result.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-little-o-identify",
+      "front": "What does o(f(n)) denote?",
+      "back": "A strict asymptotic upper bound: g(n) grows strictly slower than f(n), i.e. g(n)/f(n) → 0 as n → ∞ (analogous to <).",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-little-omega-identify",
+      "front": "What does ω(f(n)) denote?",
+      "back": "A strict asymptotic lower bound: g(n) grows strictly faster than f(n), i.e. f(n)/g(n) → 0 as n → ∞ (analogous to >).",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-ram-model-identify",
+      "front": "What is the RAM (Random Access Machine) model of computation?",
+      "back": "An abstract machine where each memory cell is accessed in O(1) time and each simple operation (+, −, ×, comparison, assignment) costs one unit; the standard cost model for algorithm analysis.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-ram-model-state",
+      "front": "State the cost assumptions of the RAM model of computation.",
+      "back": "Every basic arithmetic/logical operation and every memory access takes constant (O(1)) time; inputs are stored in memory and indexed directly.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-worst-case-identify",
+      "front": "What is the worst-case running time of an algorithm?",
+      "back": "The maximum number of basic operations over all inputs of size n; T(n) = max cost, giving the guaranteed upper bound on performance.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-foundations-worst-case-state",
+      "front": "State the definition of worst-case running time.",
+      "back": "T_worst(n) = max{ cost(I) : I is an input of size n } — the largest cost among all inputs of the given size.",
+      "domain": "computer-science",
+      "scope": "foundations"
+    },
+    {
+      "id": "cs-algorithms-complexity-akra-bazzi-identify",
+      "front": "What does the Akra-Bazzi / 'extended' Master Theorem generalization handle?",
+      "back": "Divide-and-conquer recurrences where the subproblem sizes are n/b + O(1) or unequal (e.g. T(n) = T(n/3) + T(2n/3) + n), giving an integral-based closed form.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-amortized-accounting-identify",
+      "front": "What is the accounting (banker's) method of amortized analysis?",
+      "back": "Assign each operation an amortized charge; expensive operations are paid for by 'credit' saved from cheaper ones, with total credit never negative.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-amortized-aggregate-identify",
+      "front": "What is the aggregate method of amortized analysis?",
+      "back": "Show that a sequence of m operations costs T(m) total, so each operation costs at most T(m)/m amortized.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-amortized-identify",
+      "front": "What is amortized analysis?",
+      "back": "Averaging an operation's cost over a worst-case sequence of operations (no probability involved), giving the average cost per operation over that sequence.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-amortized-potential-identify",
+      "front": "What is the potential method of amortized analysis?",
+      "back": "Define a potential function Φ on data-structure states; amortized cost = actual cost + ΔΦ, with Φ₀ = 0 and Φ ≥ 0.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-binary-search-complexity-identify",
+      "front": "What is the running time of binary search on a sorted array of n elements?",
+      "back": "Θ(log n) worst case: each comparison halves the remaining search interval.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-comparison-sort-lower-bound-identify",
+      "front": "What is the comparison-sort lower bound and why?",
+      "back": "Any comparison-based sort needs Ω(n log n) comparisons in the worst case, since a decision tree with ≥ n! leaves has height ≥ log₂(n!) = Ω(n log n).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-comparison-sort-lower-bound-state",
+      "front": "State the comparison-sort decision-tree lower bound.",
+      "back": "A binary decision tree that sorts n elements has ≥ n! leaves, so its height (worst-case comparisons) is ≥ ⌈log₂ n!⌉ = Ω(n log n).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-connector-amortized-binary",
+      "front": "Contrast the worst-case O(n) cost of one dynamic-array append with its O(1) amortized cost and how that relates to binary counter increment.",
+      "back": "A single append (or counter increment) may cost O(n) due to carries/doubling, but the potential/aggregate method shows the sequence costs Θ(1) amortized per operation — the expensive steps are paid for by many cheap ones.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-connector-master-merge",
+      "front": "Relate merge sort's recurrence, the Master Theorem Case 2, and its Θ(n log n) running time.",
+      "back": "Merge sort is T(n) = 2T(n/2) + Θ(n); with a = 2, b = 2, log_b a = 1 and f(n) = Θ(n) = Θ(n¹), which is Master Theorem Case 2 → T(n) = Θ(n log n).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-counting-sort-complexity-identify",
+      "front": "What is the running time of counting sort and its constraint?",
+      "back": "Θ(n + k) where k is the key range; it requires integer keys in [0, k] and is not comparison-based, so it beats the Ω(n log n) bound.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-dynamic-table-identify",
+      "front": "Use the potential method to give the amortized cost of appending to a dynamic array that doubles capacity.",
+      "back": "With Φ = 2·(size − capacity/2), insertion is O(1) amortized: doubling costs O(n) occasionally but averages to constant per operation.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-heapsort-complexity-identify",
+      "front": "What is the running time of heap sort?",
+      "back": "Θ(n log n) worst case, in-place; building the heap is O(n), then n extract-max each O(log n).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-insertion-sort-complexity-identify",
+      "front": "What are the best and worst case running times of insertion sort?",
+      "back": "Best case Θ(n) (already sorted), worst case Θ(n²) (reverse sorted); in-place and stable.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-logarithms-bases-identify",
+      "front": "Why does the base of a logarithm not matter inside Θ, but matter inside exponents?",
+      "back": "log_b n = log_c n / log_c b, so all log bases differ by a constant → same Θ class. But 2^(log_b n) = n^(log_b 2), so bases change the polynomial exponent and DO matter.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-master-case1-identify",
+      "front": "In the Master Theorem, what does Case 1 (f(n) = O(n^(log_b a − ε))) give?",
+      "back": "The recursion dominates: T(n) = Θ(n^(log_b a)); the leaves do the most work.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-master-case2-identify",
+      "front": "In the Master Theorem, what does Case 2 (f(n) = Θ(n^(log_b a))) give?",
+      "back": "Balanced work: T(n) = Θ(n^(log_b a) log n); each of the log n levels contributes equally.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-master-case3-identify",
+      "front": "In the Master Theorem, what does Case 3 (f(n) = Ω(n^(log_b a + ε)) with regularity) give?",
+      "back": "The root dominates: T(n) = Θ(f(n)); the top-level combine step does the most work.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-master-theorem-identify",
+      "front": "What does the Master Theorem solve?",
+      "back": "It gives the asymptotic solution of divide-and-conquer recurrences of the form T(n) = a·T(n/b) + f(n) with a ≥ 1, b > 1, using the critical exponent log_b a.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-master-theorem-state",
+      "front": "State the Master Theorem for T(n) = a·T(n/b) + f(n).",
+      "back": "Let c = log_b a. Case 1: if f(n) = O(n^(c−ε)) for some ε > 0 then T(n) = Θ(n^c). Case 2: if f(n) = Θ(n^c) then T(n) = Θ(n^c log n). Case 3: if f(n) = Ω(n^(c+ε)) and a·f(n/b) ≤ k·f(n) for some k < 1, then T(n) = Θ(f(n)).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-merge-sort-complexity-identify",
+      "front": "What is the running time of merge sort on n elements?",
+      "back": "Θ(n log n) in all cases (best, worst, average); T(n) = 2T(n/2) + Θ(n).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-quicksort-average-identify",
+      "front": "What is the expected running time of randomized quicksort?",
+      "back": "Θ(n log n) expected, independent of input order, because a random pivot gives expected balanced partitions.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-quicksort-worst-identify",
+      "front": "What is the worst-case running time of quicksort, and when does it occur?",
+      "back": "Θ(n²), when the pivot repeatedly produces maximally unbalanced partitions (e.g. already-sorted input with extreme pivot).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-recurrence-complexity-identify",
+      "front": "What is the running time of the naive recursive Fibonacci algorithm?",
+      "back": "Θ(φⁿ) where φ ≈ 1.618 (golden ratio), i.e. exponential; T(n) = T(n−1) + T(n−2) + O(1).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-recursion-tree-identify",
+      "front": "What is the recursion-tree method for solving recurrences?",
+      "back": "Expand the recurrence level by level into a tree, sum the cost per level, and total across all levels to estimate the solution (often verified by substitution).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-space-complexity-identify",
+      "front": "What is space complexity and how does it differ from time complexity?",
+      "back": "Space complexity counts memory cells used as a function of input size; it bounds auxiliary storage, whereas time complexity bounds operations performed.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-substitution-method-identify",
+      "front": "What is the substitution (guess-and-verify) method for solving recurrences?",
+      "back": "Guess the asymptotic form of the solution, then prove it by induction using the recurrence and appropriate constants.",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-sum-arithmetic-identify",
+      "front": "What is the closed form of Σ_{i=1}^{n} i?",
+      "back": "Σ_{i=1}^{n} i = n(n+1)/2 = Θ(n²).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-sum-geometric-identify",
+      "front": "What is the closed form of the geometric sum Σ_{i=0}^{n} r^i for r ≠ 1?",
+      "back": "Σ_{i=0}^{n} r^i = (r^(n+1) − 1)/(r − 1); for r = 2 it is 2^(n+1) − 1 = Θ(2ⁿ).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-sum-harmonic-identify",
+      "front": "What is the growth of the harmonic sum Σ_{i=1}^{n} 1/i?",
+      "back": "Σ_{i=1}^{n} 1/i = ln n + O(1) = Θ(log n).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-complexity-sum-squares-identify",
+      "front": "What is the closed form of Σ_{i=1}^{n} i²?",
+      "back": "Σ_{i=1}^{n} i² = n(n+1)(2n+1)/6 = Θ(n³).",
+      "domain": "computer-science",
+      "scope": "complexity"
+    },
+    {
+      "id": "cs-algorithms-recurrences-binary-search-recurrence-state",
+      "front": "Give the recurrence for binary search.",
+      "back": "T(n) = T(n/2) + Θ(1), base case T(1) = Θ(1); solution Θ(log n).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-connector-recurrence-sorting",
+      "front": "Connect the recurrences of binary search, merge sort, and Strassen by what drives their asymptotic cost.",
+      "back": "Binary search T(n) = T(n/2) + Θ(1) → Θ(log n) (constant extra work); merge sort T(n) = 2T(n/2)+Θ(n) → Θ(n log n) (linear merge per level); Strassen T(n) = 7T(n/2)+Θ(n²) → Θ(n^2.807) — the multiplier a and combine cost f(n) together set the exponent log_b a.",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-max-subarray-recurrence-state",
+      "front": "Give the divide-and-conquer recurrence for maximum subarray.",
+      "back": "T(n) = 2T(n/2) + Θ(n) (split, recurse, combine crossing sum in linear time); solution Θ(n log n).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-merge-sort-recurrence-state",
+      "front": "Give the recurrence for merge sort.",
+      "back": "T(n) = 2T(n/2) + Θ(n), base case T(1) = Θ(1); solution Θ(n log n).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-recurrence-change-of-variable",
+      "front": "How does the change-of-variable technique solve T(2^m) recurrences?",
+      "back": "Substitute n = 2^m (i.e. let S(m) = T(2^m)) to turn a divide-by-2 recurrence into a linear one in m, solve for S(m), then back-substitute m = log n.",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-recurrence-fibonacci-state",
+      "front": "State the recurrence for the Fibonacci numbers.",
+      "back": "Fₙ = Fₙ₋₁ + Fₙ₋₂ with F₀ = 0, F₁ = 1; it has the closed form Fₙ = (φⁿ − ψⁿ)/√5 where φ = (1+√5)/2.",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-recurrence-floor-ceiling",
+      "front": "Why are ⌊ ⌋ and ⌈ ⌉ often omitted in recurrences like T(n) = 2T(n/2) + n?",
+      "back": "They only affect the solution by lower-order terms; the asymptotic Θ bound is unchanged when n is a power of 2 (or via careful handling), so they are usually dropped for clarity.",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-recurrence-homogeneous-identify",
+      "front": "How do you solve a linear homogeneous recurrence like aₙ = 2aₙ₋₁?",
+      "back": "Unroll or use the characteristic equation; aₙ = 2aₙ₋₁ with a₀ = c gives aₙ = c·2ⁿ, i.e. Θ(2ⁿ).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-recurrence-identify",
+      "front": "What is a recurrence relation in algorithm analysis?",
+      "back": "An equation defining a function T(n) in terms of its values on smaller inputs (e.g. T(n) = 2T(n/2) + n), used to model divide-and-conquer running times.",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-recurrence-master-diagram",
+      "front": "In the recurrence T(n) = aT(n/b) + f(n), what does the critical exponent log_b a represent?",
+      "back": "The exponent e such that the total work at the leaf level (number of leaves a^(log_b n) = n^(log_b a)) grows as n^e; comparing e to f(n)'s exponent picks the Master Theorem case.",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-recurrence-state",
+      "front": "State the general form of a divide-and-conquer recurrence.",
+      "back": "T(n) = a·T(n/b) + f(n), where a ≥ 1 subproblems each of size n/b, with f(n) the cost of dividing and combining; base case T(1) = Θ(1).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-recurrence-substitution-example",
+      "front": "Use substitution to show T(n) = 2T(n/2) + n is O(n log n).",
+      "back": "Assume T(k) ≤ c·k·log k for k < n. Then T(n) ≤ 2·c·(n/2)log(n/2) + n = c·n log n − c·n + n ≤ c·n log n when c ≥ 1. Base case similarly. Hence T(n) = O(n log n).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-recurrence-tree-example",
+      "front": "Use the recursion tree to compute T(n) = 2T(n/2) + n.",
+      "back": "Level ℓ has 2ℓ nodes each costing n/2ℓ, totalling n per level; there are log₂ n levels → total Θ(n log n).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-solve-t-2t-n2-1",
+      "front": "Solve T(n) = 2T(n/2) + 1.",
+      "back": "Case 1 (f(n) = O(n^(1−ε))): T(n) = Θ(n).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-solve-t-2t-n2-n",
+      "front": "Solve T(n) = 2T(n/2) + n.",
+      "back": "Master Theorem Case 2 (log_b a = 1, f(n) = Θ(n¹)): T(n) = Θ(n log n).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-solve-t-2t-n2-n2",
+      "front": "Solve T(n) = 2T(n/2) + n².",
+      "back": "Case 3 (log_b a = 1, f(n) = Ω(n^(1+ε))): T(n) = Θ(n²).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-solve-t-3t-n2-n",
+      "front": "Solve T(n) = 3T(n/2) + n.",
+      "back": "Case 1 (log_b a = log₂3 ≈ 1.585): T(n) = Θ(n^log₂3) ≈ Θ(n^1.585).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-solve-t-4t-n2-n",
+      "front": "Solve T(n) = 4T(n/2) + n.",
+      "back": "Case 1 (log_b a = 2, f(n) = O(n^(2−ε))): T(n) = Θ(n²).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-solve-t-8t-n2-n2",
+      "front": "Solve T(n) = 8T(n/2) + n².",
+      "back": "log_b a = log₂8 = 3, f(n) = n² = O(n^(3−ε)) → Case 1: T(n) = Θ(n³).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-solve-t-9t-n3-n",
+      "front": "Solve T(n) = 9T(n/3) + n.",
+      "back": "log_b a = log₃9 = 2, f(n) = n = O(n^(2−ε)) → Case 1: T(n) = Θ(n²).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-solve-t-t-2n3-1",
+      "front": "Solve T(n) = 2T(2n/3) + 1.",
+      "back": "Master Theorem with b = 3/2: log_b 2 = log_{3/2}2 ≈ 1.709, f(n) = 1 = O(n^(1.709−ε)) → Case 1: T(n) = Θ(n^1.709) (loose: Θ(n^log_{3/2}2)).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-solve-t-t-n-1-1",
+      "front": "Solve the recursive factorial recurrence T(n) = T(n−1) + 1.",
+      "back": "Simple linear recursion: T(n) = Θ(n).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-solve-t-t-n-t-2n3-n",
+      "front": "Solve T(n) = T(n/3) + T(2n/3) + n.",
+      "back": "Unequal split; the recursion tree has Θ(n) total cost per level and depth ≈ log_{3/2} n, giving T(n) = Θ(n log n).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-solve-t-t-n2-n",
+      "front": "Solve T(n) = T(n/2) + n.",
+      "back": "Case 3 (log_b a = 0, f(n) = Ω(n^(0+ε))): T(n) = Θ(n).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-recurrences-strassen-recurrence-state",
+      "front": "Give Strassen's matrix-multiplication recurrence and its solution.",
+      "back": "T(n) = 7T(n/2) + Θ(n²); since log₂ 7 ≈ 2.807, T(n) = Θ(n^log₂7) ≈ Θ(n^2.807), beating Θ(n³).",
+      "domain": "computer-science",
+      "scope": "recurrences"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-binary-search-cost-state",
+      "front": "State the worst-case number of comparisons binary search performs on a sorted array of n elements.",
+      "back": "⌈log₂ n⌉ + 1 comparisons, i.e. Θ(log n).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-binary-search-drill",
+      "front": "Execute binary search for the value 7 in the sorted array [1, 3, 4, 7, 9, 11, 12] (0-indexed). List the midpoints examined.",
+      "back": "low = 0, high = 6, mid = 3 gives A[3] = 7, so the target is found after 1 comparison; the only midpoint examined is A[3] = 7.",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-binary-search-recurrence-state",
+      "front": "Give the recurrence for binary search on a sorted array of n elements.",
+      "back": "T(n) = T(n/2) + Θ(1): one recursive call on half the array plus constant work; the solution is Θ(log n).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-closest-pair-identify",
+      "front": "Divide-and-conquer closest-pair of points",
+      "back": "A Θ(n log n) algorithm that splits points by the x-median, recurses on each half, then checks only points within a strip of width 2δ around the dividing line to combine.",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-connector-multiply",
+      "front": "Karatsuba (Θ(n^log₂ 3)) and Strassen (Θ(n^log₂ 7)) both beat the naive bound — what do they share?",
+      "back": "Both reduce the number of recursive subproblems below the naive count (3 instead of 4 for integer multiplication, 7 instead of 8 for matrix multiplication), which by the Master Theorem lowers the exponent in Θ(n^(log_b a)).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-connector-nlog",
+      "front": "Why does merge sort achieve Θ(n log n) rather than Θ(n²)?",
+      "back": "Each recursion level performs Θ(n) total merge work, and halving n from n down to 1 produces Θ(log n) levels, so the total is Θ(n) × Θ(log n) = Θ(n log n).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-fast-power-identify",
+      "front": "Fast exponentiation (exponentiation by squaring)",
+      "back": "A divide-and-conquer method that computes xⁿ using Θ(log n) multiplications by repeatedly halving the exponent.",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-fast-power-state",
+      "front": "State the recurrence for computing xⁿ by exponentiation by squaring.",
+      "back": "T(n) = T(n/2) + Θ(1), giving Θ(log n) multiplications.",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-karatsuba-identify",
+      "front": "Karatsuba's algorithm",
+      "back": "A divide-and-conquer integer-multiplication algorithm that multiplies two n-digit numbers using 3 recursive multiplications, running in Θ(n^log₂ 3) ≈ Θ(n^1.585).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-karatsuba-state",
+      "front": "State the recurrence and running time for Karatsuba multiplication of n-digit numbers.",
+      "back": "T(n) = 3T(n/2) + Θ(n), giving Θ(n^log₂ 3) ≈ Θ(n^1.585), beating the schoolbook Θ(n²).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-master-case1-identify",
+      "front": "Master Theorem case f(n) = O(n^(log_b a − ε))",
+      "back": "Case 1: the recursive subproblems dominate the combine work, so T(n) = Θ(n^(log_b a)).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-master-case2-identify",
+      "front": "Master Theorem case f(n) = Θ(n^(log_b a))",
+      "back": "Case 2: the per-level costs balance, so T(n) = Θ(n^(log_b a) log n).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-master-case3-identify",
+      "front": "Master Theorem case f(n) = Ω(n^(log_b a + ε)) with a·f(n/b) ≤ δ·f(n)",
+      "back": "Case 3: the divide/combine work dominates, so T(n) = Θ(f(n)).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-master-drill",
+      "front": "Execute the Master Theorem on T(n) = 2T(n/2) + n². Give the case and the solution.",
+      "back": "log_b a = log₂ 2 = 1, and f(n) = n² = Ω(n^(1+ε)). The regularity condition holds, so Case 3 applies and T(n) = Θ(n²).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-master-drill-2",
+      "front": "Apply the Master Theorem to T(n) = 4T(n/2) + n. Give the case and the solution.",
+      "back": "log_b a = log₂ 4 = 2, and f(n) = n = O(n^(2−ε)). Case 1 applies, so T(n) = Θ(n²).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-master-theorem-identify",
+      "front": "The Master Theorem",
+      "back": "A recipe giving the asymptotic bound for recurrences of the form T(n) = a·T(n/b) + f(n) by comparing f(n) against n^(log_b a).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-master-theorem-state",
+      "front": "State the Master Theorem for T(n) = a·T(n/b) + f(n) with a ≥ 1, b > 1.",
+      "back": "Let c = log_b a. Case 1: if f(n) = O(n^(c−ε)) for some ε > 0 then T(n) = Θ(n^c). Case 2: if f(n) = Θ(n^c) then T(n) = Θ(n^c log n). Case 3: if f(n) = Ω(n^(c+ε)) and a·f(n/b) ≤ δ·f(n) for some δ < 1, then T(n) = Θ(f(n)).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-max-subarray-identify",
+      "front": "Divide-and-conquer maximum-subarray algorithm",
+      "back": "A Θ(n log n) algorithm that recursively finds the best subarray entirely in the left half, entirely in the right half, and crossing the midpoint, then returns the best of the three.",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-merge-count-drill",
+      "front": "Execute merge sort's MERGE step on the two sorted halves A = [2, 5, 9] and B = [1, 6, 7]. Give the merged array and the number of comparisons when the merge takes from A whenever A[i] ≤ B[j].",
+      "back": "Merged array: [1, 2, 5, 6, 7, 9]. Comparisons: 5. Taking B's 1, then A's 2 and 5, then B's 6 and 7 (5 comparisons), after which B is exhausted and A's 9 is copied without further comparison.",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-naive-matrix-state",
+      "front": "State the running time of the straightforward (schoolbook) algorithm for multiplying two n×n matrices.",
+      "back": "Θ(n³), since for each of the n² output entries Ω(n) scalar multiplications are needed.",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-paradigm-identify",
+      "front": "The divide-and-conquer algorithm paradigm",
+      "back": "A strategy that (1) divides a problem into subproblems of the same type, (2) conquers each subproblem recursively, and (3) combines the subproblem solutions into a solution of the original problem.",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-paradigm-state",
+      "front": "Define the divide-and-conquer paradigm in three steps.",
+      "back": "Divide: split the instance into smaller subinstances of the same type. Conquer: solve subinstances recursively (base cases solved directly). Combine: merge the subproblem solutions into the answer for the original problem.",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-recurrence-identify",
+      "front": "T(n) = 2T(n/2) + Θ(n)",
+      "back": "The recurrence for a divide-and-conquer algorithm that splits into 2 equal halves and does linear work to combine, e.g. merge sort; it solves to Θ(n log n).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-recurrence-state",
+      "front": "Give the recurrence for merge sort on n elements.",
+      "back": "T(n) = 2T(n/2) + Θ(n), with base case T(1) = Θ(1); the solution is Θ(n log n).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-recursion-tree-identify",
+      "front": "The recursion-tree method",
+      "back": "A technique for solving a recurrence by expanding it level by level into a tree, summing the cost of each level, and adding the costs over all levels.",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-schoolbook-multiply-state",
+      "front": "State the running time of schoolbook multiplication of two n-digit integers.",
+      "back": "Θ(n²).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-strassen-identify",
+      "front": "Strassen's algorithm",
+      "back": "A divide-and-conquer matrix-multiplication algorithm that multiplies two n×n matrices using 7 recursive multiplications instead of the naive 8, running in Θ(n^log₂ 7) ≈ Θ(n^2.807).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-strassen-state",
+      "front": "State the recurrence and running time of Strassen's matrix multiplication.",
+      "back": "T(n) = 7T(n/2) + Θ(n²), giving T(n) = Θ(n^log₂ 7) ≈ Θ(n^2.807).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-divide-conquer-t-n-minus-1-state",
+      "front": "Give the solution to the recurrence T(n) = T(n−1) + Θ(n).",
+      "back": "Θ(n²), because the level costs form the series Θ(1) + Θ(2) + … + Θ(n) = Θ(n²).",
+      "domain": "computer-science",
+      "scope": "divide-conquer"
+    },
+    {
+      "id": "cs-algorithms-sorting-adaptive-identify",
+      "front": "Adaptive sort",
+      "back": "A sort whose running time improves on already-sorted or nearly-sorted input, e.g. insertion sort's Θ(n) best case.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-bubble-sort-identify",
+      "front": "Bubble sort",
+      "back": "A comparison sort that repeatedly swaps adjacent out-of-order elements; Θ(n²) worst/average, Θ(n) best with an early-exit flag, stable and in-place.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-bubble-sort-state",
+      "front": "State bubble sort's worst-case and best-case running times.",
+      "back": "Worst and average case Θ(n²); best case Θ(n) when the array is already sorted and an early-exit flag stops after one pass.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-bucket-sort-identify",
+      "front": "Bucket sort",
+      "back": "A sort for keys uniformly distributed in [0, 1) that distributes items into buckets, sorts each bucket, and concatenates; average Θ(n), worst Θ(n²).",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-bucket-sort-state",
+      "front": "State bucket sort's average-case assumption and running time.",
+      "back": "It assumes the keys are uniformly distributed over [0, 1); under that assumption the average-case running time is Θ(n), with a worst case of Θ(n²).",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-build-heap-state",
+      "front": "State the running time of BUILD-MAX-HEAP on an unordered array of n elements.",
+      "back": "Θ(n), not Θ(n log n), because most elements sit near the bottom of the heap where sifting down is cheap.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-comparison-sort-identify",
+      "front": "Comparison sort",
+      "back": "A sorting algorithm that determines the order of elements using only pairwise comparisons of keys; its worst-case cost is bounded below by Ω(n log n).",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-comparison-sort-state",
+      "front": "Define a comparison sort.",
+      "back": "An algorithm that derives the sorted order solely from the outcomes of comparisons between pairs of keys, making no assumption about the keys' representation.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-connector-noncomparison",
+      "front": "Why can counting sort run in Θ(n + k) when comparison sorts cannot beat Ω(n log n)?",
+      "back": "The Ω(n log n) bound is proved only for comparison sorts via decision trees. Counting sort uses the keys directly as array indices instead of comparing them, so the decision-tree argument does not apply and it breaks the bound.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-connector-radix-stable",
+      "front": "Radix sort uses counting sort as a subroutine — why must that subroutine be stable?",
+      "back": "LSD radix sort depends on earlier digit passes' ordering being preserved when the current digits tie; a stable per-digit sort keeps the lower-significance order intact, which the correctness of the overall sort relies on.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-connector-stability-inplace",
+      "front": "Which of insertion sort, merge sort, quicksort, and heapsort are stable, and which are in-place?",
+      "back": "Insertion sort: stable and in-place. Merge sort: stable but not in-place (Θ(n) extra space). Quicksort: in-place but not stable. Heapsort: in-place but not stable.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-counting-drill",
+      "front": "Execute counting sort on [4, 2, 2, 8, 3, 3, 1] with keys in the range 0 … 8. Give the sorted output and the size of the count array.",
+      "back": "Sorted output: [1, 2, 2, 3, 3, 4, 8]. The count array has 9 counters (indices 0 through 8), so the cost is Θ(n + k) = Θ(7 + 9).",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-counting-sort-identify",
+      "front": "Counting sort",
+      "back": "A non-comparison sort for integer keys in {0, …, k}: it counts occurrences and uses prefix sums for placement; Θ(n + k) time, stable, not in-place.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-counting-sort-state",
+      "front": "State counting sort's running time and key assumption.",
+      "back": "Θ(n + k) to sort n items whose integer keys lie in the range 0 … k. It is a non-comparison sort, so it is not subject to the Ω(n log n) lower bound.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-decision-tree-drill",
+      "front": "For a comparison sort on n = 3 distinct elements, how many leaves does the decision tree need, and what lower bound on worst-case comparisons does that give?",
+      "back": "At least 3! = 6 leaves; since a binary tree of height h has at most 2ʰ leaves, h ≥ ⌈log₂ 6⌉ = 3, so at least 3 comparisons are needed in the worst case.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-decision-tree-identify",
+      "front": "The comparison-sort decision tree",
+      "back": "A binary tree whose internal nodes are key comparisons and whose leaves are output permutations, modelling the execution of any comparison sort on a fixed input size.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-decision-tree-lower-bound-state",
+      "front": "State the comparison-sort lower bound and the reason for it.",
+      "back": "Any comparison sort requires Ω(n log n) comparisons in the worst case, because its decision tree must have at least n! leaves, so its height is at least log₂(n!) = Ω(n log n).",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-heapsort-identify",
+      "front": "Heapsort",
+      "back": "A comparison sort that builds a max-heap and repeatedly swaps the root with the last element to extract maxima; Θ(n log n) in all cases, in-place, not stable.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-heapsort-state",
+      "front": "State heapsort's running time and auxiliary space usage.",
+      "back": "Θ(n log n) worst, average, and best case; Θ(1) auxiliary space (in-place).",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-in-place-identify",
+      "front": "In-place sorting algorithm",
+      "back": "A sort that rearranges the elements using only Θ(1) auxiliary memory beyond the input array itself.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-in-place-state",
+      "front": "Define an in-place sorting algorithm.",
+      "back": "One that sorts within the given array using a constant amount of extra space, Θ(1) beyond the input.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-insertion-drill",
+      "front": "Execute insertion sort on [5, 2, 4, 1, 3] and give the array after each outer iteration.",
+      "back": "After i = 1: [2, 5, 4, 1, 3]; after i = 2: [2, 4, 5, 1, 3]; after i = 3: [1, 2, 4, 5, 3]; after i = 4: [1, 2, 3, 4, 5].",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-insertion-sort-identify",
+      "front": "Insertion sort",
+      "back": "A comparison sort that grows a sorted prefix one element at a time, inserting each new element into its sorted position; Θ(n²) worst/average, Θ(n) best, in-place and stable.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-insertion-sort-state",
+      "front": "State insertion sort's worst-case and best-case running times.",
+      "back": "Worst case Θ(n²) (reverse-sorted input); best case Θ(n) (already sorted).",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-merge-sort-identify",
+      "front": "Merge sort",
+      "back": "A divide-and-conquer comparison sort that splits the array in half, recursively sorts each half, and merges them; Θ(n log n) in all cases, stable, not in-place.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-merge-sort-state",
+      "front": "State merge sort's worst-case, average, and best-case running times.",
+      "back": "Θ(n log n) in worst, average, and best cases (the recursion depth is always Θ(log n)).",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-merge-space-state",
+      "front": "State merge sort's auxiliary space usage.",
+      "back": "Θ(n) extra space for the temporary merge buffers, so merge sort is not in-place.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-partition-identify",
+      "front": "PARTITION (quicksort subroutine)",
+      "back": "A Θ(n) in-place subroutine that rearranges an array around a pivot so elements ≤ pivot precede it and elements > pivot follow it, returning the pivot's final index.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-partition-state",
+      "front": "State what quicksort's PARTITION procedure returns.",
+      "back": "The array index at which the pivot ends up after in-place rearrangement, with all smaller-or-equal keys before it and all larger keys after it.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-quicksort-identify",
+      "front": "Quicksort",
+      "back": "A divide-and-conquer comparison sort that partitions the array around a pivot and recurses on both sides; Θ(n log n) expected, Θ(n²) worst case, in-place, not stable.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-quicksort-partition-drill",
+      "front": "Execute PARTITION with the last element as pivot on [3, 8, 2, 5, 1, 4, 7, 6]. Give the array after partitioning and the pivot's final index.",
+      "back": "After PARTITION the array is [3, 2, 5, 1, 4, 6, 7, 8] and the pivot value 6 sits at index 5 (its final sorted position).",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-quicksort-state",
+      "front": "State quicksort's expected and worst-case running times.",
+      "back": "Expected Θ(n log n); worst case Θ(n²), e.g. already-sorted input with a fixed last-element pivot.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-radix-drill",
+      "front": "Execute LSD radix sort (base 10) on [170, 45, 75, 90, 2, 802, 24, 66]. Give the array after the units-digit pass and the final sorted array.",
+      "back": "After pass 1 (units digit): [170, 90, 2, 802, 24, 45, 75, 66]. Final sorted: [2, 24, 45, 66, 75, 90, 170, 802].",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-radix-sort-identify",
+      "front": "Radix sort",
+      "back": "A non-comparison sort that sorts numbers digit by digit from least significant to most significant using a stable subroutine (usually counting sort); Θ(d(n + k)) for d digits in base k.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-radix-sort-state",
+      "front": "State radix sort's running time.",
+      "back": "Θ(d(n + k)) to sort n d-digit numbers in base k, where each digit is sorted by a stable linear-time subroutine.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-selection-sort-identify",
+      "front": "Selection sort",
+      "back": "A comparison sort that repeatedly selects the minimum of the unsorted suffix and moves it to the front; Θ(n²) in all cases, in-place, not stable.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-selection-sort-state",
+      "front": "State selection sort's running time.",
+      "back": "Θ(n²) in worst, average, and best cases, since it always performs Θ(n²) comparisons regardless of input order.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-stability-identify",
+      "front": "Stable sort",
+      "back": "A sort that preserves the original relative order of records that have equal keys.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-sorting-stability-state",
+      "front": "Define what it means for a sorting algorithm to be stable.",
+      "back": "Records with equal keys appear in the sorted output in the same relative order as in the input.",
+      "domain": "computer-science",
+      "scope": "sorting"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-connector-quicksort-quickselect",
+      "front": "How do quicksort and quickselect relate, and why is quickselect Θ(n) expected while quicksort is Θ(n log n)?",
+      "back": "Both partition around a pivot. Quicksort recurses into both sides, giving Θ(log n) levels of Θ(n) work → Θ(n log n). Quickselect recurses into only the side containing the target, so its expected work is a geometrically decreasing series summing to Θ(n).",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-connector-randomized-deterministic",
+      "front": "Why is randomized quickselect only Θ(n) expected while median-of-medians gives Θ(n) worst case?",
+      "back": "Random pivots give Θ(n) expected time but permit a bad-pivot Θ(n²) worst case. Median-of-medians deterministically picks a pivot that guarantees a constant-fraction split, converting the bound into Θ(n) worst case.",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-median-of-medians-identify",
+      "front": "Median-of-medians (the SELECT algorithm)",
+      "back": "A deterministic selection algorithm that guarantees Θ(n) worst-case time by choosing a good pivot: the median of the group medians of groups of 5.",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-median-of-medians-pivot-state",
+      "front": "State how median-of-medians chooses its pivot and the split guarantee it provides.",
+      "back": "It divides the n elements into ⌈n/5⌉ groups of 5, computes each group's median, then recursively takes the median of those medians; this pivot has at least about 3n/10 elements on each side.",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-median-of-medians-recurrence-state",
+      "front": "Give the recurrence for median-of-medians selection.",
+      "back": "T(n) ≤ T(⌈n/5⌉) + T(7n/10 + 6) + Θ(n), which solves to T(n) = Θ(n).",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-median-of-medians-state",
+      "front": "State the worst-case running time of the median-of-medians selection algorithm.",
+      "back": "Θ(n) worst case, because its pivot is guaranteed to split off at least a constant fraction of the elements each round.",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-min-comparisons-state",
+      "front": "State the number of comparisons needed to find the minimum of n elements.",
+      "back": "n − 1 comparisons: each element (after the first) is compared once against the running minimum.",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-min-max-comparisons-state",
+      "front": "State the comparison-optimal number of comparisons to find both the minimum and maximum of n elements.",
+      "back": "At most 3⌊n/2⌋ comparisons: pair up elements, compare each pair internally, then compare the pair's smaller against the running min and its larger against the running max.",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-order-statistic-define",
+      "front": "Define the i-th order statistic of a set of n distinct elements.",
+      "back": "The i-th smallest element of the set: the element that would occupy position i in sorted order. The 1st order statistic is the minimum and the n-th is the maximum.",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-order-statistic-drill",
+      "front": "Execute the minimum-finding routine on [7, 3, 9, 1, 5, 2]. Give the minimum and the number of comparisons.",
+      "back": "Minimum = 1, found in 5 comparisons (n − 1 = 5).",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-order-statistic-identify",
+      "front": "The i-th order statistic",
+      "back": "The element that would appear in position i of the set's sorted order; e.g. the median is the ⌊(n+1)/2⌋-th order statistic.",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-quickselect-drill",
+      "front": "Execute one Lomuto partition of quickselect on [7, 2, 9, 4, 1, 6] with the last element as pivot. Give the array and say which side the search for the 3rd smallest recurses into.",
+      "back": "After PARTITION the array is [2, 4, 1, 6, 7, 9] with pivot 6 at 1-indexed position 4. The 3rd smallest lies left of the pivot, so quickselect recurses into the left subarray [2, 4, 1].",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-quickselect-expected-state",
+      "front": "Explain why quickselect runs in Θ(n) expected time.",
+      "back": "Each level costs Θ(n) for partitioning, and on average the chosen pivot shrinks the interval by a constant factor, so the expected level costs form a geometrically decreasing series summing to Θ(n).",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-quickselect-identify",
+      "front": "Quickselect (RANDOMIZED-SELECT)",
+      "back": "A selection algorithm that partitions like quicksort but recurses into only the side containing the target index; Θ(n) expected time, Θ(n²) worst case.",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-quickselect-state",
+      "front": "State quickselect's expected and worst-case running times.",
+      "back": "Expected Θ(n); worst case Θ(n²) when the pivot is always the smallest or largest remaining element.",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-order-statistics-selection-problem-identify",
+      "front": "The selection problem",
+      "back": "Given n elements and an index i, find the i-th smallest element; it is solvable in Θ(n) expected time and Θ(n) worst-case time.",
+      "domain": "computer-science",
+      "scope": "order-statistics"
+    },
+    {
+      "id": "cs-algorithms-data-structures-array-access-cost",
+      "front": "Give the time complexity of indexed access and of search in an unsorted array.",
+      "back": "Indexed access: Θ(1). Search: Θ(n) in the worst case.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-array-identify",
+      "front": "Array",
+      "back": "A contiguous block of memory holding a fixed number of elements of the same type, each reachable in constant time by index.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-array-state",
+      "front": "Define the array data structure.",
+      "back": "A collection of n elements stored consecutively in memory such that element i sits at address base + i·size, giving Θ(1) random access.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-avl-identify",
+      "front": "AVL tree",
+      "back": "A self-balancing BST where the heights of the two child subtrees of every node differ by at most 1, guaranteeing height Θ(log n).",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-avl-state",
+      "front": "State the AVL balance condition.",
+      "back": "For every node, |height(left subtree) − height(right subtree)| ≤ 1.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-binary-heap-identify",
+      "front": "Binary (min-)heap",
+      "back": "A nearly complete binary tree stored in an array where every parent is ≤ its children, giving Θ(1) find-min and Θ(log n) insert and extract-min.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-binary-heap-state",
+      "front": "State the heap property for a min-heap.",
+      "back": "For every node i other than the root, A[parent(i)] ≤ A[i]; the minimum element sits at the root.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-bst-identify",
+      "front": "Binary search tree (BST)",
+      "back": "A binary tree where for every node all keys in its left subtree are smaller and all keys in its right subtree are larger, enabling ordered search in Θ(h) time.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-bst-inorder",
+      "front": "What sequence does an inorder traversal of a BST produce?",
+      "back": "The keys in sorted ascending order; the traversal runs in Θ(n).",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-bst-search-cost",
+      "front": "Give the worst-case and average-case search time in a BST of n nodes.",
+      "back": "Worst case Θ(n) for a degenerate chain tree; average Θ(log n) for a randomly built tree.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-bst-state",
+      "front": "State the binary-search-tree property.",
+      "back": "For any node x, every key in the left subtree of x is ≤ x.key and every key in the right subtree of x is ≥ x.key (strict variants disallow duplicate keys).",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-btree-identify",
+      "front": "B-tree",
+      "back": "A balanced multiway search tree where each node holds many keys and many children, minimising disk I/O; all leaves lie at the same depth.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-btree-state",
+      "front": "State the structural order property of a B-tree of minimum degree t.",
+      "back": "Every node except the root has between t−1 and 2t−1 keys, the root has at least 1 key, a node with k keys has k+1 children, and all leaves are at equal depth.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-build-heap-cost",
+      "front": "Give the time complexity of building a heap of n arbitrary elements with Build-Min-Heap.",
+      "back": "Θ(n), because the summed work Σ⌊log n⌋ over all nodes telescopes to linear time, not Θ(n log n).",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-connector-balancing",
+      "front": "Connect: how do AVL trees, red-black trees and B-trees each bound tree height?",
+      "back": "Each imposes a structural invariant (AVL: subtree height difference ≤ 1; red-black: equal black-height; B-tree: all leaves at equal depth with bounded node degree) that forces height Θ(log n), guaranteeing logarithmic search, insert and delete.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-connector-heap-vs-bst",
+      "front": "Connect: why is a binary heap preferred for a priority queue over a balanced BST?",
+      "back": "Both give Θ(log n) insert and extract, but the heap needs only an implicit array with no pointers and offers Θ(1) find-min and Θ(n) build-heap; the BST additionally supports ordered search, which a priority queue does not need.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-drill-bst-insert",
+      "front": "Execute BST insert of the sequence 50, 30, 70, 20, 40, 60 in order. Give the inorder traversal of the resulting tree.",
+      "back": "Inorder traversal is 20, 30, 40, 50, 60, 70 (sorted); this insertion order yields a balanced tree.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-drill-build-heap",
+      "front": "Execute Build-Min-Heap on the array [3, 9, 2, 1, 4, 5]. Give the array after building.",
+      "back": "Sifting down from the last internal node yields the min-heap [1, 3, 2, 9, 4, 5]; the root (minimum) is 1.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-drill-union-find",
+      "front": "Start with singleton sets {1}..{5}. Execute Union(1,2), Union(3,4), Union(2,3) using union by rank. Which set does Find(4) return?",
+      "back": "Elements 1,2,3,4 end up in one set (root, say, 1); Find(4) returns that root, while 5 remains its own separate set.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-heap-index-formulas",
+      "front": "For a binary heap stored in a 1-indexed array, give the index formulas for the parent and the children of node i.",
+      "back": "parent(i) = ⌊i/2⌋, left(i) = 2i, right(i) = 2i + 1.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-heapify-identify",
+      "front": "Heapify (sift-down)",
+      "back": "An operation that restores the heap property at a node whose subtrees are already heaps by repeatedly swapping it with its smaller child, in Θ(log n) time.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-heapify-state",
+      "front": "State the asymptotic cost of Heapify on a node of height h.",
+      "back": "Heapify runs in Θ(h); for the root of an n-element heap that is Θ(log n).",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-linked-list-identify",
+      "front": "Singly linked list",
+      "back": "A sequence of nodes where each node stores a value and a pointer to the next node, supporting Θ(1) insertion or deletion at a known position but Θ(n) search.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-linked-list-state",
+      "front": "Define the singly linked list data structure.",
+      "back": "A linear structure of nodes, each holding a value and a next pointer; traversal is sequential and no contiguous memory is required.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-path-compression-state",
+      "front": "State path compression.",
+      "back": "During Find(x), make every node on the path from x to the root point directly to the root, flattening the tree for future operations.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-priority-queue-identify",
+      "front": "Priority queue",
+      "back": "An abstract data type that stores elements with keys and returns the element of extreme (min or max) key, typically a binary heap: Insert Θ(log n), Extract-Min Θ(log n), Min Θ(1).",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-queue-identify",
+      "front": "Queue",
+      "back": "A first-in, first-out (FIFO) collection supporting enqueue at the rear and dequeue at the front, both in Θ(1) time.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-queue-state",
+      "front": "Define the queue abstract data type.",
+      "back": "A FIFO structure where elements are inserted at the tail and removed from the head; the first element enqueued is the first dequeued.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-red-black-identify",
+      "front": "Red-black tree",
+      "back": "A balanced BST in which each node is coloured red or black under a set of colouring rules that enforce height ≤ 2·log₂(n + 1), guaranteeing Θ(log n) operations.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-red-black-state",
+      "front": "State the five red-black tree properties.",
+      "back": "1) Every node is red or black. 2) The root is black. 3) Every leaf (NIL) is black. 4) A red node has only black children. 5) Every root-to-leaf path contains the same number of black nodes.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-stack-identify",
+      "front": "Stack",
+      "back": "A last-in, first-out (LIFO) collection supporting push and pop, both in Θ(1) time.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-stack-state",
+      "front": "Define the stack abstract data type.",
+      "back": "A LIFO structure where insertion (push) and removal (pop) both happen at one end, the top; the last element pushed is the first popped.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-union-by-rank-state",
+      "front": "State the union-by-rank heuristic.",
+      "back": "When merging two trees, attach the root of the lower-rank (shallower) tree under the root of the higher-rank one, so tree height stays O(log n).",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-union-find-complexity",
+      "front": "Give the amortised cost of union-find with both union by rank and path compression.",
+      "back": "O(α(n)) per operation, where α is the inverse Ackermann function — effectively O(1) for every practical n.",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-data-structures-union-find-identify",
+      "front": "Union-find (disjoint set)",
+      "back": "A structure maintaining a partition of elements into disjoint sets, supporting Make-Set, Find (the set containing an element) and Union (merge two sets).",
+      "domain": "computer-science",
+      "scope": "data-structures"
+    },
+    {
+      "id": "cs-algorithms-hashing-birthday-paradox-identify",
+      "front": "Birthday paradox (hash collisions)",
+      "back": "With m slots, a collision is likely after only about √m inserted keys, and the expected number of keys before a collision is roughly √(πm/2).",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-birthday-paradox-state",
+      "front": "State the birthday-paradox bound for hashing.",
+      "back": "Among m possible hash values, a collision becomes likely once about √m keys are inserted; the probability of no collision among k keys is ≈ e^(−k(k−1)/(2m)).",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-chaining-identify",
+      "front": "Separate chaining",
+      "back": "A collision-resolution scheme in which each table slot holds a linked list of all keys hashing to it; average search cost is Θ(1 + α).",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-chaining-state",
+      "front": "Define separate chaining.",
+      "back": "Each of the m slots stores a list; a key is inserted into the list for slot h(k), and a search traverses that list.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-connector-birthday-universal",
+      "front": "Connect: why can no fixed hash function avoid collisions, and how does universal hashing help?",
+      "back": "The pigeonhole principle and the birthday paradox guarantee collisions for any fixed h; universal hashing randomises the choice of h so that no fixed key pair is adversarially bad, keeping collision probability ≤ 1/m for every pair.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-connector-loadfactor",
+      "front": "Connect: how do the load factor, chaining and open addressing relate?",
+      "back": "Chaining tolerates α ≥ 1 with expected search Θ(1 + α); open addressing requires α < 1 and its probe count grows roughly as 1/(1 − α), so it needs a lower load factor.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-division-method-identify",
+      "front": "Division method (hash)",
+      "back": "A hash function h(k) = k mod m, with m chosen prime and not near a power of 2 to spread keys well.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-double-hashing-identify",
+      "front": "Double hashing",
+      "back": "Open addressing with h(k,i) = (h₁(k) + i·h₂(k)) mod m; a second hash function produces a near-uniform probe sequence.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-double-hashing-state",
+      "front": "Give the double-hashing probe sequence.",
+      "back": "h(k,i) = (h₁(k) + i·h₂(k)) mod m, where h₂(k) is chosen coprime to m.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-drill-chaining",
+      "front": "Insert keys 5, 15, 25 into a table of size m = 10 using h(k) = k mod 10 with chaining. Give the resulting table contents.",
+      "back": "All three collide in slot 5: slot 5 holds the list [25, 15, 5] (newest first); every other slot is empty.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-drill-linear-probing",
+      "front": "Insert keys 12, 23, 1 into a size-11 table using h(k) = k mod 11 with linear probing. Give the final occupied slots.",
+      "back": "12 → slot 1; 23 collides at 1 and goes to slot 2; 1 collides at 1 and 2 and goes to slot 3. Occupied slots: 1, 2, 3.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-hash-function-identify",
+      "front": "Hash function",
+      "back": "A function h: U → {0, 1, …, m−1} that maps a key from universe U to a slot index in a table of size m.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-hash-function-state",
+      "front": "Define a hash function for a dictionary.",
+      "back": "A deterministic mapping h(k) from a key k to a table slot that ideally distributes keys uniformly so collisions are rare.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-hash-search-cost",
+      "front": "Give the average search cost in a hash table with chaining under uniform hashing.",
+      "back": "Θ(1 + α), which is Θ(1) whenever n = O(m), i.e. the load factor stays constant.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-linear-probing-identify",
+      "front": "Linear probing",
+      "back": "Open addressing using the probe sequence h(k,i) = (h′(k) + i) mod m, which suffers from primary clustering.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-linear-probing-state",
+      "front": "Give the linear-probing probe sequence.",
+      "back": "h(k,i) = (h′(k) + i) mod m for i = 0, 1, …, m−1.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-load-factor-identify",
+      "front": "Load factor α",
+      "back": "The ratio α = n/m of stored elements n to table slots m; it governs the collision rate in both chaining and open addressing.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-load-factor-state",
+      "front": "State the definition of load factor.",
+      "back": "α = n/m, the number of stored keys n divided by the number of slots m in the hash table.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-multiplication-method-identify",
+      "front": "Multiplication method (hash)",
+      "back": "A hash function h(k) = ⌊m·(k·A mod 1)⌋ with 0 < A < 1; taking the fractional part makes the result independent of the magnitude of m.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-open-addressing-identify",
+      "front": "Open addressing",
+      "back": "A collision-resolution scheme that stores all keys in the table itself, following a probe sequence to alternative slots until an empty slot is found.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-open-addressing-state",
+      "front": "Define open addressing.",
+      "back": "Every key is stored in the table array; on a collision the algorithm follows a probe sequence h(k,0), h(k,1), … until it finds an empty slot (insert) or the key (search).",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-pigeonhole-identify",
+      "front": "Pigeonhole principle",
+      "back": "If n items are placed in m containers with n > m, some container holds ≥ 2 items — the reason collisions are unavoidable when the key universe exceeds the table size.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-pigeonhole-state",
+      "front": "State the pigeonhole principle.",
+      "back": "If n objects are distributed among m < n boxes, some box contains at least ⌈n/m⌉ objects.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-quadratic-probing-identify",
+      "front": "Quadratic probing",
+      "back": "Open addressing using h(k,i) = (h′(k) + c₁i + c₂i²) mod m, which reduces but does not eliminate secondary clustering.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-universal-hashing-identify",
+      "front": "Universal family of hash functions",
+      "back": "A set H of hash functions such that for any two distinct keys the probability that a randomly chosen h ∈ H collides them is at most 1/m.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-hashing-universal-hashing-state",
+      "front": "Define a universal hash family.",
+      "back": "H is universal if for every pair of distinct keys x ≠ y, Pr over h ∈ H chosen uniformly that h(x) = h(y) is ≤ 1/m.",
+      "domain": "computer-science",
+      "scope": "hashing"
+    },
+    {
+      "id": "cs-algorithms-greedy-connector-greedy-exchange",
+      "front": "Connect: how do the greedy-choice property, the exchange argument and matroids justify a greedy algorithm?",
+      "back": "The greedy-choice property says a locally optimal first choice is safe; the exchange argument is the proof that transforms an optimal solution to include that choice; matroids are the structural condition under which such an exchange always succeeds, so greedy is optimal.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-connector-interval-knapsack",
+      "front": "Connect: why is interval scheduling greedy-optimal while 0/1 knapsack is not?",
+      "back": "Interval scheduling's earliest-finish choice can be swapped into any optimal solution without loss (an exchange argument succeeds), whereas 0/1 knapsack's ratio choice can leave unfillable capacity, so its greedy choice is not safe.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-drill-huffman",
+      "front": "Build a Huffman code for frequencies a:5, b:7, c:10, d:15, e:20. Give the codeword lengths.",
+      "back": "Merges: 5+7=12, 10+12=22, 15+20=35, then 22+35=57. Lengths: a = 3, b = 3, c = 2, d = 2, e = 2.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-drill-interval-scheduling",
+      "front": "Intervals: [1,4], [3,5], [0,6], [5,7], [3,9], [5,9], [6,10], [8,11], [8,12]. Apply the earliest-finish greedy. Which intervals are chosen?",
+      "back": "Chosen: [1,4] (earliest finish 4), then [5,7], then [8,11] — three intervals. After finishing at 11 no remaining interval starts at or after 11.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-exchange-argument-identify",
+      "front": "Exchange argument",
+      "back": "A proof technique for greedy correctness that transforms any optimal solution into one containing the greedy choice without increasing its cost.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-exchange-argument-state",
+      "front": "Describe the exchange argument for proving a greedy algorithm correct.",
+      "back": "Take an optimal solution; if it differs from the greedy choice, exchange the differing element for the greedy one and show the solution does not get worse, then repeat until it matches greedy.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-failure-case",
+      "front": "Give a classic problem where the greedy algorithm is not optimal.",
+      "back": "0/1 knapsack (or arbitrary coin change), because a locally best choice can create gaps that prevent filling the capacity optimally; DP or search is needed.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-fractional-knapsack-identify",
+      "front": "Fractional knapsack",
+      "back": "A knapsack variant in which items may be split, solved greedily by taking items in decreasing order of value-to-weight ratio.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-fractional-knapsack-state",
+      "front": "State the greedy rule for fractional knapsack.",
+      "back": "Sort items by value/weight ratio in decreasing order and take as much as fits of each, taking a fraction of the next item to fill the remaining capacity exactly.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-greedy-choice-property-identify",
+      "front": "Greedy-choice property",
+      "back": "The property that a globally optimal solution can be reached by making a locally optimal (greedy) first choice, leaving only one subproblem to solve.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-greedy-choice-property-state",
+      "front": "State the greedy-choice property.",
+      "back": "There exists a globally optimal solution that contains the greedy choice made at the first step, so committing to that choice never forecloses optimality.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-greedy-vs-dp-identify",
+      "front": "Greedy versus dynamic programming",
+      "back": "Greedy commits to one locally optimal choice and never revisits it, leaving one subproblem; DP considers all choices, solving overlapping subproblems.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-huffman-complexity",
+      "front": "Give the time complexity of Huffman coding on n symbols.",
+      "back": "Θ(n log n) using a binary heap, since there are n−1 merges each costing Θ(log n).",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-huffman-identify",
+      "front": "Huffman coding",
+      "back": "A greedy algorithm that builds an optimal prefix code by repeatedly merging the two lowest-frequency symbols into a new tree node.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-huffman-state",
+      "front": "State the Huffman algorithm.",
+      "back": "Insert all symbols into a min-heap by frequency; repeatedly extract the two smallest, merge them under a new node whose frequency is their sum, and reinsert, until one tree remains.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-interval-scheduling-complexity",
+      "front": "Give the time complexity of greedy interval scheduling on n intervals.",
+      "back": "Θ(n log n), dominated by sorting the intervals by finish time; the selection scan itself is Θ(n).",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-interval-scheduling-identify",
+      "front": "Interval scheduling (activity selection)",
+      "back": "The problem of selecting the maximum number of mutually non-overlapping intervals from a set; solved optimally by a greedy algorithm.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-interval-scheduling-state",
+      "front": "State the greedy rule for interval scheduling.",
+      "back": "Repeatedly select the interval with the earliest finish time that begins at or after the finish time of the last selected interval.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-matroid-identify",
+      "front": "Matroid",
+      "back": "An abstract structure of independent sets over a ground set, closed under subsets and satisfying an exchange property, that exactly characterises when the greedy algorithm yields an optimal solution.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-matroid-state",
+      "front": "State the definition of a matroid.",
+      "back": "A pair (S, ℐ) where ℐ ⊆ 2^S is closed under subsets and satisfies the exchange property: for A, B ∈ ℐ with |A| < |B|, some e ∈ B∖A has A ∪ {e} ∈ ℐ.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-optimal-substructure-identify",
+      "front": "Optimal substructure",
+      "back": "A property of a problem in which an optimal solution contains optimal solutions to its subproblems; required by both greedy algorithms and dynamic programming.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-optimal-substructure-state",
+      "front": "Define optimal substructure.",
+      "back": "A problem has optimal substructure if combining optimal solutions to its subproblems yields an optimal solution to the whole problem.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-paradigm-identify",
+      "front": "Greedy algorithm",
+      "back": "An algorithm that builds a solution by making the locally optimal choice at each step and never reconsidering; correct only when a greedy-choice property holds.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-paradigm-state",
+      "front": "Define the greedy algorithmic paradigm.",
+      "back": "Repeatedly make the choice that looks best at the moment, reducing the problem to a smaller subproblem, in the hope that a globally optimal solution results.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-zero-one-knapsack-identify",
+      "front": "0/1 knapsack",
+      "back": "A knapsack variant in which each item is taken whole or not at all; the greedy ratio rule fails and dynamic programming in Θ(nW) is required.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-greedy-zero-one-knapsack-state",
+      "front": "Why does the greedy ratio rule fail for 0/1 knapsack?",
+      "back": "Taking the best-ratio item whole may waste leftover capacity that a different combination of whole items would fill better, so the greedy choice is not safe.",
+      "domain": "computer-science",
+      "scope": "greedy"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-coin-change-complexity",
+      "front": "What is the time complexity of the coin-change DP for amount n and k denominations?",
+      "back": "Θ(nk) time (n+1 subproblems, each taking O(k) work).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-coin-change-recurrence-state",
+      "front": "State the DP recurrence for the minimum number of coins to make change for amount n using denominations c₁, …, c_k (unlimited supply of each).",
+      "back": "D[0] = 0; for x = 1…n, D[x] = min over i with cᵢ ≤ x of ( D[x − cᵢ] + 1 ). Answer = D[n] (∞ if unreachable).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-dp-on-dags",
+      "front": "How does dynamic programming relate to shortest or longest paths in a DAG?",
+      "back": "A DAG has no cycles, so its vertices can be processed in topological order; many DP recurrences are longest/shortest-path computations on a DAG, solvable in Θ(V + E) time.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-dp-vs-divide-conquer",
+      "front": "When should dynamic programming be used instead of plain divide-and-conquer?",
+      "back": "When subproblems overlap (are shared) and the problem has optimal substructure; DP stores shared subproblem solutions, whereas divide-and-conquer's subproblems are disjoint.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-edit-distance-complexity",
+      "front": "What is the time and space complexity of the edit-distance DP on strings of lengths m and n?",
+      "back": "Θ(mn) time and Θ(mn) space; space is reducible to Θ(min(m, n)) using two rows.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-edit-distance-define",
+      "front": "Define the edit distance (Levenshtein distance) between two strings.",
+      "back": "The minimum number of single-character insertions, deletions, or substitutions needed to transform one string into the other.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-edit-distance-drill",
+      "front": "Execute the edit-distance DP on x = \"cat\" and y = \"cut\". Give the distance.",
+      "back": "1 (substitute a → u), so d[3][3] = 1.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-edit-distance-recurrence-state",
+      "front": "State the edit-distance recurrence d[i][j], with base cases.",
+      "back": "Base: d[i][0] = i and d[0][j] = j. If xᵢ = yⱼ then d[i][j] = d[i−1][j−1]. Else d[i][j] = 1 + min(d[i−1][j], d[i][j−1], d[i−1][j−1]) (delete, insert, substitute).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-knapsack-complexity",
+      "front": "What is the time complexity of the DP for 0/1 knapsack with n items and capacity W?",
+      "back": "Θ(nW) time and Θ(nW) space (space reducible to Θ(W) with a 1-D table). It is pseudo-polynomial in W.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-knapsack-define",
+      "front": "Define the 0/1 knapsack problem.",
+      "back": "Given n items with integer weights wᵢ and values vᵢ and a capacity W, choose a subset of items, each used at most once, with total weight ≤ W, maximizing total value.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-knapsack-drill",
+      "front": "Execute 0/1 knapsack: capacity W = 5, items (weight, value) = (2, 3), (3, 4), (4, 5). Give the optimal value.",
+      "back": "7 (take (2, 3) and (3, 4): total weight 5 ≤ 5, total value 7).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-knapsack-recurrence-identify",
+      "front": "V[i][w] = max(V[i−1][w], V[i−1][w−wᵢ] + vᵢ) when wᵢ ≤ w",
+      "back": "The 0/1-knapsack recurrence: the best value obtainable using a subset of the first i items with capacity w.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-knapsack-recurrence-state",
+      "front": "State the 0/1-knapsack recurrence, with base cases.",
+      "back": "V[i][w] = 0 if i = 0 or w = 0. If wᵢ ≤ w then V[i][w] = max(V[i−1][w], V[i−1][w−wᵢ] + vᵢ). Else V[i][w] = V[i−1][w].",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-lcs-complexity",
+      "front": "What are the time and space complexity of the DP LCS algorithm on strings of lengths m and n?",
+      "back": "Θ(mn) time and Θ(mn) space; space can be reduced to Θ(min(m, n)) because only two rows are needed.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-lcs-define",
+      "front": "Define the longest common subsequence (LCS) of two sequences.",
+      "back": "A longest sequence that is a subsequence of both; a subsequence keeps the original order of elements but need not be contiguous.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-lcs-drill",
+      "front": "Execute the LCS-length DP on x = \"ABCB\" and y = \"BDCA\". Give the LCS length and one LCS.",
+      "back": "Length 2; \"BC\" is one longest common subsequence, so c[4][4] = 2.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-lcs-recurrence-identify",
+      "front": "c[i][j] = c[i−1][j−1] + 1 if xᵢ = yⱼ, else max(c[i−1][j], c[i][j−1])",
+      "back": "The LCS recurrence: c[i][j] is the length of the LCS of the first i characters of x and the first j characters of y.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-lcs-recurrence-state",
+      "front": "State the LCS recurrence for c[i][j], with base cases.",
+      "back": "Base: c[i][0] = c[0][j] = 0. If xᵢ = yⱼ then c[i][j] = c[i−1][j−1] + 1. Else c[i][j] = max(c[i−1][j], c[i][j−1]).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-lis-complexity",
+      "front": "How fast can the longest increasing subsequence be computed, and with what technique?",
+      "back": "Θ(n log n), by maintaining tails[] (the smallest possible tail of an increasing subsequence of each length) and binary-searching the position of each new element.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-lis-define",
+      "front": "Define the longest increasing subsequence (LIS) of a sequence.",
+      "back": "A longest subsequence whose elements are in strictly increasing order while keeping their original relative order (not necessarily contiguous).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-lis-recurrence-state",
+      "front": "State the O(n²) DP recurrence for the longest increasing subsequence of a[1..n].",
+      "back": "L[i] = 1 + max{ L[j] : j < i and a[j] < a[i] }, or L[i] = 1 if no such j exists. Answer = max over i of L[i]; time Θ(n²).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-matrix-chain-complexity",
+      "front": "What is the time complexity of the matrix-chain DP for a chain of length n?",
+      "back": "Θ(n³) time (Θ(n²) states, each taking O(n) work to minimize over k).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-matrix-chain-define",
+      "front": "Define the matrix-chain multiplication problem.",
+      "back": "Given a chain of matrices ⟨A₁, A₂, …, Aₙ⟩ with dimensions p₀×p₁, p₁×p₂, …, p_{n−1}×pₙ, fully parenthesize the product so as to minimize the total number of scalar multiplications.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-matrix-chain-recurrence-state",
+      "front": "State the matrix-chain multiplication recurrence m[i][j].",
+      "back": "Base: m[i][i] = 0. For i < j: m[i][j] = min over i ≤ k < j of ( m[i][k] + m[k+1][j] + p_{i−1}·p_k·p_j ).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-memoization-identify",
+      "front": "Memoization",
+      "back": "A top-down DP technique: keep the natural recursion but cache each computed subproblem result so it is computed at most once.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-memoization-state",
+      "front": "Describe memoization.",
+      "back": "Top-down DP: write the recursive solution; before computing a subproblem check the cache, after computing store the result. Time = (number of distinct subproblems) × (cost per subproblem).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-memoization-vs-tabulation-connector",
+      "front": "Connector: How do memoization and tabulation differ in direction, and what do they share?",
+      "back": "Memoization is top-down (recursive, caches on demand); tabulation is bottom-up (iterative, fills all subproblems in dependency order). Both rely on optimal substructure and overlapping subproblems and have the same asymptotic cost (tabulation avoids recursion overhead).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-optimal-substructure-identify",
+      "front": "Optimal substructure",
+      "back": "The property that an optimal solution to a problem is built from optimal solutions to its subproblems; it is what makes a recursive (often DP) decomposition correct.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-optimal-substructure-state",
+      "front": "Define optimal substructure.",
+      "back": "A problem has optimal substructure if an optimal solution to the whole problem contains (can be assembled from) optimal solutions to its subproblems.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-overlapping-subproblems-identify",
+      "front": "Overlapping subproblems",
+      "back": "The DP property that a recursive algorithm revisits the same subproblem many times; caching each answer avoids recomputing it.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-overlapping-subproblems-state",
+      "front": "Define overlapping subproblems.",
+      "back": "A problem has overlapping subproblems if the recursion solves the same instance repeatedly (distinct branches share subproblems), so storing answers saves work.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-reconstruct-solution",
+      "front": "In a DP, how do you reconstruct an optimal solution rather than only its value?",
+      "back": "Store a choice (e.g. which k or item was optimal) or a parent pointer for each state, then trace backward from the final state to recover the decisions, costing time proportional to the solution size.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-rod-cutting-recurrence-state",
+      "front": "State the recurrence for the maximum revenue r(n) from cutting a rod of length n with prices pᵢ for a piece of length i.",
+      "back": "r(0) = 0; r(n) = max over 1 ≤ i ≤ n of ( pᵢ + r(n − i) ). Answer = r(n); time Θ(n²).",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-state-define",
+      "front": "Define the 'state' (subproblem) in a DP formulation.",
+      "back": "The set of parameters that uniquely identifies a subproblem; the DP table is indexed by the state and the number of distinct states bounds the table size and the number of subproblems.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-tabulation-identify",
+      "front": "Tabulation",
+      "back": "A bottom-up DP technique: fill a table iteratively in an order where every subproblem is solved before it is needed, with no recursion.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-dynamic-programming-tabulation-state",
+      "front": "Describe tabulation.",
+      "back": "Bottom-up DP: define the table dimensions and an iteration order over subproblems (usually smallest first), fill them iteratively, and read the final answer from the table.",
+      "domain": "computer-science",
+      "scope": "dynamic-programming"
+    },
+    {
+      "id": "cs-algorithms-graphs-adjacency-list-identify",
+      "front": "Adjacency list",
+      "back": "A graph representation that stores, for each vertex, a list of its neighbours; total space Θ(V + E).",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-adjacency-list-state",
+      "front": "Describe the space usage of an adjacency list.",
+      "back": "Θ(V + E): one list per vertex plus one entry per edge (two entries per undirected edge); preferred for sparse graphs.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-adjacency-list-vs-matrix-connector",
+      "front": "Connector: When is an adjacency matrix preferable to an adjacency list, and vice versa?",
+      "back": "Matrix: dense graphs or frequent O(1) edge-existence queries (space Θ(V²)). List: sparse graphs and iterating a vertex's neighbours (space Θ(V + E)).",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-adjacency-matrix-identify",
+      "front": "Adjacency matrix",
+      "back": "A |V| × |V| matrix A with A[u][v] = 1 iff the edge (u, v) exists (or the weight of that edge); space Θ(V²).",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-adjacency-matrix-state",
+      "front": "Describe the space usage and a key advantage of an adjacency matrix.",
+      "back": "Θ(V²) space regardless of the number of edges, but it answers 'is (u, v) an edge?' in Θ(1) time; suited to dense graphs.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-bipartite-odd-cycle-connector",
+      "front": "Connector: What cycle structure characterizes bipartite graphs, and how can BFS detect bipartiteness?",
+      "back": "A graph is bipartite iff it contains no odd-length cycle. BFS 2-colours vertices by depth parity; an edge joining two vertices at the same depth (same colour) certifies an odd cycle.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-bipartite-state",
+      "front": "Define a bipartite graph.",
+      "back": "An undirected graph whose vertices can be split into two parts such that every edge has one endpoint in each part (no edge lies within a part).",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-complete-graph-state",
+      "front": "Define the complete graph K_n and give its edge count.",
+      "back": "The simple undirected graph on n vertices in which every pair of distinct vertices is joined by an edge; it has n(n−1)/2 edges.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-connected-components-identify",
+      "front": "Connected components",
+      "back": "The maximal connected subgraphs of an undirected graph; their vertex sets form a partition of V.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-connected-state",
+      "front": "Define a connected undirected graph.",
+      "back": "An undirected graph in which every pair of vertices is joined by a path.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-cycle-state",
+      "front": "Define a cycle in a graph.",
+      "back": "A path v₀, v₁, …, v_k with k ≥ 1 edges and v₀ = v_k; it is simple if v₀, …, v_{k−1} are distinct.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-dag-identify",
+      "front": "DAG",
+      "back": "A directed acyclic graph, i.e. a directed graph containing no directed cycle.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-dag-state",
+      "front": "Define a DAG.",
+      "back": "A directed graph with no directed cycle; equivalently, a digraph that admits a topological ordering.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-degree-state",
+      "front": "Define the degree of a vertex in an undirected graph.",
+      "back": "deg(v) = the number of edges incident to v; a self-loop contributes 2 to the degree.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-degree-sum-connector",
+      "front": "Connector: A graph has 10 edges. What is the sum of all vertex degrees, and what can you conclude about the number of odd-degree vertices?",
+      "back": "By the handshake lemma Σ deg(v) = 2·|E| = 20; therefore the number of odd-degree vertices is even.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-directed-graph-identify",
+      "front": "Directed graph (digraph)",
+      "back": "A graph whose edges are ordered pairs (u, v), giving each edge a direction; an edge u→v does not imply the edge v→u exists.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-directed-graph-state",
+      "front": "Define a directed graph.",
+      "back": "G = (V, E) where V is a set of vertices and E ⊆ V × V is a set of ordered pairs (u, v) called directed edges or arcs.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-edge-weight-state",
+      "front": "Define an edge weight.",
+      "back": "A real number w(u, v) assigned to an edge, representing a cost, distance, or capacity.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-forest-define",
+      "front": "Define a forest.",
+      "back": "An acyclic undirected graph; equivalently a disjoint union of trees. A forest on n vertices with c connected components has n−c edges.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-handshake-lemma-identify",
+      "front": "Σ deg(v) = 2·|E|",
+      "back": "The handshake lemma.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-handshake-lemma-state",
+      "front": "State the handshake lemma.",
+      "back": "In any undirected graph the degree sum equals twice the number of edges: Σ over v ∈ V of deg(v) = 2·|E|. Consequently the number of odd-degree vertices is even.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-path-state",
+      "front": "Define a path in a graph.",
+      "back": "A sequence of vertices v₀, v₁, …, v_k where each consecutive pair (v_{i−1}, v_i) is an edge; its length is k, the number of edges.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-self-loop-identify",
+      "front": "Self-loop (loop)",
+      "back": "An edge that joins a vertex to itself; in an undirected graph it contributes 2 to that vertex's degree.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-simple-path-state",
+      "front": "Define a simple path.",
+      "back": "A path with no repeated vertices (and hence no repeated edges).",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-sparse-dense-define",
+      "front": "Define sparse and dense graphs (roughly).",
+      "back": "Sparse: |E| is much smaller than the maximum, often |E| ∈ O(V) or O(V log V). Dense: |E| approaches Θ(V²).",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-tree-define",
+      "front": "Define a tree (graph-theoretic).",
+      "back": "A connected, acyclic undirected graph. A tree on n vertices has exactly n−1 edges.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-undirected-graph-identify",
+      "front": "Undirected graph",
+      "back": "A graph whose edges are unordered pairs {u, v}, so the edge u—v is the same as v—u.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-undirected-graph-state",
+      "front": "Define an undirected graph.",
+      "back": "G = (V, E) where E is a set of unordered pairs {u, v} of vertices; each edge connects two vertices symmetrically.",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graphs-weighted-graph-identify",
+      "front": "Weighted graph",
+      "back": "A graph whose edges carry weights (real numbers).",
+      "domain": "computer-science",
+      "scope": "graphs"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-bfs-complexity",
+      "front": "What is the time complexity of BFS using an adjacency list?",
+      "back": "Θ(V + E): each vertex is enqueued once and each edge is scanned once (Θ(V²) with an adjacency matrix).",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-bfs-drill",
+      "front": "Execute BFS from vertex A on edges A–B, A–C, B–D, C–D, D–E. Give the discovery distances from A.",
+      "back": "dist[A] = 0, dist[B] = 1, dist[C] = 1, dist[D] = 2, dist[E] = 3.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-bfs-identify",
+      "front": "Breadth-first search (BFS)",
+      "back": "A traversal that explores the graph in layers by edge-distance from a source s using a FIFO queue; it computes shortest-path distances in unweighted graphs.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-bfs-shortest-path-identify",
+      "front": "BFS shortest-path property",
+      "back": "In an unweighted graph, BFS discovers each vertex v at dist[v] equal to the fewest edges on any path from s to v, and the parent pointers form a shortest-path tree.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-bfs-state",
+      "front": "Describe the BFS algorithm.",
+      "back": "Colour s gray, set dist[s] = 0, enqueue s. Repeatedly dequeue u and, for each white neighbour v, colour v gray, set dist[v] = dist[u] + 1 and parent[v] = u, then enqueue v; colour u black when its neighbours are done.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-connected-components-traversal",
+      "front": "How do BFS or DFS find the connected components of an undirected graph?",
+      "back": "Run the traversal from an unvisited vertex, marking all reachable vertices as one component; repeat from each remaining unvisited vertex. Total time Θ(V + E).",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-cycle-detection-connector",
+      "front": "Connector: How do DFS and Kahn's algorithm each detect a directed cycle?",
+      "back": "DFS: a back edge (an edge to a gray vertex) proves a cycle. Kahn's algorithm: if fewer than V vertices are output, the remaining vertices lie on cycles. Both run in Θ(V + E).",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-dfs-colors",
+      "front": "What do the colours white, gray, and black mean during DFS?",
+      "back": "White: undiscovered. Gray: discovered and still on the recursion stack (being processed). Black: finished, with all descendants processed.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-dfs-complexity",
+      "front": "What is the time complexity of DFS on an adjacency list?",
+      "back": "Θ(V + E): each vertex is explored once and each edge is examined once (Θ(V²) with an adjacency matrix).",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-dfs-edge-classification",
+      "front": "Classify the four kinds of edges seen by DFS on a directed graph.",
+      "back": "Tree edge: reaches a white vertex. Back edge: reaches a gray ancestor (indicates a directed cycle). Forward edge: reaches a black descendant. Cross edge: reaches a black vertex in another subtree.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-dfs-identify",
+      "front": "Depth-first search (DFS)",
+      "back": "A traversal that goes as deep as possible before backtracking, using recursion (or an explicit stack); it timestamps discovery and finish times and classifies edges.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-dfs-parenthesis-theorem",
+      "front": "State the parenthesis theorem for DFS.",
+      "back": "For any two vertices u and v, the intervals [d[u], f[u]] and [d[v], f[v]] are either disjoint or nested. v is a descendant of u iff d[u] < d[v] < f[v] < f[u].",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-dfs-state",
+      "front": "Describe the DFS algorithm using colours.",
+      "back": "All vertices start white. On visiting u: colour u gray, set the discovery time d[u], recurse on each white neighbour, then colour u black and set the finish time f[u].",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-dfs-timestamps",
+      "front": "Define the DFS discovery time and finish time.",
+      "back": "d[u] = the time u is first seen (turned gray); f[u] = the time its adjacency list is exhausted (turned black). Always d[u] < f[u].",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-kahn-identify",
+      "front": "Kahn's algorithm",
+      "back": "A BFS-style topological sort that repeatedly removes a vertex of in-degree 0, appends it to the order, and decrements the in-degrees of its successors.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-kahn-state",
+      "front": "Describe Kahn's algorithm.",
+      "back": "Compute all in-degrees and enqueue the in-degree-0 vertices. Repeatedly dequeue u, append u to the order, and for each edge u→v decrement in-degree(v), enqueueing v when it reaches 0. Leftover vertices imply a cycle.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-kosaraju-complexity",
+      "front": "What is the time complexity of Kosaraju's SCC algorithm?",
+      "back": "Θ(V + E) with adjacency lists (two DFS passes plus building the reverse graph).",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-kosaraju-identify",
+      "front": "Kosaraju's algorithm",
+      "back": "An SCC algorithm using two DFS passes: one on G to get finish-time order, then one on the reverse graph Gᵀ processed in decreasing finish-time order.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-kosaraju-state",
+      "front": "Describe Kosaraju's algorithm for strongly connected components.",
+      "back": "1) Run DFS(G) and push vertices onto a stack in order of finish time. 2) Compute the reverse graph Gᵀ. 3) Pop vertices in decreasing finish time; each DFS tree in Gᵀ is one SCC.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-scc-condensation-connector",
+      "front": "Connector: How do SCCs, the condensation, and topological order relate?",
+      "back": "Contracting each SCC to a single node yields the condensation, which is always a DAG, so it has a topological order giving a natural component order. A digraph is strongly connected iff it has exactly one SCC.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-scc-identify",
+      "front": "Strongly connected component (SCC)",
+      "back": "A maximal set of vertices of a directed graph such that every vertex in the set is reachable from every other vertex in the set.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-scc-state",
+      "front": "Define strong connectivity of a directed graph.",
+      "back": "A digraph is strongly connected if for every ordered pair u, v there is a path u→v and a path v→u. An SCC is a maximal strongly connected subgraph.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-tarjan-identify",
+      "front": "Tarjan's SCC algorithm",
+      "back": "A single-DFS SCC algorithm that uses discovery indices and low-link values, popping an SCC off a stack when low[u] = index[u].",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-tarjan-state",
+      "front": "Describe Tarjan's SCC algorithm.",
+      "back": "DFS assigns each vertex an index and a low-link value and keeps a stack of on-stack vertices. After exploring u, if low[u] = index[u], pop the stack down to and including u to form one SCC. Runs in Θ(V + E).",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-topological-sort-complexity",
+      "front": "What is the time complexity of topological sort?",
+      "back": "Θ(V + E) with adjacency lists, for both the DFS-based method and Kahn's algorithm.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-topological-sort-dfs",
+      "front": "How does DFS produce a topological sort?",
+      "back": "Run DFS on the DAG and output vertices in decreasing order of finish time f[...] (equivalently, prepend each vertex to the front of the list as it finishes).",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-topological-sort-drill",
+      "front": "Execute Kahn's algorithm on the DAG with edges A→B, A→C, B→D, C→D. Give a valid topological order.",
+      "back": "A, B, C, D (also valid: A, C, B, D). A starts with in-degree 0 and D ends with in-degree 2.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-topological-sort-existence",
+      "front": "When does a topological ordering exist?",
+      "back": "A directed graph has a topological ordering iff it is a DAG, i.e. it contains no directed cycle.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-graph-traversal-topological-sort-identify",
+      "front": "Topological sort",
+      "back": "A linear ordering of a DAG's vertices such that for every edge u→v, u comes before v; it exists iff the graph is acyclic.",
+      "domain": "computer-science",
+      "scope": "graph-traversal"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-bellman-ford-identify",
+      "front": "Bellman-Ford algorithm",
+      "back": "A single-source shortest-path algorithm that handles negative edge weights. It relaxes every edge V − 1 times, then performs one more pass to check for a negative-weight cycle reachable from the source.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-bellman-ford-negcycle",
+      "front": "How does Bellman-Ford detect a negative-weight cycle reachable from the source?",
+      "back": "After V − 1 relaxation rounds it makes one extra pass over all edges; if any edge (u, v) can still be relaxed (d[v] > d[u] + w(u, v)), a negative-weight cycle is reachable from s.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-bellman-ford-state",
+      "front": "State the time complexity of the Bellman-Ford algorithm.",
+      "back": "Θ(V·E), because it performs V − 1 rounds of relaxation over all E edges.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-bfs-identify",
+      "front": "BFS (breadth-first search)",
+      "back": "A single-source shortest-path algorithm for unweighted graphs (or graphs where all edges have equal weight). It explores vertices in order of their distance from the source using a FIFO queue, so each vertex is finalized after its distance-layer predecessors.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-bfs-state",
+      "front": "State the shortest-path property of BFS on an unweighted graph.",
+      "back": "BFS computes δ(s, v), the minimum number of edges from source s to v, for every reachable vertex; its running time is Θ(V + E).",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-connector-nonneg",
+      "front": "Connect: which single-source shortest-path algorithms require nonnegative weights, and why does the DAG algorithm avoid that restriction?",
+      "back": "Dijkstra requires nonnegative weights because of its greedy finalization; Bellman-Ford, Floyd-Warshall, and the DAG algorithm tolerate negative edges (absent negative cycles). The DAG algorithm is safe because topological order guarantees every predecessor is finalized before its successors.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-connector-single-all-pairs",
+      "front": "Relate single-source shortest paths to all-pairs shortest paths.",
+      "back": "All-pairs shortest paths can be solved by running a single-source algorithm from every vertex — Dijkstra from each source (fast for nonnegative weights) or Bellman-Ford from each source in Θ(V²E) — or directly by Floyd-Warshall in Θ(V³).",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-dag-identify",
+      "front": "Single-source shortest paths in a DAG",
+      "back": "A shortest-path algorithm that first topologically sorts the directed acyclic graph, then relaxes each vertex's outgoing edges once in topological order; it works with negative edge weights.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-dag-state",
+      "front": "State the time complexity of single-source shortest paths in a DAG.",
+      "back": "Θ(V + E), since topological sort is Θ(V + E) and each edge is relaxed exactly once.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-dijkstra-fibonacci",
+      "front": "What is the running time of Dijkstra's algorithm using a decrease-key Fibonacci heap?",
+      "back": "Θ(E + V log V), which beats the binary-heap Θ((V + E) log V) on dense graphs.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-dijkstra-identify",
+      "front": "Dijkstra's algorithm",
+      "back": "A greedy single-source shortest-path algorithm for graphs with nonnegative edge weights. It repeatedly extracts the unvisited vertex of minimum tentative distance, finalizes it, and relaxes its outgoing edges.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-dijkstra-negative-failure",
+      "front": "Why does Dijkstra's algorithm fail on graphs with negative edge weights?",
+      "back": "Its greedy finalization assumes that when a vertex is extracted at tentative distance d, no later path can be shorter. A negative edge can make a later path cheaper, so a finalized distance is wrong and the result is not a correct shortest-path computation.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-dijkstra-state",
+      "front": "State the time complexity of Dijkstra's algorithm using a binary min-heap.",
+      "back": "Θ((V + E) log V).",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-drill-bellman-ford",
+      "front": "Run Bellman-Ford on the edges s→a (w=1) and a→s (w=−3). Is there a negative cycle, and what does the extra pass report?",
+      "back": "Yes: the cycle s→a→s has weight 1 + (−3) = −2 < 0. The extra pass can still relax an edge, so Bellman-Ford reports a negative-weight cycle.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-drill-bfs",
+      "front": "Execute BFS on the path s—a—b—c (edges s-a, a-b, b-c, each weight 1). Give δ(s, v) for every vertex and the number of edges explored.",
+      "back": "δ(s,s)=0, δ(s,a)=1, δ(s,b)=2, δ(s,c)=3; edges explored = 3.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-drill-dijkstra",
+      "front": "Execute Dijkstra on {s, a, b} with directed edges s→a (w=1), s→b (w=5), a→b (w=2). Give the final shortest distances from s.",
+      "back": "d[s]=0, d[a]=1, d[b]=min(5, 1+2)=3; the path s→a→b beats the direct edge. Extraction order: s, a, b.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-drill-floyd-warshall",
+      "front": "Execute Floyd-Warshall on {1, 2, 3} with edges 1→2 (w=3), 2→3 (w=1), 1→3 (w=7). Give the final all-pairs distance matrix.",
+      "back": "D = [[0, 3, 4], [∞, 0, 1], [∞, ∞, 0]]; d[1][3] becomes min(7, 3+1) = 4 via intermediate vertex 2.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-floyd-warshall-complexity",
+      "front": "State the time and space complexity of Floyd-Warshall, and its handling of negative weights.",
+      "back": "Time Θ(V³) and space Θ(V²). It tolerates negative edges but not negative cycles; a negative value on the matrix diagonal signals a negative cycle.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-floyd-warshall-identify",
+      "front": "Floyd-Warshall algorithm",
+      "back": "An all-pairs shortest-path algorithm based on dynamic programming; it considers intermediate vertices one by one and computes the shortest distance between every ordered pair of vertices.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-floyd-warshall-state",
+      "front": "State the Floyd-Warshall recurrence.",
+      "back": "d_{ij}^{(k)} = min( d_{ij}^{(k−1)}, d_{ik}^{(k−1)} + d_{kj}^{(k−1)} ), the shortest i→j path allowed to use intermediate vertices only from {1, …, k}.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-heap-decrease-key",
+      "front": "In Dijkstra with a binary min-heap, how is a vertex's key updated when a shorter tentative distance is discovered?",
+      "back": "By decrease-key, which lowers that vertex's key in the heap in Θ(log V) time; if decrease-key is unavailable, push a duplicate entry and skip stale entries when they are later extracted.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-optimal-substructure",
+      "front": "State the optimal-substructure property of shortest paths.",
+      "back": "Every subpath of a shortest path is itself a shortest path between its endpoints: if p = s ⇝ u → v ⇝ t is a shortest s→t path, then s ⇝ u is a shortest s→u path.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-relaxation-identify",
+      "front": "Relaxation (edge relaxation)",
+      "back": "The operation of testing whether the best known shortest path to v can be improved by routing through u, i.e. whether d[u] + w(u, v) beats the current d[v].",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-relaxation-state",
+      "front": "Define the relaxation step for edge (u, v) with weight w(u, v).",
+      "back": "If d[v] > d[u] + w(u, v), then set d[v] = d[u] + w(u, v) and set π[v] = u.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-triangle-inequality",
+      "front": "State the triangle inequality for shortest-path distances.",
+      "back": "For any edge (u, v) ∈ E: δ(s, v) ≤ δ(s, u) + w(u, v), where δ is the true shortest-path weight.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-shortest-paths-upper-bound",
+      "front": "State the upper-bound property maintained during shortest-path computation.",
+      "back": "At all times d[v] ≥ δ(s, v); once d[v] reaches δ(s, v) it never changes, so the d values are monotone nonincreasing.",
+      "domain": "computer-science",
+      "scope": "shortest-paths"
+    },
+    {
+      "id": "cs-algorithms-mst-connector-cut-kruskal",
+      "front": "Connect the cut property to Kruskal's algorithm.",
+      "back": "Kruskal's edge choice is safe precisely by the cut property: the lightest edge joining two components is a minimum-weight edge across the cut separating those components, so it belongs to some minimum spanning tree.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-connector-cycle-kruskal",
+      "front": "Relate the cycle property to the edge Kruskal rejects.",
+      "back": "By the cycle property the heaviest edge of any cycle lies in no MST, which is exactly why Kruskal rejects an edge whose endpoints are already connected by lighter chosen edges.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-cut-property-identify",
+      "front": "The cut property (MST)",
+      "back": "For any cut (S, V∖S) of the graph, a minimum-weight edge crossing the cut is guaranteed to belong to some minimum spanning tree.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-cut-property-state",
+      "front": "State the cut property used to prove MST algorithms correct.",
+      "back": "Let (S, V∖S) be any cut, and let e be a minimum-weight edge crossing it. Then e belongs to some minimum spanning tree.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-cycle-property-identify",
+      "front": "The cycle property (MST)",
+      "back": "For any cycle in the graph, the maximum-weight edge on that cycle cannot belong to any minimum spanning tree (assuming distinct edge weights).",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-cycle-property-state",
+      "front": "State the cycle property.",
+      "back": "Given any cycle C in G, if edge e has strictly greater weight than every other edge of C, then e belongs to no minimum spanning tree.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-drill-kruskal",
+      "front": "Execute Kruskal on {a, b, c} with edges a-b (1), b-c (2), a-c (3). Give the resulting MST and its total weight.",
+      "back": "Add a-b (1), then b-c (2); a-c (3) would create a cycle and is rejected. MST edges = {a-b, b-c}, total weight = 1 + 2 = 3.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-drill-prim",
+      "front": "Execute Prim starting from a on {a, b, c, d} with edges a-b (4), a-c (1), c-b (2), b-d (5), c-d (8). Give the MST edge order and total weight.",
+      "back": "Start {a}: add a-c (1). Now {a, c}: add c-b (2). Now {a, b, c}: add b-d (5). Total weight = 1 + 2 + 5 = 8.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-generic-mst",
+      "front": "State the generic MST algorithm.",
+      "back": "Initialize A = ∅; while A does not yet form a spanning tree, find a safe edge (u, v) and set A = A ∪ {(u, v)}; return A.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-kruskal-identify",
+      "front": "Kruskal's algorithm",
+      "back": "A greedy MST algorithm: sort all edges by increasing weight, then add each edge that joins two different components, using a union-find (disjoint-set) structure to test connectivity.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-kruskal-state",
+      "front": "State the time complexity of Kruskal's algorithm.",
+      "back": "Θ(E log E) (equivalently Θ(E log V)) dominated by the edge sort, plus near-linear union-find operations with union by rank and path compression.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-kruskal-vs-prim",
+      "front": "Compare the greedy choice made by Kruskal and by Prim.",
+      "back": "Both rely on the cut property: Kruskal adds the globally lightest edge that merges two components, whereas Prim adds the lightest edge crossing the cut defined by the current growing tree.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-mst-identify",
+      "front": "Minimum spanning tree (MST)",
+      "back": "A spanning tree of a connected, undirected, weighted graph whose total edge weight is minimum among all spanning trees of that graph.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-mst-state",
+      "front": "Define a minimum spanning tree of a connected undirected weighted graph G = (V, E).",
+      "back": "A subset T ⊆ E that connects all vertices (spanning), has exactly |V| − 1 edges (a tree), and minimizes Σ_{e∈T} w(e).",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-prim-identify",
+      "front": "Prim's algorithm",
+      "back": "A greedy MST algorithm that grows a single tree from a start vertex, repeatedly adding the minimum-weight edge connecting a tree vertex to a non-tree vertex.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-prim-state",
+      "front": "State the running time of Prim's algorithm with a binary heap and adjacency list.",
+      "back": "Θ(E log V) with decrease-key; a Θ(V²) array implementation is preferable for dense graphs.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-safe-edge",
+      "front": "Define a safe edge in MST construction.",
+      "back": "An edge that can be added to the current edge set A without destroying the invariant that A is a subset of some minimum spanning tree.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-unionfind-identify",
+      "front": "Union-find (disjoint-set data structure)",
+      "back": "A structure supporting MAKE-SET, FIND-SET, and UNION, used by Kruskal's algorithm to test whether two vertices already lie in the same connected component.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-unionfind-state",
+      "front": "State the amortized cost of union-find operations with union by rank and path compression.",
+      "back": "Θ(α(n)) amortized per operation, where α is the inverse Ackermann function — effectively a small constant.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-mst-uniqueness",
+      "front": "When is the minimum spanning tree of a graph unique?",
+      "back": "It is unique if and only if all edge weights are distinct; equal weights can admit multiple distinct MSTs having the same total weight.",
+      "domain": "computer-science",
+      "scope": "mst"
+    },
+    {
+      "id": "cs-algorithms-max-flow-augmenting-path-identify",
+      "front": "Augmenting path",
+      "back": "A simple path from s to t in the residual graph G_f; pushing flow along it increases the total flow value.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-augmenting-path-state",
+      "front": "Define an augmenting path and its bottleneck capacity.",
+      "back": "A path p from s to t in G_f; its bottleneck is c_f(p) = min over edges (u, v) ∈ p of c_f(u, v), the maximum flow that can be pushed along p.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-bipartite-matching-reduction",
+      "front": "Bipartite matching reduction to max flow",
+      "back": "Add a source s joined to every left vertex, a sink t joined from every right vertex, direct the bipartite edges left→right, and give all edges capacity 1; the maximum flow value equals the maximum matching size.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-bipartite-matching-state",
+      "front": "State the size of a maximum bipartite matching in terms of max flow.",
+      "back": "A maximum bipartite matching M (vertex-disjoint edges between the two sides) has |M| equal to the value of the maximum flow in the unit-capacity flow network built from the bipartite graph.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-capacity-constraint",
+      "front": "State the capacity constraint for a flow f.",
+      "back": "For all u, v: 0 ≤ f(u, v) ≤ c(u, v); the flow on an edge never exceeds its capacity and is nonnegative.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-connector-matching-integrality",
+      "front": "Relate bipartite matching, unit capacities, and the integrality theorem.",
+      "back": "In the max-flow reduction of bipartite matching every edge has capacity 1, so by the integrality theorem a maximum flow takes 0/1 values; those unit-flow edges are exactly the vertex-disjoint edges of a maximum matching.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-connector-residual-mincut",
+      "front": "Connect the residual graph to the max-flow min-cut theorem.",
+      "back": "When no augmenting path remains, let S be the set of vertices reachable from s in G_f. Then every edge out of S is saturated and the cut (S, V∖S) has capacity c(S, V∖S) = |f|, proving the flow is maximum and equal to the min cut.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-conservation",
+      "front": "State flow conservation.",
+      "back": "For every vertex u other than the source and sink, total flow in equals total flow out: Σ_v f(v, u) = Σ_v f(u, v).",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-drill-augmenting-path",
+      "front": "On a residual path s→a→b→t with residual capacities c_f(s,a)=4, c_f(a,b)=2, c_f(b,t)=5, what is the bottleneck and how much flow is pushed?",
+      "back": "Bottleneck c_f(p) = min(4, 2, 5) = 2; push 2 units, increasing the flow value by 2.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-drill-ford-fulkerson",
+      "front": "Execute Ford-Fulkerson on s→a (c=3), s→b (c=3), a→b (c=2), a→t (c=2), b→t (c=3). Give the maximum flow value.",
+      "back": "Max flow = 5. A maximum flow: s→a=3, s→b=2, a→t=2, a→b=1, b→t=3 (b receives 2+1=3). The bottleneck is the cut {s, a, b}→{t} with capacity a→t (2) + b→t (3) = 5.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-edmonds-karp",
+      "front": "Edmonds-Karp algorithm",
+      "back": "A Ford-Fulkerson variant that always augments along a shortest augmenting path (fewest edges), found by BFS, giving a bound independent of the flow value.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-edmonds-karp-state",
+      "front": "State the time complexity of Edmonds-Karp.",
+      "back": "Θ(V·E²), independent of the maximum flow value.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-flow-network-identify",
+      "front": "Flow network",
+      "back": "A directed graph G = (V, E) with a designated source s, a sink t, and a nonnegative capacity c(u, v) ≥ 0 on every edge; it models rates of material flowing from s to t.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-flow-network-state",
+      "front": "Define a flow network.",
+      "back": "A directed graph G = (V, E) with a capacity function c: V×V → ℝ≥0 (with c(u, v) = 0 when (u, v) ∉ E), a source s, and a sink t.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-flow-value-identify",
+      "front": "The value |f| of a flow",
+      "back": "The net flow out of the source s (equivalently the net flow into the sink t), i.e. the rate at which material travels from s to t.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-flow-value-state",
+      "front": "Define the value |f| of a flow f.",
+      "back": "|f| = Σ_v f(s, v) − Σ_v f(v, s), the net flow leaving source s; it equals the net flow entering sink t.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-ford-fulkerson-identify",
+      "front": "Ford-Fulkerson algorithm",
+      "back": "A method for maximum flow: while an augmenting path exists in the residual graph, push its bottleneck flow along it; it stops when no s→t path remains in G_f.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-ford-fulkerson-state",
+      "front": "State the running time of Ford-Fulkerson with integer capacities.",
+      "back": "Θ(E·|f*|), where |f*| is the maximum flow value; with irrational capacities the method may fail to terminate.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-integrality",
+      "front": "Integrality theorem (max flow)",
+      "back": "If all edge capacities are integers, then some maximum flow assigns an integer amount of flow to every edge; Ford-Fulkerson with integer capacities finds such a flow.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-maxflow-mincut-identify",
+      "front": "Max-flow min-cut theorem",
+      "back": "The theorem that the value of a maximum flow equals the capacity of a minimum s-t cut: max_f |f| = min_{(S,T)} c(S, T).",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-maxflow-mincut-state",
+      "front": "State the max-flow min-cut theorem precisely.",
+      "back": "For any flow network the value of a maximum flow equals the minimum capacity over all s-t cuts; equivalently, a flow is maximum if and only if its residual graph contains no augmenting path.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-min-cut-identify",
+      "front": "Minimum s-t cut",
+      "back": "A partition of the vertices into S (containing s) and T (containing t) whose capacity is the sum of capacities of edges from S to T; the minimum such capacity over all partitions.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-min-cut-state",
+      "front": "Define the capacity c(S, T) of an s-t cut (S, T).",
+      "back": "c(S, T) = Σ_{u∈S} Σ_{v∈T} c(u, v), summing only the capacities of edges directed from S to T (edges from T to S are not counted).",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-residual-backward-edge",
+      "front": "What is the purpose of backward edges in the residual graph?",
+      "back": "They let the algorithm cancel previously pushed flow so it can reroute it, which is necessary to reach a maximum flow rather than being trapped by an early greedy choice.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-residual-graph-identify",
+      "front": "Residual graph G_f",
+      "back": "The graph of remaining capacities: for each edge it records how much more flow can be pushed in the forward direction and how much existing flow can be cancelled in the backward direction.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-max-flow-residual-graph-state",
+      "front": "Define the residual capacity c_f(u, v).",
+      "back": "c_f(u, v) = c(u, v) − f(u, v) if (u, v) ∈ E, and c_f(u, v) = f(v, u) if (v, u) ∈ E (a backward edge); the residual graph G_f contains exactly the edges with c_f(u, v) > 0.",
+      "domain": "computer-science",
+      "scope": "max-flow"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-connector",
+      "front": "How does LP relaxation connect integer programming to approximation algorithms?",
+      "back": "Dropping integrality gives an LP solvable in polynomial time; its optimum bounds the integer optimum, and rounding that LP optimum (LP rounding) yields provably near-optimal integer solutions — the basis of many approximation algorithms.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-drill-simplex-evaluate",
+      "front": "Execute: for the LP maximize x + y subject to x ≤ 2, y ≤ 3, x ≥ 0, y ≥ 0, how many vertices does the feasible region have and what is the optimum?",
+      "back": "The region is the rectangle [0,2]×[0,3] with 4 vertices (0,0), (2,0), (2,3), (0,3); the optimum x + y = 5 is attained at (2,3).",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-dual-identify",
+      "front": "dual linear program",
+      "back": "For primal max cᵀx s.t. Ax ≤ b, x ≥ 0, the dual is min bᵀy s.t. Aᵀy ≥ c, y ≥ 0; each primal constraint maps to a dual variable and vice versa.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-feasible-region-define",
+      "front": "Define the feasible region of a linear program.",
+      "back": "The intersection of the half-spaces defined by all constraints, {x : Ax ≤ b, x ≥ 0} — a convex polyhedron (a polytope when bounded).",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-feasible-region-identify",
+      "front": "feasible region of a linear program",
+      "back": "The set of all x satisfying the constraints (Ax ≤ b, x ≥ 0); geometrically a convex polyhedron.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-integer-programming-define",
+      "front": "Define an integer linear program.",
+      "back": "maximize cᵀx subject to Ax ≤ b, x ∈ ℤⁿ (a 0-1 IP when x ∈ {0,1}ⁿ).",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-integer-programming-identify",
+      "front": "integer program (IP)",
+      "back": "A linear program with the added requirement that all variables be integers; generally NP-hard to solve.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-lp-relaxation-define",
+      "front": "Define the LP relaxation of an integer program.",
+      "back": "Relax x ∈ ℤⁿ to x ≥ 0 (x ∈ ℝⁿ), giving an LP whose optimal value is ≥ the integer optimum (maximization) or ≤ it (minimization).",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-lp-relaxation-identify",
+      "front": "LP relaxation of an integer program",
+      "back": "The linear program obtained by dropping the integrality constraints (allow x ∈ ℝⁿ); its optimum bounds the integer optimum.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-objective-identify",
+      "front": "max cᵀx subject to Ax ≤ b",
+      "back": "The objective function of a linear program — the linear quantity being maximized (or minimized), here cᵀx.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-objective-state",
+      "front": "State the general form of a linear-programming objective.",
+      "back": "maximize (or minimize) cᵀx = Σⱼ cⱼxⱼ, a linear function of the decision variables x.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-optimal-at-vertex-state",
+      "front": "Where in the feasible region is a linear program's optimum attained?",
+      "back": "At a vertex (extreme point) of the feasible region, if an optimum exists — guaranteed by convexity of the region together with the linear objective.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-simplex-identify",
+      "front": "the simplex method",
+      "back": "An algorithm that moves from vertex to vertex along edges of the feasible polyhedron, improving the objective, until no improving edge exists.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-simplex-state",
+      "front": "Describe the main idea of the simplex method.",
+      "back": "Start at a vertex; repeatedly move to an adjacent vertex that improves the objective; stop at a local — hence global — optimum. Worst case exponential, fast in practice.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-standard-form-identify",
+      "front": "standard (canonical) form of a linear program",
+      "back": "maximize cᵀx subject to Ax ≤ b, x ≥ 0 — every constraint is a ≤ inequality and every variable is non-negative.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-standard-form-state",
+      "front": "State a linear program in standard (canonical) form.",
+      "back": "maximize cᵀx subject to Ax ≤ b, x ≥ 0.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-strong-duality-state",
+      "front": "State the strong duality theorem of linear programming.",
+      "back": "If the primal LP has an optimal solution then so does the dual, and their optimal values are equal: max cᵀx = min bᵀy.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-vertex-identify",
+      "front": "vertex (basic feasible solution) of an LP",
+      "back": "A corner point of the feasible region; at least n linearly independent constraints are tight there.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-linear-programming-weak-duality-identify",
+      "front": "weak duality (linear programming)",
+      "back": "For any primal-feasible x and dual-feasible y, cᵀx ≤ bᵀy — it yields bounds without solving either program.",
+      "domain": "computer-science",
+      "scope": "linear-programming"
+    },
+    {
+      "id": "cs-algorithms-approximation-connector",
+      "front": "How do the greedy set-cover and matching vertex-cover bounds relate to LP duality?",
+      "back": "Both follow from LP/duality arguments: a maximal matching lower-bounds vertex cover (max matching ≤ OPT ≤ 2·max matching), while set cover's H(n) ratio comes from the integrality gap of its LP relaxation.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-drill-vertex-cover",
+      "front": "Execute the matching-based 2-approximation on the path a—b—c—d (edges ab, bc, cd). Give the matching, the cover, and compare to OPT.",
+      "back": "Greedy maximal matching: pick ab → cover {a,b}, then remaining edge cd → add {c,d}, giving cover {a,b,c,d} of size 4 = 2·|M|. OPT = {b,c} of size 2, so the ratio is 2.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-fptas-define",
+      "front": "Define a fully polynomial-time approximation scheme (FPTAS).",
+      "back": "A PTAS whose running time is polynomial in the input size n and in 1/ε simultaneously.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-fptas-identify",
+      "front": "FPTAS",
+      "back": "A fully polynomial-time approximation scheme: ratio (1+ε) with running time polynomial in both n and 1/ε.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-lp-rounding-identify",
+      "front": "LP rounding",
+      "back": "A technique that solves the LP relaxation, then rounds the fractional optimum to an integral solution, bounding the loss to get the ratio.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-lp-rounding-state",
+      "front": "Describe the LP-rounding approach to approximation.",
+      "back": "Solve the LP relaxation (a lower bound on OPT for minimization); round each fractional variable up/down (deterministically or at random); prove the rounded solution is feasible and within factor ρ of the LP optimum ≤ ρ·OPT.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-metric-tsp-2approx-identify",
+      "front": "2-approximation for metric TSP",
+      "back": "Build an MST, double every edge to get an Eulerian tour, shortcut repeated vertices; total cost ≤ 2·OPT when the triangle inequality holds.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-metric-tsp-2approx-state",
+      "front": "State the 2-approximation for TSP on metric instances.",
+      "back": "Compute an MST (cost ≤ OPT), double its edges, take an Euler tour, and shortcut it to a Hamiltonian cycle; the triangle inequality gives cost ≤ 2·OPT.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-ptas-define",
+      "front": "Define a polynomial-time approximation scheme (PTAS).",
+      "back": "A family of algorithms {A_ε}_{ε>0}, each running in time polynomial in n (for fixed ε) and returning a solution within factor (1+ε) of OPT.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-ptas-identify",
+      "front": "PTAS",
+      "back": "A polynomial-time approximation scheme: for each ε > 0 an algorithm with ratio (1+ε) running in time polynomial in n for fixed ε.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-ratio-define",
+      "front": "Define the approximation ratio ρ of an algorithm.",
+      "back": "The smallest ρ ≥ 1 such that on every instance the algorithm's cost is within a factor ρ of OPT: cost ≤ ρ·OPT (min) or cost ≥ OPT/ρ (max).",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-ratio-identify",
+      "front": "ρ-approximation ratio (approximation factor)",
+      "back": "For minimization: a solution of cost ≤ ρ·OPT (ρ ≥ 1); for maximization: cost ≥ OPT/ρ. ρ measures how far the algorithm is from optimal.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-set-cover-greedy-identify",
+      "front": "greedy ln n-approximation for set cover",
+      "back": "Repeatedly pick the set covering the most still-uncovered elements; this yields an O(log n)-approximation.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-set-cover-greedy-state",
+      "front": "State the greedy approximation ratio for minimum set cover.",
+      "back": "The greedy algorithm (always choose the set covering the most uncovered elements) achieves ratio H(n) = 1 + 1/2 + … + 1/n ≤ ln n + 1.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-tsp-inapproximability-identify",
+      "front": "inapproximability of general TSP",
+      "back": "Unless P = NP, TSP with arbitrary (non-metric) edge weights admits no ρ-approximation for any constant ρ ≥ 1.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-vertex-cover-2approx-identify",
+      "front": "2-approximation for vertex cover (matching-based)",
+      "back": "Repeatedly pick an uncovered edge, add both endpoints to the cover, remove the covered edges; the cover has size ≤ 2·OPT.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-approximation-vertex-cover-2approx-state",
+      "front": "State the 2-approximation algorithm for minimum vertex cover.",
+      "back": "Compute a maximal matching M; output both endpoints of every edge in M. This is a vertex cover with 2|M| ≤ 2·OPT, since any cover must contain at least one endpoint of each matched edge.",
+      "domain": "computer-science",
+      "scope": "approximation"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-2coloring-state",
+      "front": "Why is 2-COLORING in P?",
+      "back": "A graph is 2-colorable iff it is bipartite, testable in O(n + m) by BFS/DFS — unlike k-coloring for k ≥ 3, which is NP-complete.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-2sat-identify",
+      "front": "2-SAT",
+      "back": "SAT restricted to CNF with two literals per clause; solvable in polynomial (linear) time, unlike 3-SAT.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-2sat-state",
+      "front": "Why is 2-SAT in P?",
+      "back": "A 2-CNF formula is satisfiable iff in its implication graph (clause (a ∨ b) gives ¬a → b and ¬b → a) no variable shares a strongly connected component with its negation; SCCs are found in linear time.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-3sat-define",
+      "front": "Define 3-SAT.",
+      "back": "Given a CNF formula in which every clause has exactly three literals, is it satisfiable? NP-complete (via SAT ≤_p 3-SAT).",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-3sat-identify",
+      "front": "3-SAT",
+      "back": "SAT restricted to conjunctive normal form with exactly three literals per clause; still NP-complete.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-clique-define",
+      "front": "Define the CLIQUE decision problem.",
+      "back": "Decide whether G contains a set of k vertices whose every pair is joined by an edge. NP-complete (reduce from 3-SAT or INDEPENDENT SET).",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-clique-identify",
+      "front": "CLIQUE",
+      "back": "Given graph G and integer k, does G have a clique (a pairwise-adjacent vertex set) of size ≥ k? NP-complete.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-connector-reductions",
+      "front": "Connect NP-completeness, the Cook–Levin theorem, and reduction design.",
+      "back": "Cook–Levin supplies the root NP-complete problem SAT; NP-completeness of further problems is shown by chaining polynomial-time reductions, e.g. SAT ≤_p 3-SAT ≤_p CLIQUE.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-connector-three-problems",
+      "front": "How do CLIQUE, INDEPENDENT SET, and VERTEX COVER relate?",
+      "back": "In G with complement Ḡ: a clique in G is an independent set in Ḡ; an independent set S yields the vertex cover V∖S. The three problems are polynomial-time equivalent and all NP-complete.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-conp-define",
+      "front": "Define co-NP.",
+      "back": "co-NP = { L : L̄ ∈ NP }, where L̄ is the complement of L. NP ≠ co-NP is widely believed; an NP-complete problem lies in co-NP only if NP = co-NP.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-conp-identify",
+      "front": "co-NP",
+      "back": "The class of problems whose complement lies in NP; e.g. TAUTOLOGY (is a formula true for every assignment?).",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-cook-levin-identify",
+      "front": "the Cook–Levin theorem",
+      "back": "SAT is NP-complete — the first problem proved so — establishing that NP-complete problems exist.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-cook-levin-state",
+      "front": "State the Cook–Levin theorem.",
+      "back": "Boolean satisfiability (SAT) is NP-complete: SAT ∈ NP and every problem in NP reduces to SAT in polynomial time.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-decision-problem-define",
+      "front": "Define a decision problem.",
+      "back": "A problem phrased as language membership: given instance I, output YES iff I ∈ L. Optimization problems are studied via their decision versions.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-decision-problem-identify",
+      "front": "decision problem",
+      "back": "A computational problem whose answer is simply YES or NO (e.g. 'does G contain a clique of size k?').",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-drill-2sat",
+      "front": "Execute: is φ = (x₁ ∨ x₂) ∧ (¬x₁ ∨ ¬x₂) satisfiable, and what does it illustrate?",
+      "back": "Yes: x₁ = TRUE, x₂ = FALSE (or vice versa) satisfies both clauses. It illustrates a polynomially solvable 2-SAT instance, in contrast to 3-SAT.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-drill-independent-set",
+      "front": "Execute: reduce INDEPENDENT SET to VERTEX COVER on the path 1—2—3 (edges 12, 23). If S = {1,3} is an independent set of size 2, what vertex cover does it give?",
+      "back": "V∖S = {2}, a vertex cover of size 1 — the middle vertex covers both edges. This confirms S independent ⇔ V∖S a vertex cover.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-graph-coloring-identify",
+      "front": "3-COLORING",
+      "back": "Given G, can its vertices be 3-colored so that adjacent vertices receive different colors? NP-complete (k-COLORING is NP-complete for k ≥ 3).",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-hamiltonian-cycle-define",
+      "front": "Define the HAMILTONIAN CYCLE problem.",
+      "back": "Decide whether G has a simple cycle including all n vertices exactly once. NP-complete.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-hamiltonian-cycle-identify",
+      "front": "HAMILTONIAN CYCLE",
+      "back": "Does G contain a cycle that visits every vertex exactly once? NP-complete.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-independent-set-define",
+      "front": "Define the INDEPENDENT SET decision problem.",
+      "back": "Decide whether G has k vertices no two of which are adjacent. NP-complete; S is independent ⇔ V∖S is a vertex cover.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-independent-set-identify",
+      "front": "INDEPENDENT SET",
+      "back": "Given G and k, does G have a set of k pairwise non-adjacent vertices? NP-complete; complement of a vertex cover.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-np-complete-define",
+      "front": "Define NP-complete.",
+      "back": "L is NP-complete iff (1) L ∈ NP and (2) L is NP-hard, i.e. every problem in NP reduces to L in polynomial time.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-np-complete-identify",
+      "front": "NP-complete",
+      "back": "A problem that is both in NP and NP-hard — among the hardest problems in NP.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-np-define",
+      "front": "Define the complexity class NP.",
+      "back": "NP = { L : there is a polynomial-time verifier V and polynomial p such that x ∈ L ⇔ ∃ certificate c with |c| ≤ p(|x|) and V(x, c) accepts }.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-np-hard-define",
+      "front": "Define NP-hard.",
+      "back": "B is NP-hard if A ≤_p B for every A ∈ NP. If any NP-hard problem lies in P then P = NP.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-np-hard-identify",
+      "front": "NP-hard",
+      "back": "A problem B such that every problem in NP reduces to B in polynomial time (A ≤_p B for all A ∈ NP); B need not itself be in NP.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-np-identify",
+      "front": "the class NP",
+      "back": "Decision problems whose YES instances have a polynomial-time-verifiable certificate (equivalently, solvable in polynomial time by a nondeterministic algorithm).",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-p-define",
+      "front": "Define the complexity class P.",
+      "back": "P = { L : L is decided by a deterministic algorithm in time O(nᵏ) for some constant k }.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-p-identify",
+      "front": "the class P",
+      "back": "Decision problems solvable in worst-case polynomial time by a deterministic algorithm.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-p-vs-np",
+      "front": "the P vs NP question",
+      "back": "Whether every problem whose solution can be verified quickly (NP) can also be solved quickly (P). P ⊆ NP is known; whether P = NP is the central open problem.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-reduction-define",
+      "front": "Define a polynomial-time reduction A ≤_p B.",
+      "back": "A function f computable in polynomial time with x ∈ A ⇔ f(x) ∈ B for all x. Then B ∈ P ⇒ A ∈ P, and hardness transfers from A to B.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-reduction-identify",
+      "front": "polynomial-time (Karp) reduction ≤_p",
+      "back": "A polynomial-time computable map f with x ∈ A ⇔ f(x) ∈ B, written A ≤_p B; it shows B is at least as hard as A.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-sat-define",
+      "front": "Define the SAT problem.",
+      "back": "Input a Boolean formula φ; decide whether some assignment of truth values to its variables satisfies φ (makes it evaluate to true).",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-sat-identify",
+      "front": "SAT (Boolean satisfiability)",
+      "back": "Given a Boolean formula, is there an assignment of its variables that makes it true? NP-complete.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-subset-sum-define",
+      "front": "Define the SUBSET SUM problem.",
+      "back": "Given a multiset S of integers and target t, decide whether some subset of S sums to exactly t. NP-complete; it admits a pseudo-polynomial DP and an FPTAS.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-subset-sum-identify",
+      "front": "SUBSET SUM",
+      "back": "Given integers and a target t, is there a subset summing to exactly t? NP-complete (weakly).",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-tsp-identify",
+      "front": "TSP (decision version)",
+      "back": "Given a complete graph with edge weights and a bound B, is there a Hamiltonian cycle of total length ≤ B? NP-complete.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-verifier-define",
+      "front": "Define a polynomial-time verifier.",
+      "back": "An algorithm V running in time polynomial in |x| such that x ∈ L iff there exists a certificate c with V(x, c) accepting. Existence of such a V characterizes NP.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-verifier-identify",
+      "front": "verifier (certificate checker)",
+      "back": "A polynomial-time algorithm V(x, c) that, given an instance x and a certificate c, confirms that x is a YES instance; c is the witness.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-vertex-cover-define",
+      "front": "Define the VERTEX COVER decision problem.",
+      "back": "Decide whether there is a set S of at most k vertices such that every edge of G has at least one endpoint in S. NP-complete.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    },
+    {
+      "id": "cs-algorithms-np-completeness-vertex-cover-identify",
+      "front": "VERTEX COVER (decision version)",
+      "back": "Given G and k, is there a vertex cover of size ≤ k? NP-complete, yet approximable to ratio 2.",
+      "domain": "computer-science",
+      "scope": "np-completeness"
+    }
+  ]
+}
