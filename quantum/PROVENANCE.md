@@ -9,8 +9,8 @@ programmers**: the formalism as usable linear algebra, carried through the
 canonical solvable systems (wells, the oscillator, the hydrogen atom), the
 modern applications (spin, qubits and quantum computing) and the computational
 bridge (the discrete Hamiltonian, FFT, diagonalization). Every key equation
-appears on its own card, in Unicode maths, in both directions (recognise the
-equation, and state it from the name), each topic carries numerical **drill**
+appears on its own card, in LaTeX inside `$…$` runs, in both directions (recognise
+the equation, and state it from the name), each topic carries numerical **drill**
 cards with worked values, and a set of connector cards weaves several facts into
 one answer.
 
@@ -80,6 +80,12 @@ references:
    (values checked against CODATA to three significant figures). The four that
    had lived inside `duality` were moved here under their existing ids, so a
    re-import refreshes them in place rather than duplicating them.
+8. Maths re-set in **LaTeX** (2026-12-11): every mathematical expression in the
+   deck — 368 of the 432 cards carry one — was moved from Unicode symbols and the
+   interim `_{…}` / `^{…}` / `^(…)` script markup to LaTeX inside `$…$` runs, so
+   each formula is typeset by the app's bundled math engine rather than shown as
+   flat text. Card ids, wording, answers and the 432 count are unchanged — only
+   notation moved. The README's "no LaTeX" policy is removed.
 
 Card ids are the file's `id` (the engine matches on it), so a re-import refreshes
 the facts of the existing cards in place and adds the new ones — no duplicates.

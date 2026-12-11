@@ -75,10 +75,12 @@ result. Four constant cards (ħ, hc ≈ 1240 eV·nm, mₑ, 1 eV in joules) give 
 numbers the drills need.
 
 **Mathematics.** Every key formula appears **on its own card**, ready to
-recognise or to reproduce, in proper notation (ħ, ψ, ∫, Σ, ⟨·|·⟩, δ, ∂, ⊗) rather
-than LaTeX or ASCII. So a student meets λ = h/p, the Schrödinger equation,
-Eₙ = n²π²ħ²/(2mL²), the orthonormality integral, the resolution of the identity
-Σₙ|n⟩⟨n| = Î and the canonical commutator [x̂, p̂] = iħ as things to be read and
+recognise or to reproduce, written in **LaTeX inside `$…$`** and typeset by the
+app's bundled math engine (`flutter_math_fork`) rather than as bare Unicode or
+ASCII. So a student meets $\lambda = h/p$, the Schrödinger equation,
+$E_n = \frac{n^{2}\pi^{2}\hbar^{2}}{2 m L^{2}}$, the orthonormality integral, the
+resolution of the identity $\sum_n |n\rangle\langle n| = \hat{I}$ and the
+canonical commutator $[\hat{x}, \hat{p}] = i\hbar$ as things to be read and
 written, not merely described.
 
 **Scope = topic.** Each card carries `domain: quantum-mechanics` and a `scope`
@@ -111,7 +113,7 @@ come back the same deck.
     {
       "id": "quantum-foundations-tise",
       "front": "Write the time-independent Schrodinger equation.",
-      "back": "−(ħ²/2m)·d²ψ/dx² + V(x)·ψ = E·ψ,  i.e.  Ĥψ = Eψ.",
+      "back": "$-\frac{\hbar^{2}}{2m} \frac{d^{2}\psi}{dx^{2}} + V(x)\psi = E\psi$, i.e. $\hat{H}\psi = E\psi$.",
       "domain": "quantum-mechanics",
       "scope": "schrodinger"
     }
@@ -127,11 +129,12 @@ come back the same deck.
 | `front` | The prompt. |
 | `back` | The answer. |
 | `domain` | `quantum-mechanics` for every card in this deck. |
-| `scope` | One of the eight topic scopes the deck studies under. |
+| `scope` | One of the fourteen topic scopes the deck studies under. |
 
-Equations are written in Unicode maths (`ħ`, `ψ`, `²`, `√`, `∫`, `Σ`, `⟨ψ|φ⟩`,
-`∂`, `⊗`), so a formula reads as itself on any surface — no LaTeX to render and
-no ASCII transliteration to decode.
+Equations are written in **LaTeX inside `$…$`** (inline) and `$$…$$` (display)
+runs — `$\hbar$`, `$\psi$`, `$\int$`, `$\sum$`, `$\langle \psi | \phi \rangle$`,
+`$\partial$`, `$\otimes$` — so the app's bundled math engine typesets each run
+and the English prose around it stays plain text.
 
 ### Why JSON (not YAML)
 
