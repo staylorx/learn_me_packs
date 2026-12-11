@@ -347,7 +347,7 @@
   {
    "id": "us-skeleton-parietal-bone-clue",
    "front": "Which pair of skull bones forms most of the vault, or roof, of the skull?",
-   "back": "The parietal bone.",
+   "back": "The parietal bones.",
    "domain": "anatomy",
    "scope": "skeleton",
    "bok_references": "UBERON:0000210"
@@ -536,7 +536,7 @@
   {
    "id": "us-skeleton-nasal-bone-clue",
    "front": "Which pair of small bones forms the bridge of the nose?",
-   "back": "The nasal bone.",
+   "back": "The nasal bones.",
    "domain": "anatomy",
    "scope": "skeleton",
    "bok_references": "UBERON:0001681"
