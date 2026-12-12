@@ -113,6 +113,11 @@ any single source. The conceptual references are:
    and a card stating that case (best/worst/average) and bound
    ($O$/$\Omega$/$\Theta$) are independent axes — the notation does not pick the
    case, and any case can be written in any notation. 493 → 495 cards.
+4. **Scope order declared** (2026-12-11): a deck-level `scope_prerequisites`
+   floor. `foundations` is the root (no prerequisites); the other seventeen
+   scopes require it, so the vocabulary is introduced before the algorithms that
+   use it. Deliberately shallow — a floor, not a curriculum. Card ids, wording
+   and the 495 count are unchanged.
 
 Card ids are the file's `id` (the engine matches on it), so a re-import
 refreshes the facts of the existing cards in place and adds the new ones — no

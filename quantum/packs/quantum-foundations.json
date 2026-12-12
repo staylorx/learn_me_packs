@@ -1,5 +1,20 @@
 {
   "deck": "quantum-foundations",
+  "scope_prerequisites": {
+    "hilbert": ["constants"],
+    "operators": ["constants", "hilbert"],
+    "duality": ["constants"],
+    "schrodinger": ["constants"],
+    "normalization": ["constants"],
+    "orthogonality": ["constants"],
+    "completeness": ["constants"],
+    "well": ["constants"],
+    "spin": ["constants"],
+    "perturbation": ["constants"],
+    "qinfo": ["constants"],
+    "computational": ["constants"],
+    "hydrogen": ["constants"]
+  },
   "source_license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
   "source": "Curated graduate-level foundations of quantum mechanics for engineers, scientists and programmers: wave-particle duality, the Schrodinger equation, one-dimensional wells, the linear-algebraic structure (Hilbert space, operators, orthogonality, normalisation, completeness), spin, perturbation theory, quantum computing, numerical methods, the hydrogen atom, and the physical constants",

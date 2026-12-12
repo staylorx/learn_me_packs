@@ -86,6 +86,12 @@ references:
    each formula is typeset by the app's bundled math engine rather than shown as
    flat text. Card ids, wording, answers and the 432 count are unchanged — only
    notation moved. The README's "no LaTeX" policy is removed.
+9. **Scope order declared** (2026-12-11): the deck now states a deck-level
+   `scope_prerequisites` floor, so the symbols are introduced before the
+   formulas written in them. `constants` is the root (no prerequisites);
+   `hilbert` requires `constants`; `operators` requires `constants` and
+   `hilbert`; the other eleven scopes require `constants`. Deliberately shallow —
+   a floor, not a curriculum. Card ids, wording and the 432 count are unchanged.
 
 Card ids are the file's `id` (the engine matches on it), so a re-import refreshes
 the facts of the existing cards in place and adds the new ones — no duplicates.
