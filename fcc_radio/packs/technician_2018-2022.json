@@ -154,6 +154,55 @@
       "label": "T9B"
     }
   ],
+  "tag_dependencies": {
+    "t5b": {
+      "requires": [
+        "t5a"
+      ]
+    },
+    "t5d": {
+      "requires": [
+        "t5a"
+      ]
+    },
+    "t6a": {
+      "requires": [
+        "t5a",
+        "t5b",
+        "t5c",
+        "t5d"
+      ]
+    },
+    "t6b": {
+      "requires": [
+        "t5a",
+        "t5b",
+        "t5c",
+        "t5d"
+      ]
+    },
+    "t6c": {
+      "requires": [
+        "t5a",
+        "t5b",
+        "t5c",
+        "t5d"
+      ]
+    },
+    "t6d": {
+      "requires": [
+        "t5a",
+        "t5b",
+        "t5c",
+        "t5d"
+      ]
+    },
+    "t7d": {
+      "requires": [
+        "t5a"
+      ]
+    }
+  },
   "cards": [
     {
       "id": "T0A01",

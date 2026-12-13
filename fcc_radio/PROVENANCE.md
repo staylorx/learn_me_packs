@@ -108,6 +108,44 @@ bytes ride on the front side (`front.media`).
   second tag level: a card is tagged with its group only, never its subelement.
   Card counts, ids, order, options, `figure_dependent` and the manifest rows are
   unchanged; the diff is the label change and the marker.
+- 2026-12-13 (Technician holdback graph). The Technician pack now declares
+  `tag_dependencies` — a small, designed ordering over a handful of its question
+  groups — where before, like General and Extra, it declared none. **The graph is
+  DESIGNED as a holdback test aid, not derived from any source.** No upstream data
+  declares prerequisites: the FCC/NCVEC pools are *sectioned*, not ordered. A pool
+  lists its subelements (T1 … T0) and their groups (T1A, T1B, …) as a flat set of
+  related questions and says nothing about which group a student should meet
+  first, so every edge below is an editorial judgement, read off the pool's own
+  material rather than invented, and each names the material it rests on:
+
+  - `t5b` requires `t5a` — T5B is the unit-and-prefix arithmetic (milliamperes,
+    kilovolts, milliwatts, T5B01–T5B06) performed over the quantities T5A names
+    (current in amperes, power in watts, voltage/EMF); the conversions are built
+    from T5A's terms.
+  - `t5d` requires `t5a` — T5D is Ohm's law and the power law stated as formulas
+    (T5D01–T5D03) and applied to numbers (T5D04 …) in exactly the voltage,
+    current and resistance that T5A defines: the law after the terms it is built
+    from.
+  - the `t6*` groups require the whole `t5*` floor (`t5a` + `t5b` + `t5c` + `t5d`,
+    `mode` all) — T6 describes components *by the quantities they act on*: a
+    resistor opposes the current (T6A01), a capacitor stores energy in an
+    electric field and an inductor in a magnetic field (T6A04, T6A06), and a
+    schematic (T6C) is those parts drawn as symbols. Every one of those words is
+    T5's (T5A current / voltage / resistance, T5C capacitance / inductance). The
+    component groups wait on the principles floor.
+  - `t7d` requires `t5a` — T7D is the test-and-measuring instruments, and T7D01
+    asks in the pool's own words for the instrument that measures "electric
+    potential or electromotive force" — T5A05's term — while an ammeter measures
+    T5A's current (T7D03) and an ohmmeter T5A's resistance (T7D05).
+
+  Seven of the deck's thirty-five groups carry a rule; the other twenty-eight
+  (T0*, T1*, T2*, T3*, T4*, T5A, T5C, T7A–T7C, T8*, T9*) are ungated and are
+  introduced on their own. **General and Extra carry NO graph, deliberately**: the
+  point of a holdback is to exercise a gated radio deck beside flat ones, so
+  exactly one pack is ordered and the other two stay flat — the graph is not a
+  property of the corpus, it is one pack's experiment. Card counts, ids, order,
+  options, figures, `tag_definitions` and the manifest rows are unchanged; the
+  diff is the added `tag_dependencies` block on Technician alone.
 
 ## License
 
