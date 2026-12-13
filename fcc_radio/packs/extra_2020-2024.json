@@ -12,6 +12,48 @@
       "fcc-pool:US-Extra-2020-2024.json"
     ]
   },
+  "tag_definitions": [
+    {
+      "slug": "commission-rules",
+      "label": "Commission Rules"
+    },
+    {
+      "slug": "operating-procedures",
+      "label": "Operating Procedures"
+    },
+    {
+      "slug": "radio-wave-propagation",
+      "label": "Radio Wave Propagation"
+    },
+    {
+      "slug": "amateur-practices",
+      "label": "Amateur Practices"
+    },
+    {
+      "slug": "electrical-principles",
+      "label": "Electrical Principles"
+    },
+    {
+      "slug": "circuit-components",
+      "label": "Circuit Components"
+    },
+    {
+      "slug": "practical-circuits",
+      "label": "Practical Circuits"
+    },
+    {
+      "slug": "signals-and-emissions",
+      "label": "Signals and Emissions"
+    },
+    {
+      "slug": "antennas-and-transmission-lines",
+      "label": "Antennas and Transmission Lines"
+    },
+    {
+      "slug": "safety",
+      "label": "Safety"
+    }
+  ],
   "cards": [
     {
       "id": "E0A01",
@@ -37,6 +79,9 @@
           "text": "Reduce RFI to telephones and home entertainment systems",
           "correct": false
         }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -63,6 +108,9 @@
           "text": "Ensure signals from your station are less than the uncontrolled Maximum Permitted Emission (MPE) limits",
           "correct": false
         }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -89,6 +137,9 @@
           "text": "300 to 3000 MHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -115,6 +166,9 @@
           "text": "Each transmitter operating with a duty cycle greater than 50 percent",
           "correct": false
         }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -141,12 +195,18 @@
           "text": "The extremely high frequency energy can damage the joints of antenna structures",
           "correct": false
         }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
       "id": "E0A06",
       "front": "Why are there separate electric (E) and magnetic (H) field MPE limits?",
-      "back": "The body reacts to electromagnetic radiation from both the E and H fields\nGround reflections and scattering make the field strength vary with location\nE field and H field radiation intensity peaks can occur at different locations"
+      "back": "The body reacts to electromagnetic radiation from both the E and H fields\nGround reflections and scattering make the field strength vary with location\nE field and H field radiation intensity peaks can occur at different locations",
+      "tags": [
+        "safety"
+      ]
     },
     {
       "id": "E0A07",
@@ -172,6 +232,9 @@
           "text": "By the yellowish appearance of the gas",
           "correct": false
         }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -198,6 +261,9 @@
           "text": "The rate of RF energy reflected from stationary terrain",
           "correct": false
         }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -224,6 +290,9 @@
           "text": "Uranium Hexafluoride",
           "correct": false
         }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -250,6 +319,9 @@
           "text": "Polymorphic silicon",
           "correct": false
         }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -276,6 +348,9 @@
           "text": "Ingestion of ozone gas from the cooling system",
           "correct": false
         }
+      ],
+      "tags": [
+        "safety"
       ]
     },
     {
@@ -302,6 +377,9 @@
           "text": "18.110 MHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.305, 97.307(b)"
@@ -332,6 +410,9 @@
           "correct": true
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.301, 97.305"
       ]
@@ -360,6 +441,9 @@
           "text": "14.349 MHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.305, 97.307(b)"
@@ -390,6 +474,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.301, 97.305"
       ]
@@ -418,6 +505,9 @@
           "text": "100 watts PEP effective radiated power relative to an isotropic radiator",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.313"
@@ -448,6 +538,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.303(h)(1)"
       ]
@@ -476,6 +569,9 @@
           "text": "5 watts EIRP (Equivalent isotropic radiated power)",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.313(k)"
@@ -506,6 +602,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.219"
       ]
@@ -534,6 +633,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.219"
@@ -564,6 +666,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.11"
       ]
@@ -593,6 +698,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.5"
       ]
@@ -621,6 +729,9 @@
           "text": "They are not permitted above 54 MHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ]
     },
     {
@@ -647,6 +758,9 @@
           "text": "Any person named in an amateur station license grant or a person holding an unrestricted Radiotelephone Operator Permit",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.5"
@@ -677,6 +791,9 @@
           "correct": true
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.313(l)"
       ]
@@ -705,6 +822,9 @@
           "text": "An emission outside the signal's necessary bandwidth that can be reduced or eliminated without affecting the information transmitted",
           "correct": true
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.3"
@@ -735,6 +855,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.307(f)(2)"
       ]
@@ -763,6 +886,9 @@
           "text": "30 miles",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.13"
@@ -793,6 +919,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.13, 1.1305-1.1319"
       ]
@@ -821,6 +950,9 @@
           "text": "An area in Florida surrounding Cape Canaveral",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.3"
@@ -851,6 +983,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.15"
       ]
@@ -879,6 +1014,9 @@
           "text": "Use of wireless devices in vehicles",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.15"
@@ -909,6 +1047,9 @@
           "correct": true
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.121"
       ]
@@ -937,6 +1078,9 @@
           "text": "Any FCC-licensed amateur station participating in the Military Auxiliary Radio System (MARS)",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.407"
@@ -967,6 +1111,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.407"
       ]
@@ -995,6 +1142,9 @@
           "text": "Use of wireless devices in a vehicle is exempt from regulation",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.15"
@@ -1025,6 +1175,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.303(b)"
       ]
@@ -1053,6 +1206,9 @@
           "text": "2.8 kHz",
           "correct": true
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.303"
@@ -1083,6 +1239,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.117"
       ]
@@ -1112,6 +1271,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.109(d)"
       ]
@@ -1140,6 +1302,9 @@
           "text": "A forecast of intermittent aurora radio propagation",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ]
     },
     {
@@ -1166,6 +1331,9 @@
           "text": "When approved by the National Telecommunication and Information Administration",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.221(c)(1), 97.115(c)"
@@ -1195,6 +1363,9 @@
           "text": "You must append \"/CEPT\" to your call sign",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ]
     },
     {
@@ -1221,6 +1392,9 @@
           "text": "26 dB",
           "correct": true
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.3(a)(8)"
@@ -1251,6 +1425,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.213"
       ]
@@ -1279,6 +1456,9 @@
           "text": "3.0",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.307"
@@ -1309,6 +1489,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.307"
       ]
@@ -1337,6 +1520,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.5"
@@ -1367,6 +1553,9 @@
           "correct": true
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.305(c)"
       ]
@@ -1395,6 +1584,9 @@
           "text": "Operators must inform the FAA of their intent to operate, giving their call sign and distance to the nearest runway",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.303(g)"
@@ -1425,6 +1617,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.303(g)"
       ]
@@ -1453,6 +1648,9 @@
           "text": "One-way transmission that initiates, modifies, or terminates the functions of a device at a distance",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.3"
@@ -1483,6 +1681,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.211(b)"
       ]
@@ -1511,6 +1712,9 @@
           "text": "An amateur station that receives telemetry from a satellite or balloon more than 50 kilometers above the surface of the earth",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.3(a)(45)"
@@ -1541,6 +1745,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.119(a)"
       ]
@@ -1549,6 +1756,9 @@
       "id": "E1D05",
       "front": "What must be posted at the station location of a station being operated by telecommand on or within 50 km of the earth's surface?",
       "back": "A photocopy of the station license\nA label with the name, address, and telephone number of the station licensee\nA label with the name, address, and telephone number of the control operator",
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.213(d)"
       ]
@@ -1577,6 +1787,9 @@
           "text": "100 watts",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.215(c)"
@@ -1607,6 +1820,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.207"
       ]
@@ -1635,6 +1851,9 @@
           "text": "2 meters",
           "correct": true
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.207"
@@ -1665,6 +1884,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.207"
       ]
@@ -1693,6 +1915,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.211"
@@ -1723,6 +1948,9 @@
           "correct": true
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.209"
       ]
@@ -1751,6 +1979,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.207(e), 97.203(g)"
@@ -1781,6 +2012,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.527"
       ]
@@ -1809,6 +2043,9 @@
           "text": "The ARRL",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.523"
@@ -1839,6 +2076,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.521"
       ]
@@ -1867,6 +2107,9 @@
           "text": "The procedure by which a VEC confirms that the VE applicant meets FCC requirements to serve as an examiner",
           "correct": true
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.509, 97.525"
@@ -1897,6 +2140,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.503"
       ]
@@ -1925,6 +2171,9 @@
           "text": "The VE session manager",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.509"
@@ -1955,6 +2204,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.509"
       ]
@@ -1983,6 +2235,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.509"
@@ -2013,6 +2268,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.509"
       ]
@@ -2041,6 +2299,9 @@
           "text": "They must collect and send the documents to the FCC according to instructions",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.509(h)"
@@ -2071,6 +2332,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.509(m)"
       ]
@@ -2099,6 +2363,9 @@
           "text": "Destroy the application form",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.509(j)"
@@ -2129,6 +2396,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.305"
       ]
@@ -2157,6 +2427,9 @@
           "text": "Full privileges, up to and including those of the Amateur Extra Class license, on the 80, 40, 20, 15, and 10 meter bands",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.107"
@@ -2187,6 +2460,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.315"
       ]
@@ -2215,6 +2491,9 @@
           "text": "A line roughly parallel to and east of the U.S. Pacific coastline",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.3"
@@ -2245,6 +2524,9 @@
           "correct": true
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.303"
       ]
@@ -2273,6 +2555,9 @@
           "text": "To provide temporary operation while awaiting normal licensing",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "1.931"
@@ -2303,6 +2588,9 @@
           "correct": true
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.113"
       ]
@@ -2332,6 +2620,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.113(c)"
       ]
@@ -2340,6 +2631,9 @@
       "id": "E1F09",
       "front": "What conditions apply when transmitting spread spectrum emissions?",
       "back": "A station transmitting SS emission must not cause harmful interference to other stations employing other authorized emissions\nThe transmitting station must be in an area regulated by the FCC or in a country that permits SS emissions\nThe transmission must not be used to obscure the meaning of any communication",
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.311"
       ]
@@ -2368,6 +2662,9 @@
           "text": "Only Amateur Extra Class operators",
           "correct": false
         }
+      ],
+      "tags": [
+        "commission-rules"
       ],
       "bok_references": [
         "97.201"
@@ -2398,6 +2695,9 @@
           "correct": true
         }
       ],
+      "tags": [
+        "commission-rules"
+      ],
       "bok_references": [
         "97.317"
       ]
@@ -2426,12 +2726,18 @@
           "text": "From north to south",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
       "id": "E2A02",
       "front": "What occurs when a satellite is using an inverted linear transponder?",
-      "back": "Doppler shift is reduced because the uplink and downlink shifts are in opposite directions\nSignal position in the band is reversed\nUpper sideband on the uplink becomes lower sideband on the downlink, and vice versa"
+      "back": "Doppler shift is reduced because the uplink and downlink shifts are in opposite directions\nSignal position in the band is reversed\nUpper sideband on the uplink becomes lower sideband on the downlink, and vice versa",
+      "tags": [
+        "operating-procedures"
+      ]
     },
     {
       "id": "E2A03",
@@ -2457,6 +2763,9 @@
           "text": "The signal is passed through a mixer and the difference rather than the sum is transmitted",
           "correct": true
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2483,6 +2792,9 @@
           "text": "Whether the satellite is in a polar or equatorial orbit",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2509,6 +2821,9 @@
           "text": "The uplink and downlink frequency ranges",
           "correct": true
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2535,12 +2850,18 @@
           "text": "Encrypting codes used for spread spectrum modulation",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
       "id": "E2A07",
       "front": "What types of signals can be relayed through a linear transponder?",
-      "back": "FM and CW\nSSB and SSTV\nPSK and packet"
+      "back": "FM and CW\nSSB and SSTV\nPSK and packet",
+      "tags": [
+        "operating-procedures"
+      ]
     },
     {
       "id": "E2A08",
@@ -2566,6 +2887,9 @@
           "text": "To avoid interfering with terrestrial QSOs",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2592,6 +2916,9 @@
           "text": "Which sideband to use",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2618,6 +2945,9 @@
           "text": "LEO",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2644,6 +2974,9 @@
           "text": "A log-periodic dipole array",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2670,6 +3003,9 @@
           "text": "To relay messages between satellites",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2696,6 +3032,9 @@
           "text": "Node hopping",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2722,6 +3061,9 @@
           "text": "120",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2748,6 +3090,9 @@
           "text": "1080",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2774,6 +3119,9 @@
           "text": "By scanning odd numbered lines in one field and even numbered lines in the next",
           "correct": true
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2800,6 +3148,9 @@
           "text": "Color is amplitude modulated on the frequency modulated intensity signal",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2826,6 +3177,9 @@
           "text": "Vestigial sideband provides high frequency emphasis to sharpen the picture",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2852,6 +3206,9 @@
           "text": "Spread spectrum modulation achieved by applying FM modulation following single sideband amplitude modulation",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2878,6 +3235,9 @@
           "text": "Spectral intensity",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2904,6 +3264,9 @@
           "text": "Using USB and demodulating the signal with a computer sound card",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2930,6 +3293,9 @@
           "text": "No other hardware is needed",
           "correct": true
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2956,6 +3322,9 @@
           "text": "Sync frequency",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -2982,6 +3351,9 @@
           "text": "To identify the call sign of the station transmitting",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3008,6 +3380,9 @@
           "text": "A two-tone signal",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3034,6 +3409,9 @@
           "text": "No additional indicator is required",
           "correct": true
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3060,6 +3438,9 @@
           "text": "An automatic method for rapidly zero beating or tuning to a station's frequency before calling that station",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3086,6 +3467,9 @@
           "text": "33 centimeters",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3112,6 +3496,9 @@
           "text": "The 60 meter band channel centered on 5373 kHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3138,6 +3525,9 @@
           "text": "To relay calls to and from a DX station",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3164,6 +3554,9 @@
           "text": "In the middle of the band, usually 25 kHz above the national calling frequency",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3190,6 +3583,9 @@
           "text": "The rules of order for meetings between contest sponsors",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3216,6 +3612,9 @@
           "text": "Contacts using tactical call signs",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3242,12 +3641,18 @@
           "text": "A 440 MHz transceiver with a 9600 baud modem",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
       "id": "E2C10",
       "front": "Why might a DX station state that they are listening on another frequency?",
-      "back": "Because the DX station may be transmitting on a frequency that is prohibited to some responding stations\nTo separate the calling stations from the DX station\nTo improve operating efficiency by reducing interference"
+      "back": "Because the DX station may be transmitting on a frequency that is prohibited to some responding stations\nTo separate the calling stations from the DX station\nTo improve operating efficiency by reducing interference",
+      "tags": [
+        "operating-procedures"
+      ]
     },
     {
       "id": "E2C11",
@@ -3273,6 +3678,9 @@
           "text": "Send the call sign of the DX station three times, the words this is,then your call sign three times",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3299,6 +3707,9 @@
           "text": "Custom code plugs for the local trunking systems",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3325,12 +3736,18 @@
           "text": "APRS",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
       "id": "E2D02",
       "front": "What is a good technique for making meteor scatter contacts?",
-      "back": "15-second timed transmission sequences with stations alternating based on location\nUse of special digital modes\nShort transmissions with rapidly repeated call signs and signal reports"
+      "back": "15-second timed transmission sequences with stations alternating based on location\nUse of special digital modes\nShort transmissions with rapidly repeated call signs and signal reports",
+      "tags": [
+        "operating-procedures"
+      ]
     },
     {
       "id": "E2D03",
@@ -3356,6 +3773,9 @@
           "text": "JT65",
           "correct": true
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3382,6 +3802,9 @@
           "text": "Doppler shift of beacon signals",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3408,6 +3831,9 @@
           "text": "Permits fast-scan TV transmissions over narrow bandwidth",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3434,6 +3860,9 @@
           "text": "High-speed CW identification to avoid fading",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3460,6 +3889,9 @@
           "text": "AMTOR",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3486,6 +3918,9 @@
           "text": "Connect",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3512,6 +3947,9 @@
           "text": "IEEE 802.11",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3538,6 +3976,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3564,6 +4005,9 @@
           "text": "Latitude and longitude",
           "correct": true
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3590,6 +4034,9 @@
           "text": "Spread spectrum",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3616,6 +4063,9 @@
           "text": "Final Error Correction",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3642,6 +4092,9 @@
           "text": "It depends on the lunar phase",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3668,6 +4121,9 @@
           "text": "The mark and space signal have been inverted",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3694,6 +4150,9 @@
           "text": "MFSK",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3720,12 +4179,18 @@
           "text": "1200 baud",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
       "id": "E2E07",
       "front": "What is a possible reason that attempts to initiate contact with a digital station on a clear frequency are unsuccessful?",
-      "back": "Your transmit frequency is incorrect\nThe protocol version you are using is not supported by the digital station\nAnother station you are unable to hear is using the frequency"
+      "back": "Your transmit frequency is incorrect\nThe protocol version you are using is not supported by the digital station\nAnother station you are unable to hear is using the frequency",
+      "tags": [
+        "operating-procedures"
+      ]
     },
     {
       "id": "E2E08",
@@ -3751,6 +4216,9 @@
           "text": "AMTOR",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3777,6 +4245,9 @@
           "text": "PSK31",
           "correct": true
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3803,6 +4274,9 @@
           "text": "300-baud packet",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3829,6 +4303,9 @@
           "text": "Only direct FSK can be decoded by computer",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3855,6 +4332,9 @@
           "text": "ALE radios activate when they hear their signal echoed by back scatter",
           "correct": false
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3881,6 +4361,9 @@
           "text": "300 baud packet",
           "correct": true
         }
+      ],
+      "tags": [
+        "operating-procedures"
       ]
     },
     {
@@ -3907,6 +4390,9 @@
           "text": "12,000 miles, if the moon is visible by both stations",
           "correct": true
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -3933,6 +4419,9 @@
           "text": "The returning echo is several hertz lower in frequency than the transmitted signal",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -3959,6 +4448,9 @@
           "text": "When the MUF is above 30 MHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -3985,6 +4477,9 @@
           "text": "Probability of tropospheric propagation",
           "correct": true
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4011,6 +4506,9 @@
           "text": "Sprites and jets",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4037,6 +4535,9 @@
           "text": "Wait 24 hours before attempting another communication on the band",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4063,6 +4564,9 @@
           "text": "Urban areas",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4089,6 +4593,9 @@
           "text": "The D layer",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4115,6 +4622,9 @@
           "text": "220 MHz - 450 MHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4141,6 +4651,9 @@
           "text": "Dust devil",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4167,6 +4680,9 @@
           "text": "2500 miles",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4193,6 +4709,9 @@
           "text": "Meteor showers concentrated in the extreme northern and southern latitudes",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4219,6 +4738,9 @@
           "text": "RTTY",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4245,6 +4767,9 @@
           "text": "Waves produced by a loop antenna",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4271,6 +4796,9 @@
           "text": "Propagation between points at the same latitude",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4297,6 +4825,9 @@
           "text": "7500 miles",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4323,6 +4854,9 @@
           "text": "Late at night",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4349,6 +4883,9 @@
           "text": "Refracted rays and reflected waves",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4375,6 +4912,9 @@
           "text": "6 meters to 2 meters",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4401,6 +4941,9 @@
           "text": "6 meters",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4427,6 +4970,9 @@
           "text": "They become phase locked",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4453,6 +4999,9 @@
           "text": "Grayline",
           "correct": true
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4479,6 +5028,9 @@
           "text": "Around the equinoxes, especially the fall equinox",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4505,6 +5057,9 @@
           "text": "Signals travel faster along ionospheric chords",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4531,6 +5086,9 @@
           "text": "Any time",
           "correct": true
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4557,6 +5115,9 @@
           "text": "Signals reflected back toward the transmitting station",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4583,6 +5144,9 @@
           "text": "Evaluating high voltage sources for x-rays",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4609,6 +5173,9 @@
           "text": "An increase in the critical frequency",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4635,6 +5202,9 @@
           "text": "NVIS",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4661,6 +5231,9 @@
           "text": "Duration of long-delayed echoes",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4687,6 +5260,9 @@
           "text": "Westward",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4713,6 +5289,9 @@
           "text": "By approximately four times the distance",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4739,6 +5318,9 @@
           "text": "Class X",
           "correct": true
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4765,6 +5347,9 @@
           "text": "Waning sunspot numbers",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4791,6 +5376,9 @@
           "text": "Four times as great",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4817,6 +5405,9 @@
           "text": "The solar emission at 304 GHz, correlated to x-ray flare levels",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4843,6 +5434,9 @@
           "text": "AC current and impedance",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4869,6 +5463,9 @@
           "text": "It peaks at roughly 14 MHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4895,6 +5492,9 @@
           "text": "Elliptical",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4921,6 +5521,9 @@
           "text": "Downward bending due to density variations in the atmosphere",
           "correct": true
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4947,6 +5550,9 @@
           "text": "Long-path propagation is likely",
           "correct": false
         }
+      ],
+      "tags": [
+        "radio-wave-propagation"
       ]
     },
     {
@@ -4973,6 +5579,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -4999,6 +5608,9 @@
           "text": "SWR and time",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5025,6 +5637,9 @@
           "text": "A time-domain reflectometer",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5051,6 +5666,9 @@
           "text": "A DC voltage standard is displayed and the probe is adjusted until the displayed voltage is accurate",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5077,6 +5695,9 @@
           "text": "It divides a higher frequency signal so a low-frequency counter can display the input frequency",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5103,6 +5724,9 @@
           "text": "Excessive blanking occurs, which prevents display of the signal",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5129,6 +5753,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5155,6 +5782,9 @@
           "text": "An antenna analyzer",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5181,6 +5811,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5207,6 +5840,9 @@
           "text": "Logic analyzer",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5233,6 +5869,9 @@
           "text": "Connect the antenna feed line directly to the analyzer's connector",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5259,6 +5898,9 @@
           "text": "Temperature coefficient of the logic",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5285,6 +5927,9 @@
           "text": "When used as an ammeter, the full scale reading in amps divided by ohms per volt rating will determine the size of shunt needed",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5311,6 +5956,9 @@
           "text": "S22",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5337,6 +5985,9 @@
           "text": "S22",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5363,6 +6014,9 @@
           "text": "50 ohms through 1/8 wavelength, 1/4 wavelength, and 1/2 wavelength of coaxial cable",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5389,6 +6043,9 @@
           "text": "75 watts",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5415,6 +6072,9 @@
           "text": "Frequency order of the measurements",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5441,6 +6101,9 @@
           "text": "The resonant frequency of the circuit",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5467,6 +6130,9 @@
           "text": "There is more power going into the antenna",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5493,12 +6159,18 @@
           "text": "Modulate the transmitter using two RF signals having harmonically related frequencies and observe the RF output with a logic analyzer",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
       "id": "E4B11",
       "front": "What can be measured with a vector network analyzer?",
-      "back": "Input impedance\nOutput impedance\nReflection coefficient"
+      "back": "Input impedance\nOutput impedance\nReflection coefficient",
+      "tags": [
+        "amateur-practices"
+      ]
     },
     {
       "id": "E4C01",
@@ -5524,6 +6196,9 @@
           "text": "It can combine with strong signals on nearby frequencies to generate interference",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5550,6 +6225,9 @@
           "text": "A properly adjusted product detector",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5576,6 +6254,9 @@
           "text": "Frequency discrimination",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5602,6 +6283,9 @@
           "text": "The ratio in dB of the noise generated by the receiver to the theoretical minimum noise",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5628,6 +6312,9 @@
           "text": "The galactic noise contribution to minimum detectable signal",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5654,6 +6341,9 @@
           "text": "-148 dBm",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5680,6 +6370,9 @@
           "text": "The maximum detectable spectrum",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5706,6 +6399,9 @@
           "text": "The reference voltage of the analog-to-digital converter",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5732,6 +6428,9 @@
           "text": "Improved receiver noise figure",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5758,6 +6457,9 @@
           "text": "Multiple frequencies can be received simultaneously if desired",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5784,6 +6486,9 @@
           "text": "Atmospheric noise is generally greater than internally generated noise even after attenuation",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5810,6 +6515,9 @@
           "text": "Analog-to-digital converter sample width in bits",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5836,6 +6544,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5862,6 +6573,9 @@
           "text": "15.210 MHz",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5888,6 +6602,9 @@
           "text": "Local oscillator phase noise mixing with adjacent strong signals to create interference to desired signals",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5914,6 +6631,9 @@
           "text": "The minimum difference in dB between two signals which produce third-order intermodulation products greater than the noise floor",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5940,6 +6660,9 @@
           "text": "Oscillator instability and severe audio distortion of all but the strongest received signals",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5966,6 +6689,9 @@
           "text": "When the signals from the transmitters are reflected in phase from airplanes passing overhead",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -5992,6 +6718,9 @@
           "text": "Utilizing a Class D final amplifier",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6018,6 +6747,9 @@
           "text": "173.35 MHz and 139.40 MHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6044,6 +6776,9 @@
           "text": "Intermodulation",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6070,6 +6805,9 @@
           "text": "Switch from fast AGC to slow AGC",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6096,6 +6834,9 @@
           "text": "Positive feedback",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6122,6 +6863,9 @@
           "text": "To allow selection of the optimum RF amplifier device",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6148,6 +6892,9 @@
           "text": "A pair of 1 mW input signals will produce a third-order intermodulation product that is 40 dB stronger than the input signal",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6174,6 +6921,9 @@
           "text": "Odd-order intermodulation produces three products for every input signal within the band of interest",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6200,6 +6950,9 @@
           "text": "Squelch gain rollback",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6226,12 +6979,18 @@
           "text": "Ringing in the DSP filter will completely remove the spaces between the CW characters",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
       "id": "E4E02",
       "front": "What types of noise can often be reduced with a digital signal processing noise filter?",
-      "back": "Broadband white noise\nIgnition noise\nPower line noise"
+      "back": "Broadband white noise\nIgnition noise\nPower line noise",
+      "tags": [
+        "amateur-practices"
+      ]
     },
     {
       "id": "E4E03",
@@ -6257,6 +7016,9 @@
           "text": "Signals that have a sharply peaked frequency distribution",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6283,6 +7045,9 @@
           "text": "By connecting the radio's power leads directly to the battery and by installing coaxial capacitors in line with the alternator leads",
           "correct": true
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6309,6 +7074,9 @@
           "text": "By using a ground-fault current interrupter in the circuit used to power the motor",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6335,6 +7103,9 @@
           "text": "A whining type noise that continually pulses off and on",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6361,6 +7132,9 @@
           "text": "Tying all ground connections to a common point resulting in differential-mode currents in the shield",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6387,6 +7161,9 @@
           "text": "Return current",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6413,12 +7190,18 @@
           "text": "FM signals can no longer be demodulated",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
       "id": "E4E10",
       "front": "What might be the cause of a loud roaring or buzzing AC line interference that comes and goes at intervals?",
-      "back": "Arcing contacts in a thermostatically controlled device\nA defective doorbell or doorbell transformer inside a nearby residence\nA malfunctioning illuminated advertising display"
+      "back": "Arcing contacts in a thermostatically controlled device\nA defective doorbell or doorbell transformer inside a nearby residence\nA malfunctioning illuminated advertising display",
+      "tags": [
+        "amateur-practices"
+      ]
     },
     {
       "id": "E4E11",
@@ -6444,6 +7227,9 @@
           "text": "Your station receiver IF amplifier stage is defective",
           "correct": false
         }
+      ],
+      "tags": [
+        "amateur-practices"
       ]
     },
     {
@@ -6470,6 +7256,9 @@
           "text": "Resistance",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6496,6 +7285,9 @@
           "text": "The frequency at which the reactive impedance equals the resistive impedance",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6522,6 +7314,9 @@
           "text": "Approximately equal to circuit resistance",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6548,6 +7343,9 @@
           "text": "High compared to the circuit resistance",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6574,6 +7372,9 @@
           "text": "It has no effect on impedance matching",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6600,6 +7401,9 @@
           "text": "It equals 2 multiplied by pi, multiplied by frequency, multiplied by inductance",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6626,6 +7430,9 @@
           "text": "L/R",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6652,6 +7459,9 @@
           "text": "The voltage and current are 180 degrees out of phase",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6678,6 +7488,9 @@
           "text": "Reactance of the inductance multiplied by the reactance of the capacitance",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6704,6 +7517,9 @@
           "text": "Reactance of the inductance multiplied by the reactance of the capacitance",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6730,6 +7546,9 @@
           "text": "23.67 kHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6756,6 +7575,9 @@
           "text": "15.7 kHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6782,6 +7604,9 @@
           "text": "Phase shift can become uncontrolled",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6808,6 +7633,9 @@
           "text": "1.78 MHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6834,6 +7662,9 @@
           "text": "Higher self-resonant frequency",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6860,6 +7691,9 @@
           "text": "7.12 MHz",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6886,6 +7720,9 @@
           "text": "A time factor of one",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6912,6 +7749,9 @@
           "text": "B",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6938,6 +7778,9 @@
           "text": "Square the magnitude and subtract 90 degrees from the angle",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6964,6 +7807,9 @@
           "text": "220 seconds",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -6990,6 +7836,9 @@
           "text": "It becomes the reciprocal",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7016,6 +7865,9 @@
           "text": "A measure of the efficiency of a transformer",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7042,6 +7894,9 @@
           "text": "68.2 degrees with the voltage lagging the current",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7068,6 +7923,9 @@
           "text": "76 degrees with the voltage lagging the current",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7094,6 +7952,9 @@
           "text": "Current leads voltage by 90 degrees",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7120,6 +7981,9 @@
           "text": "Voltage and current are in phase",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7146,6 +8010,9 @@
           "text": "76 degrees with the voltage leading the current",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7172,6 +8039,9 @@
           "text": "The inverse of Q factor",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7198,6 +8068,9 @@
           "text": "Omega",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7224,6 +8097,9 @@
           "text": "By Y and G values",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7250,6 +8126,9 @@
           "text": "A negative phase angle",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7276,6 +8155,9 @@
           "text": "Rectangular coordinates",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7302,6 +8184,9 @@
           "text": "Far field diagram",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7328,6 +8213,9 @@
           "text": "25 ohms resistance in series with 50 ohms capacitive reactance",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7354,6 +8242,9 @@
           "text": "On the horizontal axis",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7380,6 +8271,9 @@
           "text": "Polar coordinates",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7406,6 +8300,9 @@
           "text": "The X axis represents the magnitude and the Y axis represents the phase angle",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7441,6 +8338,9 @@
           "text": "Point 6",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ],
       "figure_dependent": true
     },
@@ -7478,6 +8378,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "electrical-principles"
+      ],
       "figure_dependent": true
     },
     {
@@ -7514,6 +8417,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "electrical-principles"
+      ],
       "figure_dependent": true
     },
     {
@@ -7540,6 +8446,9 @@
           "text": "Thermal effects on the surface of the conductor decrease the impedance",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7566,6 +8475,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7592,6 +8504,9 @@
           "text": "Precision printed circuit conductors above a ground plane that provide constant impedance interconnects at microwave frequencies",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7618,6 +8533,9 @@
           "text": "To reduce noise figure",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7644,6 +8562,9 @@
           "text": "0.577",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7670,6 +8591,9 @@
           "text": "In a circle around the conductor",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7696,6 +8620,9 @@
           "text": "1.42 mW",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7722,6 +8649,9 @@
           "text": "600 watts",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7748,6 +8678,9 @@
           "text": "It is dissipated in the formation of inductive and capacitive fields",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7774,6 +8707,9 @@
           "text": "By multiplying the reactive power by the power factor",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7800,6 +8736,9 @@
           "text": "1.73",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7826,6 +8765,9 @@
           "text": "50 watts",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7852,6 +8794,9 @@
           "text": "200 watts",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7878,6 +8823,9 @@
           "text": "Power consumed in circuit Q",
           "correct": false
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7904,6 +8852,9 @@
           "text": "0.707",
           "correct": true
         }
+      ],
+      "tags": [
+        "electrical-principles"
       ]
     },
     {
@@ -7930,6 +8881,9 @@
           "text": "In very low-frequency RF circuits",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -7956,6 +8910,9 @@
           "text": "Insulated gate",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -7982,6 +8939,9 @@
           "text": "Excess holes in P-type material combine with the electrons in N-type material, converting the entire diode into an insulator",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8008,6 +8968,9 @@
           "text": "Donor impurity",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8034,6 +8997,9 @@
           "text": "They are both high impedance",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8060,6 +9026,9 @@
           "text": "The switching speed",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8086,6 +9055,9 @@
           "text": "Base-to-emitter voltage of approximately 0.6 to 0.7 volts",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8112,6 +9084,9 @@
           "text": "Alpha cutoff frequency",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8138,6 +9113,9 @@
           "text": "Any FET for which holes are the majority carriers",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8173,6 +9151,9 @@
           "text": "6",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ],
       "figure_dependent": true
     },
@@ -8210,6 +9191,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "circuit-components"
+      ],
       "figure_dependent": true
     },
     {
@@ -8236,6 +9220,9 @@
           "text": "To reduce the chance of static damage to the gate",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8262,6 +9249,9 @@
           "text": "An internal capacitance that varies with the applied voltage",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8288,6 +9278,9 @@
           "text": "Less forward voltage drop",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8314,6 +9307,9 @@
           "text": "Inductive bias",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8340,6 +9336,9 @@
           "text": "Zener diode",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8366,6 +9365,9 @@
           "text": "Low junction capacitance",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8392,6 +9394,9 @@
           "text": "As a VHF/UHF mixer or detector",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8418,6 +9423,9 @@
           "text": "Charge carrier depletion",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8444,6 +9452,9 @@
           "text": "Thermionic emission diode",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8470,6 +9481,9 @@
           "text": "As a high-voltage rectifier",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8506,6 +9520,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "circuit-components"
+      ],
       "figure_dependent": true
     },
     {
@@ -8532,6 +9549,9 @@
           "text": "Capacitance of an RF coupling capacitor",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8558,6 +9578,9 @@
           "text": "To increase the sensitivity",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8584,6 +9607,9 @@
           "text": "The feedback loop becomes unstable",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8610,6 +9636,9 @@
           "text": "Proprietary logic devices manufactured by Tri-State Devices",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8636,6 +9665,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8662,6 +9694,9 @@
           "text": "Lower power consumption",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8688,6 +9723,9 @@
           "text": "Bandwidth is very limited",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8714,6 +9752,9 @@
           "text": "A resistor connected to an op-amp output that prevents signals from exceeding the power supply voltage",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8750,6 +9791,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "circuit-components"
+      ],
       "figure_dependent": true
     },
     {
@@ -8776,6 +9820,9 @@
           "text": "A type of transistor whose gain can be changed by digital logic circuits",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8811,6 +9858,9 @@
           "text": "4",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ],
       "figure_dependent": true
     },
@@ -8848,6 +9898,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "circuit-components"
+      ],
       "figure_dependent": true
     },
     {
@@ -8874,6 +9927,9 @@
           "text": "Temporary changes of the core permeability could result",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8900,6 +9956,9 @@
           "text": "Motional inductance and loss resistance in series, paralleled with motional capacitance and a capacitor representing electrode and stray capacitance",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8926,6 +9985,9 @@
           "text": "Increased conductivity in the presence of light",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8952,6 +10014,9 @@
           "text": "Cobalt and aluminum",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -8978,6 +10043,9 @@
           "text": "Ferrite toroids are easier to use with surface mount technology",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9004,6 +10072,9 @@
           "text": "Permeability",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9030,6 +10101,9 @@
           "text": "Stabilizing current",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9056,6 +10130,9 @@
           "text": "Powdered-iron cores use smaller diameter wire for the same inductance",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9082,6 +10159,9 @@
           "text": "Steel-core toroids",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9108,6 +10188,9 @@
           "text": "Toroidal cores have lower Q characteristics",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9134,6 +10217,9 @@
           "text": "Powdered iron",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9160,6 +10246,9 @@
           "text": "Adjacent inductors become over-coupled",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9186,6 +10275,9 @@
           "text": "Non-linear core hysteresis",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9212,6 +10304,9 @@
           "text": "Lower transconductance",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9238,6 +10333,9 @@
           "text": "SOT",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9264,6 +10362,9 @@
           "text": "Gallium nitride",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9290,6 +10391,9 @@
           "text": "10 ohms",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9316,6 +10420,9 @@
           "text": "-20 dBm",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9342,6 +10449,9 @@
           "text": "Controlled gain, low noise figure, and constant input and output impedance over the specified frequency range",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9368,6 +10478,9 @@
           "text": "Microstrip",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9394,6 +10507,9 @@
           "text": "Directly to the bias voltage (VCC IN) lead",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9420,12 +10536,18 @@
           "text": "Surface mount",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
       "id": "E6E10",
       "front": "What advantage does surface-mount technology offer at RF compared to using through-hole components?",
-      "back": "Smaller circuit area\nShorter circuit-board traces\nComponents have less parasitic inductance and capacitance"
+      "back": "Smaller circuit area\nShorter circuit-board traces\nComponents have less parasitic inductance and capacitance",
+      "tags": [
+        "circuit-components"
+      ]
     },
     {
       "id": "E6E11",
@@ -9451,6 +10573,9 @@
           "text": "A total of two rows of connecting pins placed on opposite sides of the package (Dual In-line Package)",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9477,6 +10602,9 @@
           "text": "Unsuitable for combining analog and digital signals",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9503,6 +10631,9 @@
           "text": "Holes",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9529,6 +10660,9 @@
           "text": "It becomes unstable",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9555,6 +10689,9 @@
           "text": "An LED and a phototransistor",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9581,6 +10718,9 @@
           "text": "The tendency of a battery to discharge when exposed to light",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9607,6 +10747,9 @@
           "text": "A device for generating RTTY signals by means of a rotating light source",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9633,6 +10776,9 @@
           "text": "A liquid semiconductor",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9659,6 +10805,9 @@
           "text": "A semiconductor passive delay line",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9685,6 +10834,9 @@
           "text": "Optoisolators eliminate the effects of reflected light in the control circuit",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9711,6 +10863,9 @@
           "text": "The relative fraction of light that is converted to current",
           "correct": true
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9737,6 +10892,9 @@
           "text": "Copper oxide",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9763,6 +10921,9 @@
           "text": "12 V",
           "correct": false
         }
+      ],
+      "tags": [
+        "circuit-components"
       ]
     },
     {
@@ -9789,6 +10950,9 @@
           "text": "A bipolar amplifier",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -9815,6 +10979,9 @@
           "text": "It decodes a binary number for display on a seven-segment LED display",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -9841,6 +11008,9 @@
           "text": "A multiplexer",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -9867,6 +11037,9 @@
           "text": "8",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -9893,6 +11066,9 @@
           "text": "Astable multivibrator",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -9919,6 +11095,9 @@
           "text": "It maintains a constant output voltage, regardless of variations in the input voltage",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -9945,6 +11124,9 @@
           "text": "It produces logic 0 at its output only when all inputs are logic 1",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -9971,6 +11153,9 @@
           "text": "It produces logic 1 at its output if all inputs are logic 0",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -9997,6 +11182,9 @@
           "text": "It produces logic 1 at its output if only one input is logic 1",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10023,6 +11211,9 @@
           "text": "A table of logic symbols that indicate the logic states of an op-amp",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10049,6 +11240,9 @@
           "text": "Positive Logic",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10075,6 +11269,9 @@
           "text": "Less than 180 degrees",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10101,6 +11298,9 @@
           "text": "A frequency doubling amplifier",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10127,6 +11327,9 @@
           "text": "A temperature compensating load resistor to improve linearity",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10153,6 +11356,9 @@
           "text": "At a point where the load line intersects the zero bias current curve",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10179,6 +11385,9 @@
           "text": "Use a phase inverter in the output filter",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10205,6 +11414,9 @@
           "text": "Class AB",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10231,6 +11443,9 @@
           "text": "Signal distortion and excessive bandwidth",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10257,6 +11472,9 @@
           "text": "By feeding an in-phase component of the output back to the input",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10283,6 +11501,9 @@
           "text": "The tuning capacitor is adjusted for minimum plate current, and the loading capacitor is adjusted for maximum permissible plate current",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10318,6 +11539,9 @@
           "text": "Feedback",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ],
       "figure_dependent": true
     },
@@ -10355,6 +11579,9 @@
           "correct": true
         }
       ],
+      "tags": [
+        "practical-circuits"
+      ],
       "figure_dependent": true
     },
     {
@@ -10391,6 +11618,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "practical-circuits"
+      ],
       "figure_dependent": true
     },
     {
@@ -10417,6 +11647,9 @@
           "text": "An amplifier with a low impedance output that follows the base input voltage",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10443,6 +11676,9 @@
           "text": "Switching amplifiers use push-pull circuits",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10469,6 +11705,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10495,6 +11734,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10521,6 +11763,9 @@
           "text": "Because they maintain the sidebands, thus causing multiple duplicate signals",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10547,6 +11792,9 @@
           "text": "Low bandwidth",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10573,6 +11821,9 @@
           "text": "A capacitor is connected between the input and ground, another capacitor is connected between the output and ground, and an inductor is connected between input and output",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10599,6 +11850,9 @@
           "text": "It is a notch filter",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10625,6 +11879,9 @@
           "text": "Greater transformation range",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10651,6 +11908,9 @@
           "text": "Reactive currents are dissipated in matched resistances",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10677,6 +11937,9 @@
           "text": "A Chebyshev filter",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10703,6 +11966,9 @@
           "text": "Gradual passband rolloff with extreme stop band ripple",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10729,6 +11995,9 @@
           "text": "A matching network in which all components are isolated from ground",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10755,6 +12024,9 @@
           "text": "The amplitude of the signals passing through the filter",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10781,6 +12053,9 @@
           "text": "A filter with narrow bandwidth and steep skirts made using quartz crystals ~~",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10807,6 +12082,9 @@
           "text": "An L-C filter",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10833,6 +12111,9 @@
           "text": "Noise factor",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10859,6 +12140,9 @@
           "text": "Pi-networks provide balanced input and output",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10885,6 +12169,9 @@
           "text": "The conduction of a control element is varied to maintain a constant output voltage",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10911,6 +12198,9 @@
           "text": "It gives a ramp voltage at its output",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10937,6 +12227,9 @@
           "text": "A varactor diode",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10963,6 +12256,9 @@
           "text": "A shunt current source",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -10989,6 +12285,9 @@
           "text": "A shunt regulator",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11024,6 +12323,9 @@
           "text": "It provides D1 with current",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ],
       "figure_dependent": true
     },
@@ -11061,6 +12363,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "practical-circuits"
+      ],
       "figure_dependent": true
     },
     {
@@ -11097,6 +12402,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "practical-circuits"
+      ],
       "figure_dependent": true
     },
     {
@@ -11123,6 +12431,9 @@
           "text": "Matching of day and night charge rates",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11149,6 +12460,9 @@
           "text": "It uses a large power factor compensation capacitor to recover power from the unused portion of the AC cycle",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11175,6 +12489,9 @@
           "text": "Maintains nearly constant output voltage over a wide range of load current",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11201,6 +12518,9 @@
           "text": "Maximum that the output voltage may decrease at rated load",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11227,12 +12547,18 @@
           "text": "Output voltage multiplied by output current",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
       "id": "E7D14",
       "front": "What is the purpose of connecting equal-value resistors across power supply filter capacitors connected in series?",
-      "back": "Equalize the voltage across each capacitor\nDischarge the capacitors when voltage is removed\nProvide a minimum load on the supply"
+      "back": "Equalize the voltage across each capacitor\nDischarge the capacitors when voltage is removed\nProvide a minimum load on the supply",
+      "tags": [
+        "practical-circuits"
+      ]
     },
     {
       "id": "E7D15",
@@ -11258,6 +12584,9 @@
           "text": "To allow the filter capacitors to charge gradually",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11284,6 +12613,9 @@
           "text": "A balanced modulator on the oscillator",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11310,6 +12642,9 @@
           "text": "To produce PM or FM signals by using an electrically variable inductance or capacitance",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11336,6 +12671,9 @@
           "text": "A circuit for detecting FM signals",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11362,6 +12700,9 @@
           "text": "By driving a product detector with a DSB signal",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11388,6 +12729,9 @@
           "text": "A pre-emphasis network",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11414,6 +12758,9 @@
           "text": "To remove third-order distortion products",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11440,6 +12787,9 @@
           "text": "The basic oscillator frequency in an FM transmitter that is multiplied to increase the deviation and carrier frequency",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11466,6 +12816,9 @@
           "text": "1.414 and 0.707 times the input frequency",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11492,6 +12845,9 @@
           "text": "A beat frequency is generated",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11518,6 +12874,9 @@
           "text": "By sensing the change of reactance in the diode with respect to frequency",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11544,6 +12903,9 @@
           "text": "Phase comparator",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11570,6 +12932,9 @@
           "text": "A switching mixer is used to generate I and Q signals directly from the RF input",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11596,6 +12961,9 @@
           "text": "A phase-inverting filter",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11622,6 +12990,9 @@
           "text": "An elliptical filter",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11648,6 +13019,9 @@
           "text": "Signals are combined in quadrature phase relationship",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11674,6 +13048,9 @@
           "text": "At four times the rate of the highest frequency component of the signal",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11700,6 +13077,9 @@
           "text": "10 bits",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11726,6 +13106,9 @@
           "text": "Converting 8-bit data to 16-bit data",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11752,6 +13135,9 @@
           "text": "Removing unnecessary significant digits",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11778,6 +13164,9 @@
           "text": "It notches out the sampling frequency to avoid sampling errors",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11804,6 +13193,9 @@
           "text": "Processor latency",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11830,6 +13222,9 @@
           "text": "Missing codes and jitter",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11856,6 +13251,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11882,6 +13280,9 @@
           "text": "Provide incremental signal delays for filter algorithms",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11908,6 +13309,9 @@
           "text": "Double-precision math routines",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11934,6 +13338,9 @@
           "text": "1000 ohms",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11960,6 +13367,9 @@
           "text": "Undesired oscillations added to the desired signal",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -11986,6 +13396,9 @@
           "text": "Very high",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12012,6 +13425,9 @@
           "text": "The potential between the amplifier input terminals of the op-amp in an open loop condition",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12038,6 +13454,9 @@
           "text": "Increase both gain and Q",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12064,6 +13483,9 @@
           "text": "The frequency at which the amplifier's offset voltage is zero",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12100,6 +13522,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "practical-circuits"
+      ],
       "figure_dependent": true
     },
     {
@@ -12126,6 +13551,9 @@
           "text": "It does not vary with frequency",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12161,6 +13589,9 @@
           "text": "-2.3 volts",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ],
       "figure_dependent": true
     },
@@ -12198,6 +13629,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "practical-circuits"
+      ],
       "figure_dependent": true
     },
     {
@@ -12234,6 +13668,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "practical-circuits"
+      ],
       "figure_dependent": true
     },
     {
@@ -12260,6 +13697,9 @@
           "text": "A RF amplifier used in the UHF and microwave regions",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12286,6 +13726,9 @@
           "text": "Colpitts, Hartley and Pierce",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12312,6 +13755,9 @@
           "text": "Excess loading of the microphone by an oscillator",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12338,6 +13784,9 @@
           "text": "Through a neutralizing capacitor",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12364,6 +13813,9 @@
           "text": "Through a neutralizing capacitor",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12390,6 +13842,9 @@
           "text": "Through a quartz crystal",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12416,6 +13871,9 @@
           "text": "Negative feedback and balanced feedback",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12442,6 +13900,9 @@
           "text": "Mechanically isolate the oscillator circuitry from its enclosure",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12468,6 +13929,9 @@
           "text": "Non-inductive resistors",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12494,6 +13958,9 @@
           "text": "A diode-switching matrix synthesizer",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12520,6 +13987,9 @@
           "text": "Frequently used receiver and transmitter frequencies",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12546,6 +14016,9 @@
           "text": "Nyquist limit noise",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12572,12 +14045,18 @@
           "text": "Bias the crystal at a specified current",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
       "id": "E7H13",
       "front": "What is a technique for providing highly accurate and stable oscillators needed for microwave transmission and reception?",
-      "back": "Use a GPS signal reference\nUse a rubidium stabilized reference oscillator\nUse a temperature-controlled high Q dielectric resonator"
+      "back": "Use a GPS signal reference\nUse a rubidium stabilized reference oscillator\nUse a temperature-controlled high Q dielectric resonator",
+      "tags": [
+        "practical-circuits"
+      ]
     },
     {
       "id": "E7H14",
@@ -12603,6 +14082,9 @@
           "text": "An electronic circuit consisting of a precision push-pull amplifier with a differential input",
           "correct": false
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12629,6 +14111,9 @@
           "text": "Frequency synthesis, FM demodulation",
           "correct": true
         }
+      ],
+      "tags": [
+        "practical-circuits"
       ]
     },
     {
@@ -12655,6 +14140,9 @@
           "text": "Differential analysis",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12681,6 +14169,9 @@
           "text": "Phase reversal",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12707,6 +14198,9 @@
           "text": "A cosine wave",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12733,6 +14227,9 @@
           "text": "A method of decimation by randomly skipping samples",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12759,6 +14256,9 @@
           "text": "A true-RMS calculating meter",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12785,6 +14285,9 @@
           "text": "100 to 1",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12811,6 +14314,9 @@
           "text": "Amplifier gain",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12837,6 +14343,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12863,6 +14372,9 @@
           "text": "256",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12889,6 +14401,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12915,6 +14430,9 @@
           "text": "Power factor",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12941,6 +14459,9 @@
           "text": "The bandwidth of the transmitted signal divided by the modulating signal frequency",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12967,6 +14488,9 @@
           "text": "It does not depend on the RF carrier frequency",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -12993,6 +14517,9 @@
           "text": "1000",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13019,6 +14546,9 @@
           "text": "1/3",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13045,6 +14575,9 @@
           "text": "1.67",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13071,6 +14604,9 @@
           "text": "47",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13097,6 +14633,9 @@
           "text": "OFDM signals are not allowed on amateur bands",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13123,6 +14662,9 @@
           "text": "A digital modulation technique using subcarriers at frequencies chosen to avoid intersymbol interference",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13149,6 +14691,9 @@
           "text": "The ratio of the highest audio modulating frequency to the average audio modulating frequency",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13175,6 +14720,9 @@
           "text": "Two or more information streams are merged into a digital combiner, which then pulse position modulates the transmitter",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13201,6 +14749,9 @@
           "text": "Two or more signals are quadrature modulated to increase bandwidth efficiency",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13227,6 +14778,9 @@
           "text": "By varying the frequency shift of the transmitted signal according to a predefined algorithm",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13253,6 +14807,9 @@
           "text": "The number of characters carried per second by the station-to-station link",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13279,6 +14836,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13305,6 +14865,9 @@
           "text": "Use of trapezoidal data pulses",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13331,6 +14894,9 @@
           "text": "104 Hz",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13357,6 +14923,9 @@
           "text": "1.0 kHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13383,6 +14952,9 @@
           "text": "5.76 kHz",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13409,6 +14981,9 @@
           "text": "If errors are detected, a retransmission is requested",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13435,6 +15010,9 @@
           "text": "Gray code",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13461,6 +15039,9 @@
           "text": "Using forward error correction",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13487,6 +15068,9 @@
           "text": "Baud is only used for RTTY",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13513,6 +15097,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13539,6 +15126,9 @@
           "text": "If interference is detected by the receiver it will signal the transmitter to change frequencies",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13565,6 +15155,9 @@
           "text": "Phase compandored spread spectrum",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13591,6 +15184,9 @@
           "text": "The frequency of the transmitted signal is changed very rapidly according to a pseudorandom sequence also used by the receiving station",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13617,6 +15213,9 @@
           "text": "Limits data speed",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13643,6 +15242,9 @@
           "text": "High-pass filters at the transmitter output",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13669,6 +15271,9 @@
           "text": "Some types of errors can be detected",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13695,6 +15300,9 @@
           "text": "Excessive transmit audio levels",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13721,6 +15329,9 @@
           "text": "Intermodulation Distortion (IMD)",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13747,6 +15358,9 @@
           "text": "-30 dB",
           "correct": true
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13773,6 +15387,9 @@
           "text": "Baudot uses 7 data bits per character, ASCII uses 8; Baudot has no letters/figures shift code, ASCII uses 2 letters/figures shift codes",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13799,6 +15416,9 @@
           "text": "It uses one character as a shift code to send numeric and special characters",
           "correct": false
         }
+      ],
+      "tags": [
+        "signals-and-emissions"
       ]
     },
     {
@@ -13825,6 +15445,9 @@
           "text": "A spacecraft antenna used to direct signals toward Earth",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -13851,6 +15474,9 @@
           "text": "286 watts",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -13877,6 +15503,9 @@
           "text": "The resistance in the atmosphere that an antenna must overcome to be able to radiate a signal",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -13903,6 +15532,9 @@
           "text": "The input power level",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -13929,6 +15561,9 @@
           "text": "Radiation resistance plus loss resistance",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -13955,6 +15590,9 @@
           "text": "300 watts",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -13981,6 +15619,9 @@
           "text": "63.2 watts",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14007,6 +15648,9 @@
           "text": "The angle formed between two imaginary lines drawn through the element ends",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14033,6 +15677,9 @@
           "text": "Effective radiated power divided by transmitter output",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14059,6 +15706,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14085,6 +15735,9 @@
           "text": "Take-off angle",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14111,6 +15764,9 @@
           "text": "2.79 dB",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14137,6 +15793,9 @@
           "text": "Apparent power",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14172,6 +15831,9 @@
           "text": "30 degrees",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ],
       "figure_dependent": true
     },
@@ -14209,6 +15871,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "antennas-and-transmission-lines"
+      ],
       "figure_dependent": true
     },
     {
@@ -14244,6 +15909,9 @@
           "text": "24 dB",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ],
       "figure_dependent": true
     },
@@ -14281,6 +15949,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "antennas-and-transmission-lines"
+      ],
       "figure_dependent": true
     },
     {
@@ -14316,6 +15987,9 @@
           "text": "Polarization",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ],
       "figure_dependent": true
     },
@@ -14353,6 +16027,9 @@
           "correct": false
         }
       ],
+      "tags": [
+        "antennas-and-transmission-lines"
+      ],
       "figure_dependent": true
     },
     {
@@ -14379,6 +16056,9 @@
           "text": "The radiation from the isotropic antenna is 2.15 dB stronger than that from the directional antenna",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14405,6 +16085,9 @@
           "text": "The region where the shape of the antenna pattern is independent of distance",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14431,6 +16114,9 @@
           "text": "Calculus differentiation with respect to physical properties",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14457,6 +16143,9 @@
           "text": "A wire is modeled as a series of segments, each having a distinct value of voltage across it",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14483,6 +16172,9 @@
           "text": "The antenna will become mechanically unstable",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14509,6 +16201,9 @@
           "text": "A figure-8 oriented along the axis of the array",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14535,6 +16230,9 @@
           "text": "Omni-directional",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14561,6 +16259,9 @@
           "text": "A Figure-8 end-fire along the axis of the array",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14587,6 +16288,9 @@
           "text": "The front-to-back ratio decreases",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14613,6 +16317,9 @@
           "text": "A multiband dipole antenna using one-way circular polarization for frequency diversity",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14639,6 +16346,9 @@
           "text": "It decreases the ground loss",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14665,6 +16375,9 @@
           "text": "450 ohms",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14691,6 +16404,9 @@
           "text": "A dipole configured to provide forward gain",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14717,6 +16433,9 @@
           "text": "A wide band dipole using shorted coaxial cable for the radiating elements and fed with aÿ4:1 balun",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14743,6 +16462,9 @@
           "text": "A vertical array capable of quickly changing the direction of maximum radiation by changing phasing lines",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14769,6 +16491,9 @@
           "text": "The low-angle radiation increases",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14795,6 +16520,9 @@
           "text": "An end-fed folded dipole antenna",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14821,6 +16549,9 @@
           "text": "The horizontal beamwidth decreases",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14847,6 +16578,9 @@
           "text": "The horizontal beamwidth increases in the uphill direction",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14873,6 +16607,9 @@
           "text": "6 dB",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14899,6 +16636,9 @@
           "text": "Arrange two Yagis collinear to each other with the driven elements fed 180 degrees out of phase",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14925,6 +16665,9 @@
           "text": "At a voltage node",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14951,6 +16694,9 @@
           "text": "To minimize the Q",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -14977,6 +16723,9 @@
           "text": "The SWR is reduced",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15003,6 +16752,9 @@
           "text": "It is unchanged if the loading coil is located at a voltage maximum point",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15029,6 +16781,9 @@
           "text": "Improved radiation efficiency",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15055,6 +16810,9 @@
           "text": "More common-mode current is present on the feed line",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15081,6 +16839,9 @@
           "text": "To cancel capacitive reactance",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15107,6 +16868,9 @@
           "text": "The radiation resistance increases and the capacitive reactance increases",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15133,6 +16897,9 @@
           "text": "Solid wire",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15159,6 +16926,9 @@
           "text": "An electrically short connection to 3 or 4 interconnected ground rods via a series RF choke",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15185,6 +16955,9 @@
           "text": "The stub matching system",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15211,6 +16984,9 @@
           "text": "The stub match",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15237,6 +17013,9 @@
           "text": "The stub match",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15263,6 +17042,9 @@
           "text": "To transform the antenna impedance to a higher value",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15289,6 +17071,9 @@
           "text": "The driven element radiation resistance must be higher than the characteristic impedance of the transmission line",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15315,6 +17100,9 @@
           "text": "450 ohms",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15341,6 +17129,9 @@
           "text": "Dielectric constant",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15367,6 +17158,9 @@
           "text": "It is used to feed low-impedance loads from a high-impedance source",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15393,6 +17187,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15419,6 +17216,9 @@
           "text": "Connect a 1/2 wavelength shorted stub of 75-ohm cable in parallel with the 50-ohm cable where it attaches to the antenna",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15445,6 +17245,9 @@
           "text": "It creates a low-angle radiation pattern",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15471,6 +17274,9 @@
           "text": "The velocity of the wave in the transmission line divided by the velocity of light in a vacuum",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15497,6 +17303,9 @@
           "text": "The center conductor resistivity",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15523,6 +17332,9 @@
           "text": "Electrical signals move more slowly in a coaxial cable than in air",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15549,6 +17361,9 @@
           "text": "The same as the output impedance of the generator",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15575,6 +17390,9 @@
           "text": "3.5 meters",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15601,6 +17419,9 @@
           "text": "13.3 meters",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15627,12 +17448,18 @@
           "text": "Lower velocity factor",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
       "id": "E9F08",
       "front": "What is a significant difference between foam dielectric coaxial cable and solid dielectric cable, assuming all other parameters are the same?",
-      "back": "Foam dielectric has lower safe operating voltage limits\nFoam dielectric has lower loss per unit of length\nFoam dielectric has higher velocity factor"
+      "back": "Foam dielectric has lower safe operating voltage limits\nFoam dielectric has lower loss per unit of length\nFoam dielectric has higher velocity factor",
+      "tags": [
+        "antennas-and-transmission-lines"
+      ]
     },
     {
       "id": "E9F09",
@@ -15658,6 +17485,9 @@
           "text": "5.2 meters",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15684,6 +17514,9 @@
           "text": "Zero",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15710,6 +17543,9 @@
           "text": "Infinite",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15736,6 +17572,9 @@
           "text": "Very low impedance",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15762,6 +17601,9 @@
           "text": "The same as the generator output impedance",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15788,6 +17630,9 @@
           "text": "Radio propagation",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15814,6 +17659,9 @@
           "text": "Resistance lines and reactance chords",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15840,6 +17688,9 @@
           "text": "Trigonometric functions",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15866,6 +17717,9 @@
           "text": "Voltage and impedance",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15892,6 +17746,9 @@
           "text": "Determine the loss/100 feet of a transmission line, given the velocity factor and conductor materials",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -15927,6 +17784,9 @@
           "text": "Polar axis",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ],
       "figure_dependent": true
     },
@@ -15964,6 +17824,9 @@
           "correct": true
         }
       ],
+      "tags": [
+        "antennas-and-transmission-lines"
+      ],
       "figure_dependent": true
     },
     {
@@ -15990,6 +17853,9 @@
           "text": "Reassigning prime center with regard to the reactance axis",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16016,6 +17882,9 @@
           "text": "Radiation-pattern circles",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16042,6 +17911,9 @@
           "text": "Points with constant reactance",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16068,6 +17940,9 @@
           "text": "In fractions of antenna electrical frequency",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16094,6 +17969,9 @@
           "text": "It should be one or more wavelengths long",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16120,6 +17998,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16146,6 +18027,9 @@
           "text": "Forward gain compared to average gain over the entire hemisphere",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16172,6 +18056,9 @@
           "text": "It increases signal strength by providing a better match to the feed line",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16198,6 +18085,9 @@
           "text": "All these choices are correct",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16224,6 +18114,9 @@
           "text": "A fixed receiving station uses three different antennas to plot the location of the signal source",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16250,6 +18143,9 @@
           "text": "To prevent receiver overload which reduces pattern nulls",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16276,6 +18172,9 @@
           "text": "It provides diversity reception that cancels multipath signals",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16302,6 +18201,9 @@
           "text": "A stealth antenna built to look like a flagpole",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16328,6 +18230,9 @@
           "text": "By increasing the number of turns and/or the area",
           "correct": true
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     },
     {
@@ -16354,6 +18259,9 @@
           "text": "High radiation angle",
           "correct": false
         }
+      ],
+      "tags": [
+        "antennas-and-transmission-lines"
       ]
     }
   ]

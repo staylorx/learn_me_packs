@@ -165,6 +165,81 @@ bytes ride on the front side (`front.media`).
   counts (423 / 454 / 622), ids, order, options, figures and the manifest rows are
   unchanged; the diff is the removed `tags`, `tag_definitions` and
   `tag_dependencies` alone.
+- 2026-12-13 (eighth re-emission — the subelement TOPIC becomes the label; job
+  `card-t_0927cbd2`). The seventh re-emission retired the group code (`t5d`)
+  because a pool's own numbering is not a topic a student recognises. The label
+  that earns its place is the subelement's **topic**, so each card carries one
+  tag again — its subelement's topic, not its question group. The subelement is
+  the question id's first two characters (`T5D03` → `T5`, `E7A05` → `E7`,
+  `G2B11` → `G2`), so a card's tag is its subelement topic: a `T5D03` card is
+  tagged `electrical-principles`, an `E7A05` card `practical-circuits`, a
+  `G2B11` card `radio-wave-propagation`. Each deck declares its ten topics once
+  at deck level in `tag_definitions`, the label being the **subelement's own
+  title from the NCVEC pool document for that deck's period**, so a display
+  reads "Electrical Principles" and not `electrical-principles`. No order is
+  declared: the decks carry `tag_definitions` and each card a single `tags`
+  entry, and nothing else — no `tag_dependencies`, no holdback graph (that
+  experiment rested on the question groups and retired with them).
+
+  The titles below are taken from each pool's own NCVEC document; the pool
+  writes General and Extra titles in capitals and the Technician headings as
+  "<title>: <topic list>", so the Technician title is the heading's leading
+  phrase and every label is Title-Cased for display — no title is paraphrased,
+  and the slug is the engine's own `CardTag.slugify` of the label. **t:
+  `card-t_0927cbd2`** for all thirty pairs.
+
+  Technician — source: NCVEC `2018-2022 Tech Pool.pdf`
+  (`https://www.ncvec.org/downloads/2018-2022%20Tech%20Pool.pdf`):
+
+  | subelement | slug | title |
+  |---|---|---|
+  | T1 | `fcc-rules` | FCC Rules |
+  | T2 | `operating-procedures` | Operating Procedures |
+  | T3 | `radio-wave-characteristics` | Radio Wave Characteristics |
+  | T4 | `amateur-radio-practices-and-station-set-up` | Amateur Radio Practices and Station Set-Up |
+  | T5 | `electrical-principles` | Electrical Principles |
+  | T6 | `electrical-components` | Electrical Components |
+  | T7 | `station-equipment` | Station Equipment |
+  | T8 | `modulation-modes` | Modulation Modes |
+  | T9 | `antennas-and-feed-lines` | Antennas and Feed Lines |
+  | T0 | `electrical-safety` | Electrical Safety |
+
+  General — source: NCVEC `2019-2023GeneralClassQuestionPool.pdf`
+  (`https://www.ncvec.org/downloads/2019-2023GeneralClassQuestionPool.pdf`):
+
+  | subelement | slug | title |
+  |---|---|---|
+  | G1 | `commissions-rules` | Commission's Rules |
+  | G2 | `operating-procedures` | Operating Procedures |
+  | G3 | `radio-wave-propagation` | Radio Wave Propagation |
+  | G4 | `amateur-radio-practices` | Amateur Radio Practices |
+  | G5 | `electrical-principles` | Electrical Principles |
+  | G6 | `circuit-components` | Circuit Components |
+  | G7 | `practical-circuits` | Practical Circuits |
+  | G8 | `signals-and-emissions` | Signals and Emissions |
+  | G9 | `antennas-and-feed-lines` | Antennas and Feed Lines |
+  | G0 | `electrical-and-rf-safety` | Electrical and RF Safety |
+
+  Extra — source: NCVEC `2020-2024 Amateur Extra Class Pool with 2nd Errata March
+  5 2020.pdf`
+  (`https://www.ncvec.org/downloads/2020-2024%20Amateur%20Extra%20Class%20Pool%20with%202nd%20Errata%20March%205%202020.pdf`):
+
+  | subelement | slug | title |
+  |---|---|---|
+  | E1 | `commission-rules` | Commission Rules |
+  | E2 | `operating-procedures` | Operating Procedures |
+  | E3 | `radio-wave-propagation` | Radio Wave Propagation |
+  | E4 | `amateur-practices` | Amateur Practices |
+  | E5 | `electrical-principles` | Electrical Principles |
+  | E6 | `circuit-components` | Circuit Components |
+  | E7 | `practical-circuits` | Practical Circuits |
+  | E8 | `signals-and-emissions` | Signals and Emissions |
+  | E9 | `antennas-and-transmission-lines` | Antennas and Transmission Lines |
+  | E0 | `safety` | Safety |
+
+  Card counts (423 / 454 / 622), ids, order, options, figures and the manifest
+  rows are unchanged; the diff is the added deck-level `tag_definitions` and the
+  added per-card `tags` alone.
 
 ## License
 
