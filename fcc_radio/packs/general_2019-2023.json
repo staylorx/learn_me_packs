@@ -1,4 +1,6 @@
 {
+  "spec": "learn-me-deck-document",
+  "version": 1,
   "deck": "us-general-2019-2023",
   "source_license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -10,6 +12,148 @@
       "fcc-pool:US-General-2019-2023.json"
     ]
   },
+  "tag_definitions": [
+    {
+      "slug": "g0a",
+      "label": "G0A"
+    },
+    {
+      "slug": "g0b",
+      "label": "G0B"
+    },
+    {
+      "slug": "g1a",
+      "label": "G1A"
+    },
+    {
+      "slug": "g1b",
+      "label": "G1B"
+    },
+    {
+      "slug": "g1c",
+      "label": "G1C"
+    },
+    {
+      "slug": "g1d",
+      "label": "G1D"
+    },
+    {
+      "slug": "g1e",
+      "label": "G1E"
+    },
+    {
+      "slug": "g2a",
+      "label": "G2A"
+    },
+    {
+      "slug": "g2b",
+      "label": "G2B"
+    },
+    {
+      "slug": "g2c",
+      "label": "G2C"
+    },
+    {
+      "slug": "g2d",
+      "label": "G2D"
+    },
+    {
+      "slug": "g2e",
+      "label": "G2E"
+    },
+    {
+      "slug": "g3a",
+      "label": "G3A"
+    },
+    {
+      "slug": "g3b",
+      "label": "G3B"
+    },
+    {
+      "slug": "g3c",
+      "label": "G3C"
+    },
+    {
+      "slug": "g4a",
+      "label": "G4A"
+    },
+    {
+      "slug": "g4b",
+      "label": "G4B"
+    },
+    {
+      "slug": "g4c",
+      "label": "G4C"
+    },
+    {
+      "slug": "g4d",
+      "label": "G4D"
+    },
+    {
+      "slug": "g4e",
+      "label": "G4E"
+    },
+    {
+      "slug": "g5a",
+      "label": "G5A"
+    },
+    {
+      "slug": "g5b",
+      "label": "G5B"
+    },
+    {
+      "slug": "g5c",
+      "label": "G5C"
+    },
+    {
+      "slug": "g6a",
+      "label": "G6A"
+    },
+    {
+      "slug": "g6b",
+      "label": "G6B"
+    },
+    {
+      "slug": "g7a",
+      "label": "G7A"
+    },
+    {
+      "slug": "g7b",
+      "label": "G7B"
+    },
+    {
+      "slug": "g7c",
+      "label": "G7C"
+    },
+    {
+      "slug": "g8a",
+      "label": "G8A"
+    },
+    {
+      "slug": "g8b",
+      "label": "G8B"
+    },
+    {
+      "slug": "g8c",
+      "label": "G8C"
+    },
+    {
+      "slug": "g9a",
+      "label": "G9A"
+    },
+    {
+      "slug": "g9b",
+      "label": "G9B"
+    },
+    {
+      "slug": "g9c",
+      "label": "G9C"
+    },
+    {
+      "slug": "g9d",
+      "label": "G9D"
+    }
+  ],
   "cards": [
     {
       "id": "G0A01",
@@ -36,22 +180,25 @@
           "correct": false
         }
       ],
-      "domain": "G0A",
-      "scope": "G0A"
+      "tags": [
+        "g0a"
+      ]
     },
     {
       "id": "G0A02",
       "front": "What property is important in estimating whether an RF signal exceeds the maximum permissible exposure (MPE)?",
       "back": "Its duty cycle\nIts frequency\nIts power density",
-      "domain": "G0A",
-      "scope": "G0A"
+      "tags": [
+        "g0a"
+      ]
     },
     {
       "id": "G0A03",
       "front": "How can you determine that your station complies with FCC RF exposure regulations?",
       "back": "By calculation based on FCC OET Bulletin 65\nBy calculation based on computer modeling\nBy measurement of field strength using calibrated equipment",
-      "domain": "G0A",
-      "scope": "G0A",
+      "tags": [
+        "g0a"
+      ],
       "bok_references": [
         "97.13(c)(1)"
       ]
@@ -81,8 +228,9 @@
           "correct": true
         }
       ],
-      "domain": "G0A",
-      "scope": "G0A"
+      "tags": [
+        "g0a"
+      ]
     },
     {
       "id": "G0A05",
@@ -109,8 +257,9 @@
           "correct": false
         }
       ],
-      "domain": "G0A",
-      "scope": "G0A"
+      "tags": [
+        "g0a"
+      ]
     },
     {
       "id": "G0A06",
@@ -137,8 +286,9 @@
           "correct": true
         }
       ],
-      "domain": "G0A",
-      "scope": "G0A"
+      "tags": [
+        "g0a"
+      ]
     },
     {
       "id": "G0A07",
@@ -165,8 +315,9 @@
           "correct": false
         }
       ],
-      "domain": "G0A",
-      "scope": "G0A"
+      "tags": [
+        "g0a"
+      ]
     },
     {
       "id": "G0A08",
@@ -193,8 +344,9 @@
           "correct": false
         }
       ],
-      "domain": "G0A",
-      "scope": "G0A"
+      "tags": [
+        "g0a"
+      ]
     },
     {
       "id": "G0A09",
@@ -221,8 +373,9 @@
           "correct": false
         }
       ],
-      "domain": "G0A",
-      "scope": "G0A"
+      "tags": [
+        "g0a"
+      ]
     },
     {
       "id": "G0A10",
@@ -249,8 +402,9 @@
           "correct": true
         }
       ],
-      "domain": "G0A",
-      "scope": "G0A"
+      "tags": [
+        "g0a"
+      ]
     },
     {
       "id": "G0A11",
@@ -277,8 +431,9 @@
           "correct": false
         }
       ],
-      "domain": "G0A",
-      "scope": "G0A"
+      "tags": [
+        "g0a"
+      ]
     },
     {
       "id": "G0B01",
@@ -305,8 +460,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B02",
@@ -333,8 +489,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B03",
@@ -361,8 +518,9 @@
           "correct": true
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B04",
@@ -389,8 +547,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B05",
@@ -417,8 +576,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B06",
@@ -445,8 +605,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B07",
@@ -473,8 +634,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B08",
@@ -501,8 +663,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B09",
@@ -529,8 +692,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B10",
@@ -557,8 +721,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B11",
@@ -585,8 +750,9 @@
           "correct": true
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B12",
@@ -613,8 +779,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B13",
@@ -641,8 +808,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G0B14",
@@ -669,8 +837,9 @@
           "correct": false
         }
       ],
-      "domain": "G0B",
-      "scope": "G0B"
+      "tags": [
+        "g0b"
+      ]
     },
     {
       "id": "G1A01",
@@ -697,8 +866,9 @@
           "correct": false
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.301(d)"
       ]
@@ -728,8 +898,9 @@
           "correct": false
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.305"
       ]
@@ -759,8 +930,9 @@
           "correct": false
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.305"
       ]
@@ -790,8 +962,9 @@
           "correct": true
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.303(h)"
       ]
@@ -821,8 +994,9 @@
           "correct": false
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.301(d)"
       ]
@@ -852,8 +1026,9 @@
           "correct": false
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.301(d)"
       ]
@@ -883,8 +1058,9 @@
           "correct": false
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.301(d)"
       ]
@@ -914,8 +1090,9 @@
           "correct": false
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.301(d)"
       ]
@@ -945,8 +1122,9 @@
           "correct": false
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.301(d)"
       ]
@@ -955,8 +1133,9 @@
       "id": "G1A10",
       "front": "What frequency is available to a control operator holding a General class license?",
       "back": "28.020 MHz\n28.350 MHz\n28.550 MHz",
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.301(d)"
       ]
@@ -986,8 +1165,9 @@
           "correct": false
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.301"
       ]
@@ -1017,8 +1197,9 @@
           "correct": false
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.303"
       ]
@@ -1048,8 +1229,9 @@
           "correct": true
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.303(5)(h)(2)(j)"
       ]
@@ -1079,8 +1261,9 @@
           "correct": true
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.301(d)"
       ]
@@ -1110,8 +1293,9 @@
           "correct": true
         }
       ],
-      "domain": "G1A",
-      "scope": "G1A",
+      "tags": [
+        "g1a"
+      ],
       "bok_references": [
         "97.205(b)"
       ]
@@ -1141,8 +1325,9 @@
           "correct": false
         }
       ],
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.15(a)"
       ]
@@ -1172,8 +1357,9 @@
           "correct": true
         }
       ],
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.203(b)"
       ]
@@ -1203,8 +1389,9 @@
           "correct": false
         }
       ],
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.3(a)(9)"
       ]
@@ -1234,8 +1421,9 @@
           "correct": false
         }
       ],
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.113(c)"
       ]
@@ -1265,8 +1453,9 @@
           "correct": false
         }
       ],
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.111((5)(b)"
       ]
@@ -1296,8 +1485,9 @@
           "correct": true
         }
       ],
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.15(b), PRB-1, 101 FCC 2d 952 (1985)"
       ]
@@ -1327,8 +1517,9 @@
           "correct": false
         }
       ],
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.113(a)(4)"
       ]
@@ -1337,8 +1528,9 @@
       "id": "G1B08",
       "front": "When choosing a transmitting frequency, what should you do to comply with good amateur practice?",
       "back": "Ensure that the frequency and mode selected are within your license class privileges\nFollow generally accepted band plans agreed to by the Amateur Radio community\nMonitor the frequency before transmitting",
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.101(a)"
       ]
@@ -1368,8 +1560,9 @@
           "correct": true
         }
       ],
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.203(d)"
       ]
@@ -1399,8 +1592,9 @@
           "correct": false
         }
       ],
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.203(c)"
       ]
@@ -1430,8 +1624,9 @@
           "correct": false
         }
       ],
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.101(a)"
       ]
@@ -1461,8 +1656,9 @@
           "correct": false
         }
       ],
-      "domain": "G1B",
-      "scope": "G1B",
+      "tags": [
+        "g1b"
+      ],
       "bok_references": [
         "97.111(a)(1)"
       ]
@@ -1492,8 +1688,9 @@
           "correct": false
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.313(c)(1)"
       ]
@@ -1523,8 +1720,9 @@
           "correct": false
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.313"
       ]
@@ -1554,8 +1752,9 @@
           "correct": false
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.303(h)(1)"
       ]
@@ -1585,8 +1784,9 @@
           "correct": false
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.313(a)"
       ]
@@ -1616,8 +1816,9 @@
           "correct": false
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.313"
       ]
@@ -1647,8 +1848,9 @@
           "correct": true
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.313"
       ]
@@ -1678,8 +1880,9 @@
           "correct": true
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.305(c), 97.307(f)(3)"
       ]
@@ -1709,8 +1912,9 @@
           "correct": true
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.307(f)(3)"
       ]
@@ -1740,8 +1944,9 @@
           "correct": false
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.305(c) and 97.307(f)(5)"
       ]
@@ -1771,8 +1976,9 @@
           "correct": false
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.305(c) and 97.307(f)(4)"
       ]
@@ -1802,8 +2008,9 @@
           "correct": false
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.305(c) and 97.307(f)(5)"
       ]
@@ -1833,8 +2040,9 @@
           "correct": false
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.303(i)"
       ]
@@ -1864,8 +2072,9 @@
           "correct": false
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.309(a)(4)"
       ]
@@ -1895,8 +2104,9 @@
           "correct": false
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.313(i)"
       ]
@@ -1926,8 +2136,9 @@
           "correct": true
         }
       ],
-      "domain": "G1C",
-      "scope": "G1C",
+      "tags": [
+        "g1c"
+      ],
       "bok_references": [
         "97.313"
       ]
@@ -1957,8 +2168,9 @@
           "correct": false
         }
       ],
-      "domain": "G1D",
-      "scope": "G1D",
+      "tags": [
+        "g1d"
+      ],
       "bok_references": [
         "97.501, 97.505(a)"
       ]
@@ -1988,8 +2200,9 @@
           "correct": false
         }
       ],
-      "domain": "G1D",
-      "scope": "G1D",
+      "tags": [
+        "g1d"
+      ],
       "bok_references": [
         "97.509(b)(3)(i)"
       ]
@@ -2019,8 +2232,9 @@
           "correct": false
         }
       ],
-      "domain": "G1D",
-      "scope": "G1D",
+      "tags": [
+        "g1d"
+      ],
       "bok_references": [
         "97.9(b)"
       ]
@@ -2050,8 +2264,9 @@
           "correct": false
         }
       ],
-      "domain": "G1D",
-      "scope": "G1D",
+      "tags": [
+        "g1d"
+      ],
       "bok_references": [
         "97.509(3)(i)(c)"
       ]
@@ -2081,8 +2296,9 @@
           "correct": true
         }
       ],
-      "domain": "G1D",
-      "scope": "G1D",
+      "tags": [
+        "g1d"
+      ],
       "bok_references": [
         "97.509(b)(3)(i)"
       ]
@@ -2112,8 +2328,9 @@
           "correct": false
         }
       ],
-      "domain": "G1D",
-      "scope": "G1D",
+      "tags": [
+        "g1d"
+      ],
       "bok_references": [
         "97.119(f)(2)"
       ]
@@ -2143,8 +2360,9 @@
           "correct": false
         }
       ],
-      "domain": "G1D",
-      "scope": "G1D",
+      "tags": [
+        "g1d"
+      ],
       "bok_references": [
         "97.509(b)(1)"
       ]
@@ -2174,8 +2392,9 @@
           "correct": false
         }
       ],
-      "domain": "G1D",
-      "scope": "G1D",
+      "tags": [
+        "g1d"
+      ],
       "bok_references": [
         "97.509(b)(3)"
       ]
@@ -2205,8 +2424,9 @@
           "correct": false
         }
       ],
-      "domain": "G1D",
-      "scope": "G1D",
+      "tags": [
+        "g1d"
+      ],
       "bok_references": [
         "97.9(b)"
       ]
@@ -2236,8 +2456,9 @@
           "correct": false
         }
       ],
-      "domain": "G1D",
-      "scope": "G1D",
+      "tags": [
+        "g1d"
+      ],
       "bok_references": [
         "97.509(b)(2)"
       ]
@@ -2267,8 +2488,9 @@
           "correct": true
         }
       ],
-      "domain": "G1D",
-      "scope": "G1D",
+      "tags": [
+        "g1d"
+      ],
       "bok_references": [
         "97.505"
       ]
@@ -2298,8 +2520,9 @@
           "correct": false
         }
       ],
-      "domain": "G1E",
-      "scope": "G1E",
+      "tags": [
+        "g1e"
+      ],
       "bok_references": [
         "97.115(b)(2)"
       ]
@@ -2329,8 +2552,9 @@
           "correct": true
         }
       ],
-      "domain": "G1E",
-      "scope": "G1E",
+      "tags": [
+        "g1e"
+      ],
       "bok_references": [
         "97.205(b)"
       ]
@@ -2360,8 +2584,9 @@
           "correct": false
         }
       ],
-      "domain": "G1E",
-      "scope": "G1E",
+      "tags": [
+        "g1e"
+      ],
       "bok_references": [
         "97.221"
       ]
@@ -2370,8 +2595,9 @@
       "id": "G1E04",
       "front": "What conditions require a licensed Amateur Radio operator to take specific steps to avoid harmful interference to other users or facilities?",
       "back": "When operating within one mile of an FCC Monitoring Station\nWhen using a band where the Amateur Service is secondary\nWhen a station is transmitting spread spectrum emissions",
-      "domain": "G1E",
-      "scope": "G1E",
+      "tags": [
+        "g1e"
+      ],
       "bok_references": [
         "97.13(b), 97.303, 97.311(b)"
       ]
@@ -2401,8 +2627,9 @@
           "correct": false
         }
       ],
-      "domain": "G1E",
-      "scope": "G1E",
+      "tags": [
+        "g1e"
+      ],
       "bok_references": [
         "97.115(a)(2), 97.117"
       ]
@@ -2432,8 +2659,9 @@
           "correct": false
         }
       ],
-      "domain": "G1E",
-      "scope": "G1E",
+      "tags": [
+        "g1e"
+      ],
       "bok_references": [
         "97.301, ITU Radio Regulations"
       ]
@@ -2463,8 +2691,9 @@
           "correct": true
         }
       ],
-      "domain": "G1E",
-      "scope": "G1E",
+      "tags": [
+        "g1e"
+      ],
       "bok_references": [
         "97.111"
       ]
@@ -2494,8 +2723,9 @@
           "correct": false
         }
       ],
-      "domain": "G1E",
-      "scope": "G1E",
+      "tags": [
+        "g1e"
+      ],
       "bok_references": [
         "97.313(j)"
       ]
@@ -2525,8 +2755,9 @@
           "correct": false
         }
       ],
-      "domain": "G1E",
-      "scope": "G1E",
+      "tags": [
+        "g1e"
+      ],
       "bok_references": [
         "97.115"
       ]
@@ -2556,8 +2787,9 @@
           "correct": false
         }
       ],
-      "domain": "G1E",
-      "scope": "G1E",
+      "tags": [
+        "g1e"
+      ],
       "bok_references": [
         "97.101"
       ]
@@ -2587,8 +2819,9 @@
           "correct": true
         }
       ],
-      "domain": "G1E",
-      "scope": "G1E",
+      "tags": [
+        "g1e"
+      ],
       "bok_references": [
         "97.221, 97.305"
       ]
@@ -2618,8 +2851,9 @@
           "correct": false
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2A02",
@@ -2646,8 +2880,9 @@
           "correct": false
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2A03",
@@ -2674,8 +2909,9 @@
           "correct": false
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2A04",
@@ -2702,8 +2938,9 @@
           "correct": false
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2A05",
@@ -2730,8 +2967,9 @@
           "correct": false
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2A06",
@@ -2758,8 +2996,9 @@
           "correct": true
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2A07",
@@ -2786,8 +3025,9 @@
           "correct": false
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2A08",
@@ -2814,8 +3054,9 @@
           "correct": false
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2A09",
@@ -2842,8 +3083,9 @@
           "correct": true
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2A10",
@@ -2870,8 +3112,9 @@
           "correct": false
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2A11",
@@ -2898,8 +3141,9 @@
           "correct": false
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2A12",
@@ -2926,8 +3170,9 @@
           "correct": false
         }
       ],
-      "domain": "G2A",
-      "scope": "G2A"
+      "tags": [
+        "g2a"
+      ]
     },
     {
       "id": "G2B01",
@@ -2954,8 +3199,9 @@
           "correct": false
         }
       ],
-      "domain": "G2B",
-      "scope": "G2B",
+      "tags": [
+        "g2b"
+      ],
       "bok_references": [
         "97.101(b), (c)"
       ]
@@ -2985,8 +3231,9 @@
           "correct": false
         }
       ],
-      "domain": "G2B",
-      "scope": "G2B"
+      "tags": [
+        "g2b"
+      ]
     },
     {
       "id": "G2B03",
@@ -3013,8 +3260,9 @@
           "correct": false
         }
       ],
-      "domain": "G2B",
-      "scope": "G2B"
+      "tags": [
+        "g2b"
+      ]
     },
     {
       "id": "G2B04",
@@ -3041,8 +3289,9 @@
           "correct": false
         }
       ],
-      "domain": "G2B",
-      "scope": "G2B"
+      "tags": [
+        "g2b"
+      ]
     },
     {
       "id": "G2B05",
@@ -3069,8 +3318,9 @@
           "correct": false
         }
       ],
-      "domain": "G2B",
-      "scope": "G2B"
+      "tags": [
+        "g2b"
+      ]
     },
     {
       "id": "G2B06",
@@ -3097,8 +3347,9 @@
           "correct": false
         }
       ],
-      "domain": "G2B",
-      "scope": "G2B"
+      "tags": [
+        "g2b"
+      ]
     },
     {
       "id": "G2B07",
@@ -3125,8 +3376,9 @@
           "correct": false
         }
       ],
-      "domain": "G2B",
-      "scope": "G2B"
+      "tags": [
+        "g2b"
+      ]
     },
     {
       "id": "G2B08",
@@ -3153,8 +3405,9 @@
           "correct": false
         }
       ],
-      "domain": "G2B",
-      "scope": "G2B"
+      "tags": [
+        "g2b"
+      ]
     },
     {
       "id": "G2B09",
@@ -3181,8 +3434,9 @@
           "correct": false
         }
       ],
-      "domain": "G2B",
-      "scope": "G2B",
+      "tags": [
+        "g2b"
+      ],
       "bok_references": [
         "97.407(a)"
       ]
@@ -3212,8 +3466,9 @@
           "correct": false
         }
       ],
-      "domain": "G2B",
-      "scope": "G2B",
+      "tags": [
+        "g2b"
+      ],
       "bok_references": [
         "97.405(b)"
       ]
@@ -3243,8 +3498,9 @@
           "correct": false
         }
       ],
-      "domain": "G2B",
-      "scope": "G2B",
+      "tags": [
+        "g2b"
+      ],
       "bok_references": [
         "97.405"
       ]
@@ -3274,8 +3530,9 @@
           "correct": true
         }
       ],
-      "domain": "G2C",
-      "scope": "G2C"
+      "tags": [
+        "g2c"
+      ]
     },
     {
       "id": "G2C02",
@@ -3302,8 +3559,9 @@
           "correct": false
         }
       ],
-      "domain": "G2C",
-      "scope": "G2C"
+      "tags": [
+        "g2c"
+      ]
     },
     {
       "id": "G2C03",
@@ -3330,8 +3588,9 @@
           "correct": false
         }
       ],
-      "domain": "G2C",
-      "scope": "G2C"
+      "tags": [
+        "g2c"
+      ]
     },
     {
       "id": "G2C04",
@@ -3358,8 +3617,9 @@
           "correct": true
         }
       ],
-      "domain": "G2C",
-      "scope": "G2C"
+      "tags": [
+        "g2c"
+      ]
     },
     {
       "id": "G2C05",
@@ -3386,8 +3646,9 @@
           "correct": false
         }
       ],
-      "domain": "G2C",
-      "scope": "G2C"
+      "tags": [
+        "g2c"
+      ]
     },
     {
       "id": "G2C06",
@@ -3414,8 +3675,9 @@
           "correct": true
         }
       ],
-      "domain": "G2C",
-      "scope": "G2C"
+      "tags": [
+        "g2c"
+      ]
     },
     {
       "id": "G2C07",
@@ -3442,8 +3704,9 @@
           "correct": false
         }
       ],
-      "domain": "G2C",
-      "scope": "G2C"
+      "tags": [
+        "g2c"
+      ]
     },
     {
       "id": "G2C08",
@@ -3470,8 +3733,9 @@
           "correct": false
         }
       ],
-      "domain": "G2C",
-      "scope": "G2C"
+      "tags": [
+        "g2c"
+      ]
     },
     {
       "id": "G2C09",
@@ -3498,8 +3762,9 @@
           "correct": false
         }
       ],
-      "domain": "G2C",
-      "scope": "G2C"
+      "tags": [
+        "g2c"
+      ]
     },
     {
       "id": "G2C10",
@@ -3526,8 +3791,9 @@
           "correct": true
         }
       ],
-      "domain": "G2C",
-      "scope": "G2C"
+      "tags": [
+        "g2c"
+      ]
     },
     {
       "id": "G2C11",
@@ -3554,8 +3820,9 @@
           "correct": true
         }
       ],
-      "domain": "G2C",
-      "scope": "G2C"
+      "tags": [
+        "g2c"
+      ]
     },
     {
       "id": "G2D01",
@@ -3582,8 +3849,9 @@
           "correct": false
         }
       ],
-      "domain": "G2D",
-      "scope": "G2D"
+      "tags": [
+        "g2d"
+      ]
     },
     {
       "id": "G2D02",
@@ -3610,8 +3878,9 @@
           "correct": false
         }
       ],
-      "domain": "G2D",
-      "scope": "G2D"
+      "tags": [
+        "g2d"
+      ]
     },
     {
       "id": "G2D03",
@@ -3638,8 +3907,9 @@
           "correct": false
         }
       ],
-      "domain": "G2D",
-      "scope": "G2D"
+      "tags": [
+        "g2d"
+      ]
     },
     {
       "id": "G2D04",
@@ -3666,8 +3936,9 @@
           "correct": false
         }
       ],
-      "domain": "G2D",
-      "scope": "G2D"
+      "tags": [
+        "g2d"
+      ]
     },
     {
       "id": "G2D05",
@@ -3694,8 +3965,9 @@
           "correct": false
         }
       ],
-      "domain": "G2D",
-      "scope": "G2D"
+      "tags": [
+        "g2d"
+      ]
     },
     {
       "id": "G2D06",
@@ -3722,8 +3994,9 @@
           "correct": false
         }
       ],
-      "domain": "G2D",
-      "scope": "G2D"
+      "tags": [
+        "g2d"
+      ]
     },
     {
       "id": "G2D07",
@@ -3750,8 +4023,9 @@
           "correct": true
         }
       ],
-      "domain": "G2D",
-      "scope": "G2D"
+      "tags": [
+        "g2d"
+      ]
     },
     {
       "id": "G2D08",
@@ -3778,8 +4052,9 @@
           "correct": true
         }
       ],
-      "domain": "G2D",
-      "scope": "G2D"
+      "tags": [
+        "g2d"
+      ]
     },
     {
       "id": "G2D09",
@@ -3806,8 +4081,9 @@
           "correct": false
         }
       ],
-      "domain": "G2D",
-      "scope": "G2D"
+      "tags": [
+        "g2d"
+      ]
     },
     {
       "id": "G2D10",
@@ -3834,8 +4110,9 @@
           "correct": false
         }
       ],
-      "domain": "G2D",
-      "scope": "G2D"
+      "tags": [
+        "g2d"
+      ]
     },
     {
       "id": "G2D11",
@@ -3862,8 +4139,9 @@
           "correct": true
         }
       ],
-      "domain": "G2D",
-      "scope": "G2D"
+      "tags": [
+        "g2d"
+      ]
     },
     {
       "id": "G2E01",
@@ -3890,8 +4168,9 @@
           "correct": true
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E02",
@@ -3918,15 +4197,17 @@
           "correct": false
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E03",
       "front": "What symptoms may result from other signals interfering with a PACTOR or WINMOR transmission?",
       "back": "Frequent retries or timeouts\nLong pauses in message transmission\nFailure to establish a connection between stations",
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E04",
@@ -3953,8 +4234,9 @@
           "correct": false
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E05",
@@ -3981,8 +4263,9 @@
           "correct": false
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E06",
@@ -4009,8 +4292,9 @@
           "correct": false
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E07",
@@ -4037,8 +4321,9 @@
           "correct": false
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E08",
@@ -4065,8 +4350,9 @@
           "correct": true
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E09",
@@ -4093,8 +4379,9 @@
           "correct": false
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E10",
@@ -4121,8 +4408,9 @@
           "correct": true
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E11",
@@ -4149,8 +4437,9 @@
           "correct": true
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E12",
@@ -4177,8 +4466,9 @@
           "correct": true
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E13",
@@ -4205,15 +4495,17 @@
           "correct": false
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E14",
       "front": "What could be wrong if you cannot decode an RTTY or other FSK signal even though it is apparently tuned in properly?",
       "back": "The mark and space frequencies may be reversed\nYou may have selected the wrong baud rate\nYou may be listening on the wrong sideband",
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G2E15",
@@ -4240,8 +4532,9 @@
           "correct": false
         }
       ],
-      "domain": "G2E",
-      "scope": "G2E"
+      "tags": [
+        "g2e"
+      ]
     },
     {
       "id": "G3A01",
@@ -4268,8 +4561,9 @@
           "correct": false
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A02",
@@ -4296,8 +4590,9 @@
           "correct": false
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A03",
@@ -4324,8 +4619,9 @@
           "correct": false
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A04",
@@ -4352,8 +4648,9 @@
           "correct": true
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A05",
@@ -4380,8 +4677,9 @@
           "correct": true
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A06",
@@ -4408,8 +4706,9 @@
           "correct": true
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A07",
@@ -4436,8 +4735,9 @@
           "correct": true
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A08",
@@ -4464,8 +4764,9 @@
           "correct": false
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A09",
@@ -4492,8 +4793,9 @@
           "correct": false
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A10",
@@ -4520,8 +4822,9 @@
           "correct": false
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A11",
@@ -4548,8 +4851,9 @@
           "correct": true
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A12",
@@ -4576,8 +4880,9 @@
           "correct": false
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A13",
@@ -4604,8 +4909,9 @@
           "correct": false
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3A14",
@@ -4632,8 +4938,9 @@
           "correct": false
         }
       ],
-      "domain": "G3A",
-      "scope": "G3A"
+      "tags": [
+        "g3a"
+      ]
     },
     {
       "id": "G3B01",
@@ -4660,15 +4967,17 @@
           "correct": true
         }
       ],
-      "domain": "G3B",
-      "scope": "G3B"
+      "tags": [
+        "g3b"
+      ]
     },
     {
       "id": "G3B02",
       "front": "What factors affect the MUF?",
       "back": "Path distance and location\nTime of day and season\nSolar radiation and ionospheric disturbances",
-      "domain": "G3B",
-      "scope": "G3B"
+      "tags": [
+        "g3b"
+      ]
     },
     {
       "id": "G3B03",
@@ -4695,8 +5004,9 @@
           "correct": false
         }
       ],
-      "domain": "G3B",
-      "scope": "G3B"
+      "tags": [
+        "g3b"
+      ]
     },
     {
       "id": "G3B04",
@@ -4723,8 +5033,9 @@
           "correct": false
         }
       ],
-      "domain": "G3B",
-      "scope": "G3B"
+      "tags": [
+        "g3b"
+      ]
     },
     {
       "id": "G3B05",
@@ -4751,8 +5062,9 @@
           "correct": false
         }
       ],
-      "domain": "G3B",
-      "scope": "G3B"
+      "tags": [
+        "g3b"
+      ]
     },
     {
       "id": "G3B06",
@@ -4779,8 +5091,9 @@
           "correct": false
         }
       ],
-      "domain": "G3B",
-      "scope": "G3B"
+      "tags": [
+        "g3b"
+      ]
     },
     {
       "id": "G3B07",
@@ -4807,8 +5120,9 @@
           "correct": false
         }
       ],
-      "domain": "G3B",
-      "scope": "G3B"
+      "tags": [
+        "g3b"
+      ]
     },
     {
       "id": "G3B08",
@@ -4835,8 +5149,9 @@
           "correct": false
         }
       ],
-      "domain": "G3B",
-      "scope": "G3B"
+      "tags": [
+        "g3b"
+      ]
     },
     {
       "id": "G3B09",
@@ -4863,8 +5178,9 @@
           "correct": false
         }
       ],
-      "domain": "G3B",
-      "scope": "G3B"
+      "tags": [
+        "g3b"
+      ]
     },
     {
       "id": "G3B10",
@@ -4891,8 +5207,9 @@
           "correct": false
         }
       ],
-      "domain": "G3B",
-      "scope": "G3B"
+      "tags": [
+        "g3b"
+      ]
     },
     {
       "id": "G3B11",
@@ -4919,8 +5236,9 @@
           "correct": false
         }
       ],
-      "domain": "G3B",
-      "scope": "G3B"
+      "tags": [
+        "g3b"
+      ]
     },
     {
       "id": "G3C01",
@@ -4947,8 +5265,9 @@
           "correct": false
         }
       ],
-      "domain": "G3C",
-      "scope": "G3C"
+      "tags": [
+        "g3c"
+      ]
     },
     {
       "id": "G3C02",
@@ -4975,8 +5294,9 @@
           "correct": false
         }
       ],
-      "domain": "G3C",
-      "scope": "G3C"
+      "tags": [
+        "g3c"
+      ]
     },
     {
       "id": "G3C03",
@@ -5003,8 +5323,9 @@
           "correct": false
         }
       ],
-      "domain": "G3C",
-      "scope": "G3C"
+      "tags": [
+        "g3c"
+      ]
     },
     {
       "id": "G3C04",
@@ -5031,8 +5352,9 @@
           "correct": true
         }
       ],
-      "domain": "G3C",
-      "scope": "G3C"
+      "tags": [
+        "g3c"
+      ]
     },
     {
       "id": "G3C05",
@@ -5059,8 +5381,9 @@
           "correct": false
         }
       ],
-      "domain": "G3C",
-      "scope": "G3C"
+      "tags": [
+        "g3c"
+      ]
     },
     {
       "id": "G3C06",
@@ -5087,8 +5410,9 @@
           "correct": false
         }
       ],
-      "domain": "G3C",
-      "scope": "G3C"
+      "tags": [
+        "g3c"
+      ]
     },
     {
       "id": "G3C07",
@@ -5115,8 +5439,9 @@
           "correct": true
         }
       ],
-      "domain": "G3C",
-      "scope": "G3C"
+      "tags": [
+        "g3c"
+      ]
     },
     {
       "id": "G3C08",
@@ -5143,8 +5468,9 @@
           "correct": false
         }
       ],
-      "domain": "G3C",
-      "scope": "G3C"
+      "tags": [
+        "g3c"
+      ]
     },
     {
       "id": "G3C09",
@@ -5171,8 +5497,9 @@
           "correct": false
         }
       ],
-      "domain": "G3C",
-      "scope": "G3C"
+      "tags": [
+        "g3c"
+      ]
     },
     {
       "id": "G3C10",
@@ -5199,8 +5526,9 @@
           "correct": false
         }
       ],
-      "domain": "G3C",
-      "scope": "G3C"
+      "tags": [
+        "g3c"
+      ]
     },
     {
       "id": "G3C11",
@@ -5227,8 +5555,9 @@
           "correct": true
         }
       ],
-      "domain": "G3C",
-      "scope": "G3C"
+      "tags": [
+        "g3c"
+      ]
     },
     {
       "id": "G4A01",
@@ -5255,8 +5584,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A02",
@@ -5283,8 +5613,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A03",
@@ -5311,8 +5642,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A04",
@@ -5339,8 +5671,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A05",
@@ -5367,8 +5700,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A06",
@@ -5395,8 +5729,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A07",
@@ -5423,8 +5758,9 @@
           "correct": true
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A08",
@@ -5451,8 +5787,9 @@
           "correct": true
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A09",
@@ -5479,8 +5816,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A10",
@@ -5507,8 +5845,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A11",
@@ -5535,8 +5874,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A12",
@@ -5563,8 +5903,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A13",
@@ -5591,8 +5932,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A14",
@@ -5619,15 +5961,17 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A15",
       "front": "What can be a symptom of transmitted RF being picked up by an audio cable carrying AFSK data signals between a computer and a transceiver?",
       "back": "The VOX circuit does not un-key the transmitter\nThe transmitter signal is distorted\nFrequent connection timeouts",
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A16",
@@ -5654,8 +5998,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4A17",
@@ -5682,8 +6027,9 @@
           "correct": false
         }
       ],
-      "domain": "G4A",
-      "scope": "G4A"
+      "tags": [
+        "g4a"
+      ]
     },
     {
       "id": "G4B01",
@@ -5710,8 +6056,9 @@
           "correct": true
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B02",
@@ -5738,8 +6085,9 @@
           "correct": true
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B03",
@@ -5766,8 +6114,9 @@
           "correct": false
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B04",
@@ -5794,8 +6143,9 @@
           "correct": true
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B05",
@@ -5822,8 +6172,9 @@
           "correct": true
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B06",
@@ -5850,8 +6201,9 @@
           "correct": false
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B07",
@@ -5878,8 +6230,9 @@
           "correct": false
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B08",
@@ -5906,8 +6259,9 @@
           "correct": false
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B09",
@@ -5934,8 +6288,9 @@
           "correct": false
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B10",
@@ -5962,8 +6317,9 @@
           "correct": false
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B11",
@@ -5990,8 +6346,9 @@
           "correct": false
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B12",
@@ -6018,8 +6375,9 @@
           "correct": false
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B13",
@@ -6046,8 +6404,9 @@
           "correct": false
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B14",
@@ -6074,8 +6433,9 @@
           "correct": true
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4B15",
@@ -6102,8 +6462,9 @@
           "correct": false
         }
       ],
-      "domain": "G4B",
-      "scope": "G4B"
+      "tags": [
+        "g4b"
+      ]
     },
     {
       "id": "G4C01",
@@ -6130,8 +6491,9 @@
           "correct": false
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C02",
@@ -6158,8 +6520,9 @@
           "correct": false
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C03",
@@ -6186,8 +6549,9 @@
           "correct": false
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C04",
@@ -6214,8 +6578,9 @@
           "correct": false
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C05",
@@ -6242,8 +6607,9 @@
           "correct": true
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C06",
@@ -6270,8 +6636,9 @@
           "correct": false
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C07",
@@ -6298,8 +6665,9 @@
           "correct": true
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C08",
@@ -6326,8 +6694,9 @@
           "correct": false
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C09",
@@ -6354,8 +6723,9 @@
           "correct": true
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C10",
@@ -6382,8 +6752,9 @@
           "correct": false
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C11",
@@ -6410,8 +6781,9 @@
           "correct": false
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C12",
@@ -6438,8 +6810,9 @@
           "correct": false
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4C13",
@@ -6466,8 +6839,9 @@
           "correct": true
         }
       ],
-      "domain": "G4C",
-      "scope": "G4C"
+      "tags": [
+        "g4c"
+      ]
     },
     {
       "id": "G4D01",
@@ -6494,8 +6868,9 @@
           "correct": false
         }
       ],
-      "domain": "G4D",
-      "scope": "G4D"
+      "tags": [
+        "g4d"
+      ]
     },
     {
       "id": "G4D02",
@@ -6522,15 +6897,17 @@
           "correct": false
         }
       ],
-      "domain": "G4D",
-      "scope": "G4D"
+      "tags": [
+        "g4d"
+      ]
     },
     {
       "id": "G4D03",
       "front": "What can be the result of an incorrectly adjusted speech processor?",
       "back": "Distorted speech\nSplatter\nExcessive background pickup",
-      "domain": "G4D",
-      "scope": "G4D"
+      "tags": [
+        "g4d"
+      ]
     },
     {
       "id": "G4D04",
@@ -6557,8 +6934,9 @@
           "correct": false
         }
       ],
-      "domain": "G4D",
-      "scope": "G4D"
+      "tags": [
+        "g4d"
+      ]
     },
     {
       "id": "G4D05",
@@ -6585,8 +6963,9 @@
           "correct": true
         }
       ],
-      "domain": "G4D",
-      "scope": "G4D"
+      "tags": [
+        "g4d"
+      ]
     },
     {
       "id": "G4D06",
@@ -6613,8 +6992,9 @@
           "correct": false
         }
       ],
-      "domain": "G4D",
-      "scope": "G4D"
+      "tags": [
+        "g4d"
+      ]
     },
     {
       "id": "G4D07",
@@ -6641,8 +7021,9 @@
           "correct": false
         }
       ],
-      "domain": "G4D",
-      "scope": "G4D"
+      "tags": [
+        "g4d"
+      ]
     },
     {
       "id": "G4D08",
@@ -6669,8 +7050,9 @@
           "correct": false
         }
       ],
-      "domain": "G4D",
-      "scope": "G4D"
+      "tags": [
+        "g4d"
+      ]
     },
     {
       "id": "G4D09",
@@ -6697,8 +7079,9 @@
           "correct": false
         }
       ],
-      "domain": "G4D",
-      "scope": "G4D"
+      "tags": [
+        "g4d"
+      ]
     },
     {
       "id": "G4D10",
@@ -6725,8 +7108,9 @@
           "correct": false
         }
       ],
-      "domain": "G4D",
-      "scope": "G4D"
+      "tags": [
+        "g4d"
+      ]
     },
     {
       "id": "G4D11",
@@ -6753,8 +7137,9 @@
           "correct": false
         }
       ],
-      "domain": "G4D",
-      "scope": "G4D"
+      "tags": [
+        "g4d"
+      ]
     },
     {
       "id": "G4E01",
@@ -6781,8 +7166,9 @@
           "correct": false
         }
       ],
-      "domain": "G4E",
-      "scope": "G4E"
+      "tags": [
+        "g4e"
+      ]
     },
     {
       "id": "G4E02",
@@ -6809,8 +7195,9 @@
           "correct": true
         }
       ],
-      "domain": "G4E",
-      "scope": "G4E"
+      "tags": [
+        "g4e"
+      ]
     },
     {
       "id": "G4E03",
@@ -6837,8 +7224,9 @@
           "correct": false
         }
       ],
-      "domain": "G4E",
-      "scope": "G4E"
+      "tags": [
+        "g4e"
+      ]
     },
     {
       "id": "G4E04",
@@ -6865,8 +7253,9 @@
           "correct": false
         }
       ],
-      "domain": "G4E",
-      "scope": "G4E"
+      "tags": [
+        "g4e"
+      ]
     },
     {
       "id": "G4E05",
@@ -6893,8 +7282,9 @@
           "correct": false
         }
       ],
-      "domain": "G4E",
-      "scope": "G4E"
+      "tags": [
+        "g4e"
+      ]
     },
     {
       "id": "G4E06",
@@ -6921,15 +7311,17 @@
           "correct": false
         }
       ],
-      "domain": "G4E",
-      "scope": "G4E"
+      "tags": [
+        "g4e"
+      ]
     },
     {
       "id": "G4E07",
       "front": "What may cause receive interference in a radio installed in a vehicle?",
       "back": "The battery charging system\nThe fuel delivery system\nThe vehicle control computer",
-      "domain": "G4E",
-      "scope": "G4E"
+      "tags": [
+        "g4e"
+      ]
     },
     {
       "id": "G4E08",
@@ -6956,8 +7348,9 @@
           "correct": false
         }
       ],
-      "domain": "G4E",
-      "scope": "G4E"
+      "tags": [
+        "g4e"
+      ]
     },
     {
       "id": "G4E09",
@@ -6984,8 +7377,9 @@
           "correct": false
         }
       ],
-      "domain": "G4E",
-      "scope": "G4E"
+      "tags": [
+        "g4e"
+      ]
     },
     {
       "id": "G4E10",
@@ -7012,8 +7406,9 @@
           "correct": false
         }
       ],
-      "domain": "G4E",
-      "scope": "G4E"
+      "tags": [
+        "g4e"
+      ]
     },
     {
       "id": "G4E11",
@@ -7040,8 +7435,9 @@
           "correct": false
         }
       ],
-      "domain": "G4E",
-      "scope": "G4E"
+      "tags": [
+        "g4e"
+      ]
     },
     {
       "id": "G5A01",
@@ -7068,8 +7464,9 @@
           "correct": false
         }
       ],
-      "domain": "G5A",
-      "scope": "G5A"
+      "tags": [
+        "g5a"
+      ]
     },
     {
       "id": "G5A02",
@@ -7096,8 +7493,9 @@
           "correct": false
         }
       ],
-      "domain": "G5A",
-      "scope": "G5A"
+      "tags": [
+        "g5a"
+      ]
     },
     {
       "id": "G5A03",
@@ -7124,8 +7522,9 @@
           "correct": true
         }
       ],
-      "domain": "G5A",
-      "scope": "G5A"
+      "tags": [
+        "g5a"
+      ]
     },
     {
       "id": "G5A04",
@@ -7152,8 +7551,9 @@
           "correct": false
         }
       ],
-      "domain": "G5A",
-      "scope": "G5A"
+      "tags": [
+        "g5a"
+      ]
     },
     {
       "id": "G5A05",
@@ -7180,8 +7580,9 @@
           "correct": true
         }
       ],
-      "domain": "G5A",
-      "scope": "G5A"
+      "tags": [
+        "g5a"
+      ]
     },
     {
       "id": "G5A06",
@@ -7208,8 +7609,9 @@
           "correct": false
         }
       ],
-      "domain": "G5A",
-      "scope": "G5A"
+      "tags": [
+        "g5a"
+      ]
     },
     {
       "id": "G5A07",
@@ -7236,8 +7638,9 @@
           "correct": true
         }
       ],
-      "domain": "G5A",
-      "scope": "G5A"
+      "tags": [
+        "g5a"
+      ]
     },
     {
       "id": "G5A08",
@@ -7264,8 +7667,9 @@
           "correct": false
         }
       ],
-      "domain": "G5A",
-      "scope": "G5A"
+      "tags": [
+        "g5a"
+      ]
     },
     {
       "id": "G5A09",
@@ -7292,15 +7696,17 @@
           "correct": false
         }
       ],
-      "domain": "G5A",
-      "scope": "G5A"
+      "tags": [
+        "g5a"
+      ]
     },
     {
       "id": "G5A10",
       "front": "What devices can be used for impedance matching at radio frequencies?",
       "back": "A transformer\nA Pi-network\nA length of transmission line",
-      "domain": "G5A",
-      "scope": "G5A"
+      "tags": [
+        "g5a"
+      ]
     },
     {
       "id": "G5A11",
@@ -7327,8 +7733,9 @@
           "correct": false
         }
       ],
-      "domain": "G5A",
-      "scope": "G5A"
+      "tags": [
+        "g5a"
+      ]
     },
     {
       "id": "G5B01",
@@ -7355,8 +7762,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B02",
@@ -7383,8 +7791,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B03",
@@ -7411,8 +7820,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B04",
@@ -7439,8 +7849,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B05",
@@ -7467,8 +7878,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B06",
@@ -7495,8 +7907,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B07",
@@ -7523,8 +7936,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B08",
@@ -7551,8 +7965,9 @@
           "correct": true
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B09",
@@ -7579,8 +7994,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B10",
@@ -7607,8 +8023,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B11",
@@ -7635,8 +8052,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B12",
@@ -7663,8 +8081,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B13",
@@ -7691,8 +8110,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5B14",
@@ -7719,8 +8139,9 @@
           "correct": false
         }
       ],
-      "domain": "G5B",
-      "scope": "G5B"
+      "tags": [
+        "g5b"
+      ]
     },
     {
       "id": "G5C01",
@@ -7747,8 +8168,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C02",
@@ -7775,8 +8197,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C03",
@@ -7803,8 +8226,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C04",
@@ -7831,8 +8255,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C05",
@@ -7859,8 +8284,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C06",
@@ -7887,8 +8313,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C07",
@@ -7915,8 +8342,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C08",
@@ -7943,8 +8371,9 @@
           "correct": true
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C09",
@@ -7971,8 +8400,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C10",
@@ -7999,8 +8429,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C11",
@@ -8027,8 +8458,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C12",
@@ -8055,8 +8487,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C13",
@@ -8083,8 +8516,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C14",
@@ -8111,8 +8545,9 @@
           "correct": true
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C15",
@@ -8139,8 +8574,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C16",
@@ -8167,8 +8603,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C17",
@@ -8195,8 +8632,9 @@
           "correct": false
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G5C18",
@@ -8223,8 +8661,9 @@
           "correct": true
         }
       ],
-      "domain": "G5C",
-      "scope": "G5C"
+      "tags": [
+        "g5c"
+      ]
     },
     {
       "id": "G6A01",
@@ -8251,8 +8690,9 @@
           "correct": false
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A02",
@@ -8279,8 +8719,9 @@
           "correct": false
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A03",
@@ -8307,8 +8748,9 @@
           "correct": false
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A04",
@@ -8335,8 +8777,9 @@
           "correct": false
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A05",
@@ -8363,8 +8806,9 @@
           "correct": false
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A06",
@@ -8391,8 +8835,9 @@
           "correct": false
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A07",
@@ -8419,15 +8864,17 @@
           "correct": false
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A08",
       "front": "What is an advantage of using a ferrite core toroidal inductor?",
       "back": "Large values of inductance may be obtained\nThe magnetic properties of the core may be optimized for a specific range of frequencies\nMost of the magnetic field is contained in the core",
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A09",
@@ -8454,8 +8901,9 @@
           "correct": false
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A10",
@@ -8482,8 +8930,9 @@
           "correct": false
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A11",
@@ -8510,8 +8959,9 @@
           "correct": false
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A12",
@@ -8538,15 +8988,17 @@
           "correct": false
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A13",
       "front": "Why is the polarity of applied voltages important for polarized capacitors?",
       "back": "Incorrect polarity can cause the capacitor to short-circuit\nReverse voltages can destroy the dielectric layer of an electrolytic capacitor\nThe capacitor could overheat and explode",
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6A14",
@@ -8573,8 +9025,9 @@
           "correct": true
         }
       ],
-      "domain": "G6A",
-      "scope": "G6A"
+      "tags": [
+        "g6a"
+      ]
     },
     {
       "id": "G6B01",
@@ -8601,8 +9054,9 @@
           "correct": false
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B02",
@@ -8629,8 +9083,9 @@
           "correct": false
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B03",
@@ -8657,8 +9112,9 @@
           "correct": false
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B04",
@@ -8685,8 +9141,9 @@
           "correct": false
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B05",
@@ -8713,8 +9170,9 @@
           "correct": false
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B06",
@@ -8741,8 +9199,9 @@
           "correct": true
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B07",
@@ -8769,8 +9228,9 @@
           "correct": false
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B08",
@@ -8797,8 +9257,9 @@
           "correct": true
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B09",
@@ -8825,8 +9286,9 @@
           "correct": false
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B10",
@@ -8853,8 +9315,9 @@
           "correct": false
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B11",
@@ -8881,8 +9344,9 @@
           "correct": false
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B12",
@@ -8909,8 +9373,9 @@
           "correct": false
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G6B13",
@@ -8937,8 +9402,9 @@
           "correct": false
         }
       ],
-      "domain": "G6B",
-      "scope": "G6B"
+      "tags": [
+        "g6b"
+      ]
     },
     {
       "id": "G7A01",
@@ -8965,8 +9431,9 @@
           "correct": false
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A"
+      "tags": [
+        "g7a"
+      ]
     },
     {
       "id": "G7A02",
@@ -8993,8 +9460,9 @@
           "correct": true
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A"
+      "tags": [
+        "g7a"
+      ]
     },
     {
       "id": "G7A03",
@@ -9021,8 +9489,9 @@
           "correct": false
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A"
+      "tags": [
+        "g7a"
+      ]
     },
     {
       "id": "G7A04",
@@ -9049,8 +9518,9 @@
           "correct": false
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A"
+      "tags": [
+        "g7a"
+      ]
     },
     {
       "id": "G7A05",
@@ -9077,8 +9547,9 @@
           "correct": false
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A"
+      "tags": [
+        "g7a"
+      ]
     },
     {
       "id": "G7A06",
@@ -9105,8 +9576,9 @@
           "correct": true
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A"
+      "tags": [
+        "g7a"
+      ]
     },
     {
       "id": "G7A07",
@@ -9133,8 +9605,9 @@
           "correct": false
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A"
+      "tags": [
+        "g7a"
+      ]
     },
     {
       "id": "G7A08",
@@ -9161,8 +9634,9 @@
           "correct": false
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A"
+      "tags": [
+        "g7a"
+      ]
     },
     {
       "id": "G7A09",
@@ -9198,8 +9672,9 @@
           "correct": false
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A",
+      "tags": [
+        "g7a"
+      ],
       "figure_dependent": true
     },
     {
@@ -9236,8 +9711,9 @@
           "correct": true
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A",
+      "tags": [
+        "g7a"
+      ],
       "figure_dependent": true
     },
     {
@@ -9274,8 +9750,9 @@
           "correct": false
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A",
+      "tags": [
+        "g7a"
+      ],
       "figure_dependent": true
     },
     {
@@ -9312,8 +9789,9 @@
           "correct": false
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A",
+      "tags": [
+        "g7a"
+      ],
       "figure_dependent": true
     },
     {
@@ -9350,8 +9828,9 @@
           "correct": false
         }
       ],
-      "domain": "G7A",
-      "scope": "G7A",
+      "tags": [
+        "g7a"
+      ],
       "figure_dependent": true
     },
     {
@@ -9379,8 +9858,9 @@
           "correct": false
         }
       ],
-      "domain": "G7B",
-      "scope": "G7B"
+      "tags": [
+        "g7b"
+      ]
     },
     {
       "id": "G7B02",
@@ -9407,8 +9887,9 @@
           "correct": true
         }
       ],
-      "domain": "G7B",
-      "scope": "G7B"
+      "tags": [
+        "g7b"
+      ]
     },
     {
       "id": "G7B03",
@@ -9435,8 +9916,9 @@
           "correct": false
         }
       ],
-      "domain": "G7B",
-      "scope": "G7B"
+      "tags": [
+        "g7b"
+      ]
     },
     {
       "id": "G7B04",
@@ -9463,8 +9945,9 @@
           "correct": false
         }
       ],
-      "domain": "G7B",
-      "scope": "G7B"
+      "tags": [
+        "g7b"
+      ]
     },
     {
       "id": "G7B05",
@@ -9491,8 +9974,9 @@
           "correct": false
         }
       ],
-      "domain": "G7B",
-      "scope": "G7B"
+      "tags": [
+        "g7b"
+      ]
     },
     {
       "id": "G7B06",
@@ -9519,8 +10003,9 @@
           "correct": false
         }
       ],
-      "domain": "G7B",
-      "scope": "G7B"
+      "tags": [
+        "g7b"
+      ]
     },
     {
       "id": "G7B07",
@@ -9547,8 +10032,9 @@
           "correct": true
         }
       ],
-      "domain": "G7B",
-      "scope": "G7B"
+      "tags": [
+        "g7b"
+      ]
     },
     {
       "id": "G7B08",
@@ -9575,8 +10061,9 @@
           "correct": false
         }
       ],
-      "domain": "G7B",
-      "scope": "G7B"
+      "tags": [
+        "g7b"
+      ]
     },
     {
       "id": "G7B09",
@@ -9603,8 +10090,9 @@
           "correct": false
         }
       ],
-      "domain": "G7B",
-      "scope": "G7B"
+      "tags": [
+        "g7b"
+      ]
     },
     {
       "id": "G7B10",
@@ -9631,8 +10119,9 @@
           "correct": false
         }
       ],
-      "domain": "G7B",
-      "scope": "G7B"
+      "tags": [
+        "g7b"
+      ]
     },
     {
       "id": "G7B11",
@@ -9659,8 +10148,9 @@
           "correct": false
         }
       ],
-      "domain": "G7B",
-      "scope": "G7B"
+      "tags": [
+        "g7b"
+      ]
     },
     {
       "id": "G7C01",
@@ -9687,8 +10177,9 @@
           "correct": false
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C02",
@@ -9715,8 +10206,9 @@
           "correct": true
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C03",
@@ -9743,8 +10235,9 @@
           "correct": false
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C04",
@@ -9771,8 +10264,9 @@
           "correct": true
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C05",
@@ -9799,8 +10293,9 @@
           "correct": true
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C06",
@@ -9827,8 +10322,9 @@
           "correct": false
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C07",
@@ -9855,8 +10351,9 @@
           "correct": false
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C08",
@@ -9883,8 +10380,9 @@
           "correct": true
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C09",
@@ -9911,8 +10409,9 @@
           "correct": false
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C10",
@@ -9939,8 +10438,9 @@
           "correct": false
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C11",
@@ -9967,8 +10467,9 @@
           "correct": false
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C12",
@@ -9995,8 +10496,9 @@
           "correct": false
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C13",
@@ -10023,8 +10525,9 @@
           "correct": true
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C14",
@@ -10051,8 +10554,9 @@
           "correct": false
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C15",
@@ -10079,8 +10583,9 @@
           "correct": false
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G7C16",
@@ -10107,8 +10612,9 @@
           "correct": false
         }
       ],
-      "domain": "G7C",
-      "scope": "G7C"
+      "tags": [
+        "g7c"
+      ]
     },
     {
       "id": "G8A01",
@@ -10135,8 +10641,9 @@
           "correct": false
         }
       ],
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8A02",
@@ -10163,8 +10670,9 @@
           "correct": false
         }
       ],
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8A03",
@@ -10191,8 +10699,9 @@
           "correct": true
         }
       ],
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8A04",
@@ -10219,8 +10728,9 @@
           "correct": false
         }
       ],
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8A05",
@@ -10247,15 +10757,17 @@
           "correct": true
         }
       ],
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8A06",
       "front": "What is characteristic of QPSK31?",
       "back": "It is sideband sensitive\nIts encoding provides error correction\nIts bandwidth is approximately the same as BPSK31",
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8A07",
@@ -10282,8 +10794,9 @@
           "correct": false
         }
       ],
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8A08",
@@ -10310,8 +10823,9 @@
           "correct": true
         }
       ],
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8A09",
@@ -10338,8 +10852,9 @@
           "correct": false
         }
       ],
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8A10",
@@ -10366,8 +10881,9 @@
           "correct": false
         }
       ],
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8A11",
@@ -10394,8 +10910,9 @@
           "correct": false
         }
       ],
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8A12",
@@ -10422,8 +10939,9 @@
           "correct": false
         }
       ],
-      "domain": "G8A",
-      "scope": "G8A"
+      "tags": [
+        "g8a"
+      ]
     },
     {
       "id": "G8B01",
@@ -10450,8 +10968,9 @@
           "correct": false
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8B02",
@@ -10478,8 +10997,9 @@
           "correct": false
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8B03",
@@ -10506,8 +11026,9 @@
           "correct": false
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8B04",
@@ -10534,8 +11055,9 @@
           "correct": true
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8B05",
@@ -10562,8 +11084,9 @@
           "correct": true
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8B06",
@@ -10590,8 +11113,9 @@
           "correct": true
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8B07",
@@ -10618,8 +11142,9 @@
           "correct": false
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8B08",
@@ -10646,8 +11171,9 @@
           "correct": false
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8B09",
@@ -10674,8 +11200,9 @@
           "correct": true
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8B10",
@@ -10702,8 +11229,9 @@
           "correct": false
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8B11",
@@ -10730,8 +11258,9 @@
           "correct": false
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8B12",
@@ -10758,8 +11287,9 @@
           "correct": false
         }
       ],
-      "domain": "G8B",
-      "scope": "G8B"
+      "tags": [
+        "g8b"
+      ]
     },
     {
       "id": "G8C01",
@@ -10786,8 +11316,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C02",
@@ -10814,8 +11345,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C03",
@@ -10842,8 +11374,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C04",
@@ -10870,8 +11403,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C05",
@@ -10898,8 +11432,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C06",
@@ -10926,8 +11461,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C07",
@@ -10954,8 +11490,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C08",
@@ -10982,8 +11519,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C09",
@@ -11010,8 +11548,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C10",
@@ -11038,8 +11577,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C11",
@@ -11066,8 +11606,9 @@
           "correct": true
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C12",
@@ -11094,8 +11635,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C13",
@@ -11122,8 +11664,9 @@
           "correct": true
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G8C14",
@@ -11150,8 +11693,9 @@
           "correct": false
         }
       ],
-      "domain": "G8C",
-      "scope": "G8C"
+      "tags": [
+        "g8c"
+      ]
     },
     {
       "id": "G9A01",
@@ -11178,8 +11722,9 @@
           "correct": false
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A02",
@@ -11206,8 +11751,9 @@
           "correct": false
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A03",
@@ -11234,8 +11780,9 @@
           "correct": true
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A04",
@@ -11262,8 +11809,9 @@
           "correct": false
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A05",
@@ -11290,8 +11838,9 @@
           "correct": false
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A06",
@@ -11318,8 +11867,9 @@
           "correct": true
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A07",
@@ -11346,8 +11896,9 @@
           "correct": true
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A08",
@@ -11374,8 +11925,9 @@
           "correct": false
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A09",
@@ -11402,8 +11954,9 @@
           "correct": false
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A10",
@@ -11430,8 +11983,9 @@
           "correct": true
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A11",
@@ -11458,8 +12012,9 @@
           "correct": false
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A12",
@@ -11486,8 +12041,9 @@
           "correct": false
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9A13",
@@ -11514,8 +12070,9 @@
           "correct": false
         }
       ],
-      "domain": "G9A",
-      "scope": "G9A"
+      "tags": [
+        "g9a"
+      ]
     },
     {
       "id": "G9B01",
@@ -11542,8 +12099,9 @@
           "correct": false
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9B02",
@@ -11570,8 +12128,9 @@
           "correct": false
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9B03",
@@ -11598,8 +12157,9 @@
           "correct": true
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9B04",
@@ -11626,8 +12186,9 @@
           "correct": false
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9B05",
@@ -11654,8 +12215,9 @@
           "correct": false
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9B06",
@@ -11682,8 +12244,9 @@
           "correct": false
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9B07",
@@ -11710,8 +12273,9 @@
           "correct": false
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9B08",
@@ -11738,8 +12302,9 @@
           "correct": false
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9B09",
@@ -11766,8 +12331,9 @@
           "correct": false
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9B10",
@@ -11794,8 +12360,9 @@
           "correct": true
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9B11",
@@ -11822,8 +12389,9 @@
           "correct": false
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9B12",
@@ -11850,8 +12418,9 @@
           "correct": false
         }
       ],
-      "domain": "G9B",
-      "scope": "G9B"
+      "tags": [
+        "g9b"
+      ]
     },
     {
       "id": "G9C01",
@@ -11878,8 +12447,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C02",
@@ -11906,8 +12476,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C03",
@@ -11934,8 +12505,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C04",
@@ -11962,8 +12534,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C05",
@@ -11990,8 +12563,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C06",
@@ -12018,8 +12592,9 @@
           "correct": true
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C07",
@@ -12046,8 +12621,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C08",
@@ -12074,8 +12650,9 @@
           "correct": true
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C09",
@@ -12102,15 +12679,17 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C10",
       "front": "What can be adjusted to optimize forward gain, front-to-back ratio, or SWR bandwidth of a Yagi antenna?",
       "back": "The physical length of the boom\nThe number of elements on the boom\nThe spacing of each element along the boom",
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C11",
@@ -12137,8 +12716,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C12",
@@ -12165,8 +12745,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C13",
@@ -12193,8 +12774,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C14",
@@ -12221,8 +12803,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C15",
@@ -12249,8 +12832,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9C16",
@@ -12277,8 +12861,9 @@
           "correct": false
         }
       ],
-      "domain": "G9C",
-      "scope": "G9C"
+      "tags": [
+        "g9c"
+      ]
     },
     {
       "id": "G9D01",
@@ -12305,8 +12890,9 @@
           "correct": false
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D02",
@@ -12333,8 +12919,9 @@
           "correct": true
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D03",
@@ -12361,8 +12948,9 @@
           "correct": false
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D04",
@@ -12389,8 +12977,9 @@
           "correct": false
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D05",
@@ -12417,8 +13006,9 @@
           "correct": true
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D06",
@@ -12445,8 +13035,9 @@
           "correct": false
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D07",
@@ -12473,8 +13064,9 @@
           "correct": false
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D08",
@@ -12501,8 +13093,9 @@
           "correct": false
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D09",
@@ -12529,8 +13122,9 @@
           "correct": false
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D10",
@@ -12557,8 +13151,9 @@
           "correct": false
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D11",
@@ -12585,8 +13180,9 @@
           "correct": true
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D12",
@@ -12613,8 +13209,9 @@
           "correct": false
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     },
     {
       "id": "G9D13",
@@ -12641,8 +13238,9 @@
           "correct": false
         }
       ],
-      "domain": "G9D",
-      "scope": "G9D"
+      "tags": [
+        "g9d"
+      ]
     }
   ]
 }

@@ -92,6 +92,14 @@ references:
    `hilbert` requires `constants`; `operators` requires `constants` and
    `hilbert`; the other eleven scopes require `constants`. Deliberately shallow —
    a floor, not a curriculum. Card ids, wording and the 432 count are unchanged.
+10. **The one-label rewrite** (2026-12-13): the engine folded `scope`/`domain`
+   into one slug vocabulary and the document gained its own marker, so each
+   card's `domain` + `scope` pair is now a single `tags` label (the topic,
+   slugged) and the deck-level `scope_prerequisites` floor became
+   `tag_dependencies` — the same graph, now keyed by tag. The fourteen topics are
+   declared once in `tag_definitions`. The document is marked
+   `"spec": "learn-me-deck-document"` + `"version": 1`. Card ids, wording, the 432
+   count and the graph are unchanged.
 
 Card ids are the file's `id` (the engine matches on it), so a re-import refreshes
 the facts of the existing cards in place and adds the new ones — no duplicates.

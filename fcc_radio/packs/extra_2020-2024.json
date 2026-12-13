@@ -1,4 +1,6 @@
 {
+  "spec": "learn-me-deck-document",
+  "version": 1,
   "deck": "us-extra-2020-2024",
   "source_license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -10,6 +12,208 @@
       "fcc-pool:US-Extra-2020-2024.json"
     ]
   },
+  "tag_definitions": [
+    {
+      "slug": "e0a",
+      "label": "E0A"
+    },
+    {
+      "slug": "e1a",
+      "label": "E1A"
+    },
+    {
+      "slug": "e1b",
+      "label": "E1B"
+    },
+    {
+      "slug": "e1c",
+      "label": "E1C"
+    },
+    {
+      "slug": "e1d",
+      "label": "E1D"
+    },
+    {
+      "slug": "e1e",
+      "label": "E1E"
+    },
+    {
+      "slug": "e1f",
+      "label": "E1F"
+    },
+    {
+      "slug": "e2a",
+      "label": "E2A"
+    },
+    {
+      "slug": "e2b",
+      "label": "E2B"
+    },
+    {
+      "slug": "e2c",
+      "label": "E2C"
+    },
+    {
+      "slug": "e2d",
+      "label": "E2D"
+    },
+    {
+      "slug": "e2e",
+      "label": "E2E"
+    },
+    {
+      "slug": "e3a",
+      "label": "E3A"
+    },
+    {
+      "slug": "e3b",
+      "label": "E3B"
+    },
+    {
+      "slug": "e3c",
+      "label": "E3C"
+    },
+    {
+      "slug": "e4a",
+      "label": "E4A"
+    },
+    {
+      "slug": "e4b",
+      "label": "E4B"
+    },
+    {
+      "slug": "e4c",
+      "label": "E4C"
+    },
+    {
+      "slug": "e4d",
+      "label": "E4D"
+    },
+    {
+      "slug": "e4e",
+      "label": "E4E"
+    },
+    {
+      "slug": "e5a",
+      "label": "E5A"
+    },
+    {
+      "slug": "e5b",
+      "label": "E5B"
+    },
+    {
+      "slug": "e5c",
+      "label": "E5C"
+    },
+    {
+      "slug": "e5d",
+      "label": "E5D"
+    },
+    {
+      "slug": "e6a",
+      "label": "E6A"
+    },
+    {
+      "slug": "e6b",
+      "label": "E6B"
+    },
+    {
+      "slug": "e6c",
+      "label": "E6C"
+    },
+    {
+      "slug": "e6d",
+      "label": "E6D"
+    },
+    {
+      "slug": "e6e",
+      "label": "E6E"
+    },
+    {
+      "slug": "e6f",
+      "label": "E6F"
+    },
+    {
+      "slug": "e7a",
+      "label": "E7A"
+    },
+    {
+      "slug": "e7b",
+      "label": "E7B"
+    },
+    {
+      "slug": "e7c",
+      "label": "E7C"
+    },
+    {
+      "slug": "e7d",
+      "label": "E7D"
+    },
+    {
+      "slug": "e7e",
+      "label": "E7E"
+    },
+    {
+      "slug": "e7f",
+      "label": "E7F"
+    },
+    {
+      "slug": "e7g",
+      "label": "E7G"
+    },
+    {
+      "slug": "e7h",
+      "label": "E7H"
+    },
+    {
+      "slug": "e8a",
+      "label": "E8A"
+    },
+    {
+      "slug": "e8b",
+      "label": "E8B"
+    },
+    {
+      "slug": "e8c",
+      "label": "E8C"
+    },
+    {
+      "slug": "e8d",
+      "label": "E8D"
+    },
+    {
+      "slug": "e9a",
+      "label": "E9A"
+    },
+    {
+      "slug": "e9b",
+      "label": "E9B"
+    },
+    {
+      "slug": "e9c",
+      "label": "E9C"
+    },
+    {
+      "slug": "e9d",
+      "label": "E9D"
+    },
+    {
+      "slug": "e9e",
+      "label": "E9E"
+    },
+    {
+      "slug": "e9f",
+      "label": "E9F"
+    },
+    {
+      "slug": "e9g",
+      "label": "E9G"
+    },
+    {
+      "slug": "e9h",
+      "label": "E9H"
+    }
+  ],
   "cards": [
     {
       "id": "E0A01",
@@ -36,8 +240,9 @@
           "correct": false
         }
       ],
-      "domain": "E0A",
-      "scope": "E0A"
+      "tags": [
+        "e0a"
+      ]
     },
     {
       "id": "E0A02",
@@ -64,8 +269,9 @@
           "correct": false
         }
       ],
-      "domain": "E0A",
-      "scope": "E0A"
+      "tags": [
+        "e0a"
+      ]
     },
     {
       "id": "E0A03",
@@ -92,8 +298,9 @@
           "correct": false
         }
       ],
-      "domain": "E0A",
-      "scope": "E0A"
+      "tags": [
+        "e0a"
+      ]
     },
     {
       "id": "E0A04",
@@ -120,8 +327,9 @@
           "correct": false
         }
       ],
-      "domain": "E0A",
-      "scope": "E0A"
+      "tags": [
+        "e0a"
+      ]
     },
     {
       "id": "E0A05",
@@ -148,15 +356,17 @@
           "correct": false
         }
       ],
-      "domain": "E0A",
-      "scope": "E0A"
+      "tags": [
+        "e0a"
+      ]
     },
     {
       "id": "E0A06",
       "front": "Why are there separate electric (E) and magnetic (H) field MPE limits?",
       "back": "The body reacts to electromagnetic radiation from both the E and H fields\nGround reflections and scattering make the field strength vary with location\nE field and H field radiation intensity peaks can occur at different locations",
-      "domain": "E0A",
-      "scope": "E0A"
+      "tags": [
+        "e0a"
+      ]
     },
     {
       "id": "E0A07",
@@ -183,8 +393,9 @@
           "correct": false
         }
       ],
-      "domain": "E0A",
-      "scope": "E0A"
+      "tags": [
+        "e0a"
+      ]
     },
     {
       "id": "E0A08",
@@ -211,8 +422,9 @@
           "correct": false
         }
       ],
-      "domain": "E0A",
-      "scope": "E0A"
+      "tags": [
+        "e0a"
+      ]
     },
     {
       "id": "E0A09",
@@ -239,8 +451,9 @@
           "correct": false
         }
       ],
-      "domain": "E0A",
-      "scope": "E0A"
+      "tags": [
+        "e0a"
+      ]
     },
     {
       "id": "E0A10",
@@ -267,8 +480,9 @@
           "correct": false
         }
       ],
-      "domain": "E0A",
-      "scope": "E0A"
+      "tags": [
+        "e0a"
+      ]
     },
     {
       "id": "E0A11",
@@ -295,8 +509,9 @@
           "correct": false
         }
       ],
-      "domain": "E0A",
-      "scope": "E0A"
+      "tags": [
+        "e0a"
+      ]
     },
     {
       "id": "E1A01",
@@ -323,8 +538,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.305, 97.307(b)"
       ]
@@ -354,8 +570,9 @@
           "correct": true
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.301, 97.305"
       ]
@@ -385,8 +602,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.305, 97.307(b)"
       ]
@@ -416,8 +634,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.301, 97.305"
       ]
@@ -447,8 +666,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.313"
       ]
@@ -478,8 +698,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.303(h)(1)"
       ]
@@ -509,8 +730,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.313(k)"
       ]
@@ -540,8 +762,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.219"
       ]
@@ -571,8 +794,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.219"
       ]
@@ -602,8 +826,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.11"
       ]
@@ -633,8 +858,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.5"
       ]
@@ -664,8 +890,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A"
+      "tags": [
+        "e1a"
+      ]
     },
     {
       "id": "E1A13",
@@ -692,8 +919,9 @@
           "correct": false
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.5"
       ]
@@ -723,8 +951,9 @@
           "correct": true
         }
       ],
-      "domain": "E1A",
-      "scope": "E1A",
+      "tags": [
+        "e1a"
+      ],
       "bok_references": [
         "97.313(l)"
       ]
@@ -754,8 +983,9 @@
           "correct": true
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.3"
       ]
@@ -785,8 +1015,9 @@
           "correct": false
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.307(f)(2)"
       ]
@@ -816,8 +1047,9 @@
           "correct": false
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.13"
       ]
@@ -847,8 +1079,9 @@
           "correct": false
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.13, 1.1305-1.1319"
       ]
@@ -878,8 +1111,9 @@
           "correct": false
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.3"
       ]
@@ -909,8 +1143,9 @@
           "correct": false
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.15"
       ]
@@ -940,8 +1175,9 @@
           "correct": false
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.15"
       ]
@@ -971,8 +1207,9 @@
           "correct": true
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.121"
       ]
@@ -1002,8 +1239,9 @@
           "correct": false
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.407"
       ]
@@ -1033,8 +1271,9 @@
           "correct": false
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.407"
       ]
@@ -1064,8 +1303,9 @@
           "correct": false
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.15"
       ]
@@ -1095,8 +1335,9 @@
           "correct": false
         }
       ],
-      "domain": "E1B",
-      "scope": "E1B",
+      "tags": [
+        "e1b"
+      ],
       "bok_references": [
         "97.303(b)"
       ]
@@ -1126,8 +1367,9 @@
           "correct": true
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.303"
       ]
@@ -1157,8 +1399,9 @@
           "correct": false
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.117"
       ]
@@ -1188,8 +1431,9 @@
           "correct": false
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.109(d)"
       ]
@@ -1219,8 +1463,9 @@
           "correct": false
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C"
+      "tags": [
+        "e1c"
+      ]
     },
     {
       "id": "E1C05",
@@ -1247,8 +1492,9 @@
           "correct": false
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.221(c)(1), 97.115(c)"
       ]
@@ -1278,8 +1524,9 @@
           "correct": false
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C"
+      "tags": [
+        "e1c"
+      ]
     },
     {
       "id": "E1C07",
@@ -1306,8 +1553,9 @@
           "correct": true
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.3(a)(8)"
       ]
@@ -1337,8 +1585,9 @@
           "correct": false
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.213"
       ]
@@ -1368,8 +1617,9 @@
           "correct": false
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.307"
       ]
@@ -1399,8 +1649,9 @@
           "correct": false
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.307"
       ]
@@ -1430,8 +1681,9 @@
           "correct": false
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.5"
       ]
@@ -1461,8 +1713,9 @@
           "correct": true
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.305(c)"
       ]
@@ -1492,8 +1745,9 @@
           "correct": false
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.303(g)"
       ]
@@ -1523,8 +1777,9 @@
           "correct": false
         }
       ],
-      "domain": "E1C",
-      "scope": "E1C",
+      "tags": [
+        "e1c"
+      ],
       "bok_references": [
         "97.303(g)"
       ]
@@ -1554,8 +1809,9 @@
           "correct": false
         }
       ],
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.3"
       ]
@@ -1585,8 +1841,9 @@
           "correct": false
         }
       ],
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.211(b)"
       ]
@@ -1616,8 +1873,9 @@
           "correct": false
         }
       ],
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.3(a)(45)"
       ]
@@ -1647,8 +1905,9 @@
           "correct": false
         }
       ],
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.119(a)"
       ]
@@ -1657,8 +1916,9 @@
       "id": "E1D05",
       "front": "What must be posted at the station location of a station being operated by telecommand on or within 50 km of the earth's surface?",
       "back": "A photocopy of the station license\nA label with the name, address, and telephone number of the station licensee\nA label with the name, address, and telephone number of the control operator",
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.213(d)"
       ]
@@ -1688,8 +1948,9 @@
           "correct": false
         }
       ],
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.215(c)"
       ]
@@ -1719,8 +1980,9 @@
           "correct": false
         }
       ],
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.207"
       ]
@@ -1750,8 +2012,9 @@
           "correct": true
         }
       ],
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.207"
       ]
@@ -1781,8 +2044,9 @@
           "correct": false
         }
       ],
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.207"
       ]
@@ -1812,8 +2076,9 @@
           "correct": false
         }
       ],
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.211"
       ]
@@ -1843,8 +2108,9 @@
           "correct": true
         }
       ],
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.209"
       ]
@@ -1874,8 +2140,9 @@
           "correct": false
         }
       ],
-      "domain": "E1D",
-      "scope": "E1D",
+      "tags": [
+        "e1d"
+      ],
       "bok_references": [
         "97.207(e), 97.203(g)"
       ]
@@ -1905,8 +2172,9 @@
           "correct": false
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.527"
       ]
@@ -1936,8 +2204,9 @@
           "correct": false
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.523"
       ]
@@ -1967,8 +2236,9 @@
           "correct": false
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.521"
       ]
@@ -1998,8 +2268,9 @@
           "correct": true
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.509, 97.525"
       ]
@@ -2029,8 +2300,9 @@
           "correct": false
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.503"
       ]
@@ -2060,8 +2332,9 @@
           "correct": false
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.509"
       ]
@@ -2091,8 +2364,9 @@
           "correct": false
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.509"
       ]
@@ -2122,8 +2396,9 @@
           "correct": false
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.509"
       ]
@@ -2153,8 +2428,9 @@
           "correct": false
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.509"
       ]
@@ -2184,8 +2460,9 @@
           "correct": false
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.509(h)"
       ]
@@ -2215,8 +2492,9 @@
           "correct": false
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.509(m)"
       ]
@@ -2246,8 +2524,9 @@
           "correct": false
         }
       ],
-      "domain": "E1E",
-      "scope": "E1E",
+      "tags": [
+        "e1e"
+      ],
       "bok_references": [
         "97.509(j)"
       ]
@@ -2277,8 +2556,9 @@
           "correct": false
         }
       ],
-      "domain": "E1F",
-      "scope": "E1F",
+      "tags": [
+        "e1f"
+      ],
       "bok_references": [
         "97.305"
       ]
@@ -2308,8 +2588,9 @@
           "correct": false
         }
       ],
-      "domain": "E1F",
-      "scope": "E1F",
+      "tags": [
+        "e1f"
+      ],
       "bok_references": [
         "97.107"
       ]
@@ -2339,8 +2620,9 @@
           "correct": false
         }
       ],
-      "domain": "E1F",
-      "scope": "E1F",
+      "tags": [
+        "e1f"
+      ],
       "bok_references": [
         "97.315"
       ]
@@ -2370,8 +2652,9 @@
           "correct": false
         }
       ],
-      "domain": "E1F",
-      "scope": "E1F",
+      "tags": [
+        "e1f"
+      ],
       "bok_references": [
         "97.3"
       ]
@@ -2401,8 +2684,9 @@
           "correct": true
         }
       ],
-      "domain": "E1F",
-      "scope": "E1F",
+      "tags": [
+        "e1f"
+      ],
       "bok_references": [
         "97.303"
       ]
@@ -2432,8 +2716,9 @@
           "correct": false
         }
       ],
-      "domain": "E1F",
-      "scope": "E1F",
+      "tags": [
+        "e1f"
+      ],
       "bok_references": [
         "1.931"
       ]
@@ -2463,8 +2748,9 @@
           "correct": true
         }
       ],
-      "domain": "E1F",
-      "scope": "E1F",
+      "tags": [
+        "e1f"
+      ],
       "bok_references": [
         "97.113"
       ]
@@ -2494,8 +2780,9 @@
           "correct": false
         }
       ],
-      "domain": "E1F",
-      "scope": "E1F",
+      "tags": [
+        "e1f"
+      ],
       "bok_references": [
         "97.113(c)"
       ]
@@ -2504,8 +2791,9 @@
       "id": "E1F09",
       "front": "What conditions apply when transmitting spread spectrum emissions?",
       "back": "A station transmitting SS emission must not cause harmful interference to other stations employing other authorized emissions\nThe transmitting station must be in an area regulated by the FCC or in a country that permits SS emissions\nThe transmission must not be used to obscure the meaning of any communication",
-      "domain": "E1F",
-      "scope": "E1F",
+      "tags": [
+        "e1f"
+      ],
       "bok_references": [
         "97.311"
       ]
@@ -2535,8 +2823,9 @@
           "correct": false
         }
       ],
-      "domain": "E1F",
-      "scope": "E1F",
+      "tags": [
+        "e1f"
+      ],
       "bok_references": [
         "97.201"
       ]
@@ -2566,8 +2855,9 @@
           "correct": true
         }
       ],
-      "domain": "E1F",
-      "scope": "E1F",
+      "tags": [
+        "e1f"
+      ],
       "bok_references": [
         "97.317"
       ]
@@ -2597,15 +2887,17 @@
           "correct": false
         }
       ],
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A02",
       "front": "What occurs when a satellite is using an inverted linear transponder?",
       "back": "Doppler shift is reduced because the uplink and downlink shifts are in opposite directions\nSignal position in the band is reversed\nUpper sideband on the uplink becomes lower sideband on the downlink, and vice versa",
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A03",
@@ -2632,8 +2924,9 @@
           "correct": true
         }
       ],
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A04",
@@ -2660,8 +2953,9 @@
           "correct": false
         }
       ],
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A05",
@@ -2688,8 +2982,9 @@
           "correct": true
         }
       ],
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A06",
@@ -2716,15 +3011,17 @@
           "correct": false
         }
       ],
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A07",
       "front": "What types of signals can be relayed through a linear transponder?",
       "back": "FM and CW\nSSB and SSTV\nPSK and packet",
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A08",
@@ -2751,8 +3048,9 @@
           "correct": false
         }
       ],
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A09",
@@ -2779,8 +3077,9 @@
           "correct": false
         }
       ],
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A10",
@@ -2807,8 +3106,9 @@
           "correct": false
         }
       ],
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A11",
@@ -2835,8 +3135,9 @@
           "correct": false
         }
       ],
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A12",
@@ -2863,8 +3164,9 @@
           "correct": false
         }
       ],
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2A13",
@@ -2891,8 +3193,9 @@
           "correct": false
         }
       ],
-      "domain": "E2A",
-      "scope": "E2A"
+      "tags": [
+        "e2a"
+      ]
     },
     {
       "id": "E2B01",
@@ -2919,8 +3222,9 @@
           "correct": false
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2B02",
@@ -2947,8 +3251,9 @@
           "correct": false
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2B03",
@@ -2975,8 +3280,9 @@
           "correct": true
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2B04",
@@ -3003,8 +3309,9 @@
           "correct": false
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2B05",
@@ -3031,8 +3338,9 @@
           "correct": false
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2B06",
@@ -3059,8 +3367,9 @@
           "correct": false
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2B07",
@@ -3087,8 +3396,9 @@
           "correct": false
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2B08",
@@ -3115,8 +3425,9 @@
           "correct": false
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2B09",
@@ -3143,8 +3454,9 @@
           "correct": true
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2B10",
@@ -3171,8 +3483,9 @@
           "correct": false
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2B11",
@@ -3199,8 +3512,9 @@
           "correct": false
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2B12",
@@ -3227,8 +3541,9 @@
           "correct": false
         }
       ],
-      "domain": "E2B",
-      "scope": "E2B"
+      "tags": [
+        "e2b"
+      ]
     },
     {
       "id": "E2C01",
@@ -3255,8 +3570,9 @@
           "correct": true
         }
       ],
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2C02",
@@ -3283,8 +3599,9 @@
           "correct": false
         }
       ],
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2C03",
@@ -3311,8 +3628,9 @@
           "correct": false
         }
       ],
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2C04",
@@ -3339,8 +3657,9 @@
           "correct": false
         }
       ],
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2C05",
@@ -3367,8 +3686,9 @@
           "correct": false
         }
       ],
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2C06",
@@ -3395,8 +3715,9 @@
           "correct": false
         }
       ],
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2C07",
@@ -3423,8 +3744,9 @@
           "correct": false
         }
       ],
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2C08",
@@ -3451,8 +3773,9 @@
           "correct": false
         }
       ],
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2C09",
@@ -3479,15 +3802,17 @@
           "correct": false
         }
       ],
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2C10",
       "front": "Why might a DX station state that they are listening on another frequency?",
       "back": "Because the DX station may be transmitting on a frequency that is prohibited to some responding stations\nTo separate the calling stations from the DX station\nTo improve operating efficiency by reducing interference",
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2C11",
@@ -3514,8 +3839,9 @@
           "correct": false
         }
       ],
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2C12",
@@ -3542,8 +3868,9 @@
           "correct": false
         }
       ],
-      "domain": "E2C",
-      "scope": "E2C"
+      "tags": [
+        "e2c"
+      ]
     },
     {
       "id": "E2D01",
@@ -3570,15 +3897,17 @@
           "correct": false
         }
       ],
-      "domain": "E2D",
-      "scope": "E2D"
+      "tags": [
+        "e2d"
+      ]
     },
     {
       "id": "E2D02",
       "front": "What is a good technique for making meteor scatter contacts?",
       "back": "15-second timed transmission sequences with stations alternating based on location\nUse of special digital modes\nShort transmissions with rapidly repeated call signs and signal reports",
-      "domain": "E2D",
-      "scope": "E2D"
+      "tags": [
+        "e2d"
+      ]
     },
     {
       "id": "E2D03",
@@ -3605,8 +3934,9 @@
           "correct": true
         }
       ],
-      "domain": "E2D",
-      "scope": "E2D"
+      "tags": [
+        "e2d"
+      ]
     },
     {
       "id": "E2D04",
@@ -3633,8 +3963,9 @@
           "correct": false
         }
       ],
-      "domain": "E2D",
-      "scope": "E2D"
+      "tags": [
+        "e2d"
+      ]
     },
     {
       "id": "E2D05",
@@ -3661,8 +3992,9 @@
           "correct": false
         }
       ],
-      "domain": "E2D",
-      "scope": "E2D"
+      "tags": [
+        "e2d"
+      ]
     },
     {
       "id": "E2D06",
@@ -3689,8 +4021,9 @@
           "correct": false
         }
       ],
-      "domain": "E2D",
-      "scope": "E2D"
+      "tags": [
+        "e2d"
+      ]
     },
     {
       "id": "E2D07",
@@ -3717,8 +4050,9 @@
           "correct": false
         }
       ],
-      "domain": "E2D",
-      "scope": "E2D"
+      "tags": [
+        "e2d"
+      ]
     },
     {
       "id": "E2D08",
@@ -3745,8 +4079,9 @@
           "correct": false
         }
       ],
-      "domain": "E2D",
-      "scope": "E2D"
+      "tags": [
+        "e2d"
+      ]
     },
     {
       "id": "E2D09",
@@ -3773,8 +4108,9 @@
           "correct": false
         }
       ],
-      "domain": "E2D",
-      "scope": "E2D"
+      "tags": [
+        "e2d"
+      ]
     },
     {
       "id": "E2D10",
@@ -3801,8 +4137,9 @@
           "correct": false
         }
       ],
-      "domain": "E2D",
-      "scope": "E2D"
+      "tags": [
+        "e2d"
+      ]
     },
     {
       "id": "E2D11",
@@ -3829,8 +4166,9 @@
           "correct": true
         }
       ],
-      "domain": "E2D",
-      "scope": "E2D"
+      "tags": [
+        "e2d"
+      ]
     },
     {
       "id": "E2E01",
@@ -3857,8 +4195,9 @@
           "correct": false
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E02",
@@ -3885,8 +4224,9 @@
           "correct": false
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E03",
@@ -3913,8 +4253,9 @@
           "correct": false
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E04",
@@ -3941,8 +4282,9 @@
           "correct": false
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E05",
@@ -3969,8 +4311,9 @@
           "correct": false
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E06",
@@ -3997,15 +4340,17 @@
           "correct": false
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E07",
       "front": "What is a possible reason that attempts to initiate contact with a digital station on a clear frequency are unsuccessful?",
       "back": "Your transmit frequency is incorrect\nThe protocol version you are using is not supported by the digital station\nAnother station you are unable to hear is using the frequency",
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E08",
@@ -4032,8 +4377,9 @@
           "correct": false
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E09",
@@ -4060,8 +4406,9 @@
           "correct": true
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E10",
@@ -4088,8 +4435,9 @@
           "correct": false
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E11",
@@ -4116,8 +4464,9 @@
           "correct": false
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E12",
@@ -4144,8 +4493,9 @@
           "correct": false
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E2E13",
@@ -4172,8 +4522,9 @@
           "correct": true
         }
       ],
-      "domain": "E2E",
-      "scope": "E2E"
+      "tags": [
+        "e2e"
+      ]
     },
     {
       "id": "E3A01",
@@ -4200,8 +4551,9 @@
           "correct": true
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A02",
@@ -4228,8 +4580,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A03",
@@ -4256,8 +4609,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A04",
@@ -4284,8 +4638,9 @@
           "correct": true
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A05",
@@ -4312,8 +4667,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A06",
@@ -4340,8 +4696,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A07",
@@ -4368,8 +4725,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A08",
@@ -4396,8 +4754,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A09",
@@ -4424,8 +4783,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A10",
@@ -4452,8 +4812,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A11",
@@ -4480,8 +4841,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A12",
@@ -4508,8 +4870,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A13",
@@ -4536,8 +4899,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3A14",
@@ -4564,8 +4928,9 @@
           "correct": false
         }
       ],
-      "domain": "E3A",
-      "scope": "E3A"
+      "tags": [
+        "e3a"
+      ]
     },
     {
       "id": "E3B01",
@@ -4592,8 +4957,9 @@
           "correct": false
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3B02",
@@ -4620,8 +4986,9 @@
           "correct": false
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3B03",
@@ -4648,8 +5015,9 @@
           "correct": false
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3B04",
@@ -4676,8 +5044,9 @@
           "correct": false
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3B05",
@@ -4704,8 +5073,9 @@
           "correct": false
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3B06",
@@ -4732,8 +5102,9 @@
           "correct": false
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3B07",
@@ -4760,8 +5131,9 @@
           "correct": false
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3B08",
@@ -4788,8 +5160,9 @@
           "correct": true
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3B09",
@@ -4816,8 +5189,9 @@
           "correct": false
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3B10",
@@ -4844,8 +5218,9 @@
           "correct": false
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3B11",
@@ -4872,8 +5247,9 @@
           "correct": true
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3B12",
@@ -4900,8 +5276,9 @@
           "correct": false
         }
       ],
-      "domain": "E3B",
-      "scope": "E3B"
+      "tags": [
+        "e3b"
+      ]
     },
     {
       "id": "E3C01",
@@ -4928,8 +5305,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C02",
@@ -4956,8 +5334,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C03",
@@ -4984,8 +5363,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C04",
@@ -5012,8 +5392,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C05",
@@ -5040,8 +5421,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C06",
@@ -5068,8 +5450,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C07",
@@ -5096,8 +5479,9 @@
           "correct": true
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C08",
@@ -5124,8 +5508,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C09",
@@ -5152,8 +5537,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C10",
@@ -5180,8 +5566,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C11",
@@ -5208,8 +5595,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C12",
@@ -5236,8 +5624,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C13",
@@ -5264,8 +5653,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C14",
@@ -5292,8 +5682,9 @@
           "correct": true
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E3C15",
@@ -5320,8 +5711,9 @@
           "correct": false
         }
       ],
-      "domain": "E3C",
-      "scope": "E3C"
+      "tags": [
+        "e3c"
+      ]
     },
     {
       "id": "E4A01",
@@ -5348,8 +5740,9 @@
           "correct": false
         }
       ],
-      "domain": "E4A",
-      "scope": "E4A"
+      "tags": [
+        "e4a"
+      ]
     },
     {
       "id": "E4A02",
@@ -5376,8 +5769,9 @@
           "correct": false
         }
       ],
-      "domain": "E4A",
-      "scope": "E4A"
+      "tags": [
+        "e4a"
+      ]
     },
     {
       "id": "E4A03",
@@ -5404,8 +5798,9 @@
           "correct": false
         }
       ],
-      "domain": "E4A",
-      "scope": "E4A"
+      "tags": [
+        "e4a"
+      ]
     },
     {
       "id": "E4A04",
@@ -5432,8 +5827,9 @@
           "correct": false
         }
       ],
-      "domain": "E4A",
-      "scope": "E4A"
+      "tags": [
+        "e4a"
+      ]
     },
     {
       "id": "E4A05",
@@ -5460,8 +5856,9 @@
           "correct": true
         }
       ],
-      "domain": "E4A",
-      "scope": "E4A"
+      "tags": [
+        "e4a"
+      ]
     },
     {
       "id": "E4A06",
@@ -5488,8 +5885,9 @@
           "correct": false
         }
       ],
-      "domain": "E4A",
-      "scope": "E4A"
+      "tags": [
+        "e4a"
+      ]
     },
     {
       "id": "E4A07",
@@ -5516,8 +5914,9 @@
           "correct": false
         }
       ],
-      "domain": "E4A",
-      "scope": "E4A"
+      "tags": [
+        "e4a"
+      ]
     },
     {
       "id": "E4A08",
@@ -5544,8 +5943,9 @@
           "correct": true
         }
       ],
-      "domain": "E4A",
-      "scope": "E4A"
+      "tags": [
+        "e4a"
+      ]
     },
     {
       "id": "E4A09",
@@ -5572,8 +5972,9 @@
           "correct": false
         }
       ],
-      "domain": "E4A",
-      "scope": "E4A"
+      "tags": [
+        "e4a"
+      ]
     },
     {
       "id": "E4A10",
@@ -5600,8 +6001,9 @@
           "correct": true
         }
       ],
-      "domain": "E4A",
-      "scope": "E4A"
+      "tags": [
+        "e4a"
+      ]
     },
     {
       "id": "E4A11",
@@ -5628,8 +6030,9 @@
           "correct": true
         }
       ],
-      "domain": "E4A",
-      "scope": "E4A"
+      "tags": [
+        "e4a"
+      ]
     },
     {
       "id": "E4B01",
@@ -5656,8 +6059,9 @@
           "correct": false
         }
       ],
-      "domain": "E4B",
-      "scope": "E4B"
+      "tags": [
+        "e4b"
+      ]
     },
     {
       "id": "E4B02",
@@ -5684,8 +6088,9 @@
           "correct": false
         }
       ],
-      "domain": "E4B",
-      "scope": "E4B"
+      "tags": [
+        "e4b"
+      ]
     },
     {
       "id": "E4B03",
@@ -5712,8 +6117,9 @@
           "correct": false
         }
       ],
-      "domain": "E4B",
-      "scope": "E4B"
+      "tags": [
+        "e4b"
+      ]
     },
     {
       "id": "E4B04",
@@ -5740,8 +6146,9 @@
           "correct": false
         }
       ],
-      "domain": "E4B",
-      "scope": "E4B"
+      "tags": [
+        "e4b"
+      ]
     },
     {
       "id": "E4B05",
@@ -5768,8 +6175,9 @@
           "correct": false
         }
       ],
-      "domain": "E4B",
-      "scope": "E4B"
+      "tags": [
+        "e4b"
+      ]
     },
     {
       "id": "E4B06",
@@ -5796,8 +6204,9 @@
           "correct": true
         }
       ],
-      "domain": "E4B",
-      "scope": "E4B"
+      "tags": [
+        "e4b"
+      ]
     },
     {
       "id": "E4B07",
@@ -5824,8 +6233,9 @@
           "correct": false
         }
       ],
-      "domain": "E4B",
-      "scope": "E4B"
+      "tags": [
+        "e4b"
+      ]
     },
     {
       "id": "E4B08",
@@ -5852,8 +6262,9 @@
           "correct": false
         }
       ],
-      "domain": "E4B",
-      "scope": "E4B"
+      "tags": [
+        "e4b"
+      ]
     },
     {
       "id": "E4B09",
@@ -5880,8 +6291,9 @@
           "correct": true
         }
       ],
-      "domain": "E4B",
-      "scope": "E4B"
+      "tags": [
+        "e4b"
+      ]
     },
     {
       "id": "E4B10",
@@ -5908,15 +6320,17 @@
           "correct": false
         }
       ],
-      "domain": "E4B",
-      "scope": "E4B"
+      "tags": [
+        "e4b"
+      ]
     },
     {
       "id": "E4B11",
       "front": "What can be measured with a vector network analyzer?",
       "back": "Input impedance\nOutput impedance\nReflection coefficient",
-      "domain": "E4B",
-      "scope": "E4B"
+      "tags": [
+        "e4b"
+      ]
     },
     {
       "id": "E4C01",
@@ -5943,8 +6357,9 @@
           "correct": true
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C02",
@@ -5971,8 +6386,9 @@
           "correct": false
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C03",
@@ -5999,8 +6415,9 @@
           "correct": false
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C04",
@@ -6027,8 +6444,9 @@
           "correct": true
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C05",
@@ -6055,8 +6473,9 @@
           "correct": false
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C06",
@@ -6083,8 +6502,9 @@
           "correct": true
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C07",
@@ -6111,8 +6531,9 @@
           "correct": false
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C08",
@@ -6139,8 +6560,9 @@
           "correct": true
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C09",
@@ -6167,8 +6589,9 @@
           "correct": false
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C10",
@@ -6195,8 +6618,9 @@
           "correct": false
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C11",
@@ -6223,8 +6647,9 @@
           "correct": true
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C12",
@@ -6251,8 +6676,9 @@
           "correct": true
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C13",
@@ -6279,8 +6705,9 @@
           "correct": false
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C14",
@@ -6307,8 +6734,9 @@
           "correct": true
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4C15",
@@ -6335,8 +6763,9 @@
           "correct": true
         }
       ],
-      "domain": "E4C",
-      "scope": "E4C"
+      "tags": [
+        "e4c"
+      ]
     },
     {
       "id": "E4D01",
@@ -6363,8 +6792,9 @@
           "correct": false
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4D02",
@@ -6391,8 +6821,9 @@
           "correct": false
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4D03",
@@ -6419,8 +6850,9 @@
           "correct": false
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4D04",
@@ -6447,8 +6879,9 @@
           "correct": false
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4D05",
@@ -6475,8 +6908,9 @@
           "correct": false
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4D06",
@@ -6503,8 +6937,9 @@
           "correct": true
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4D07",
@@ -6531,8 +6966,9 @@
           "correct": false
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4D08",
@@ -6559,8 +6995,9 @@
           "correct": false
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4D09",
@@ -6587,8 +7024,9 @@
           "correct": false
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4D10",
@@ -6615,8 +7053,9 @@
           "correct": false
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4D11",
@@ -6643,8 +7082,9 @@
           "correct": false
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4D12",
@@ -6671,8 +7111,9 @@
           "correct": false
         }
       ],
-      "domain": "E4D",
-      "scope": "E4D"
+      "tags": [
+        "e4d"
+      ]
     },
     {
       "id": "E4E01",
@@ -6699,15 +7140,17 @@
           "correct": false
         }
       ],
-      "domain": "E4E",
-      "scope": "E4E"
+      "tags": [
+        "e4e"
+      ]
     },
     {
       "id": "E4E02",
       "front": "What types of noise can often be reduced with a digital signal processing noise filter?",
       "back": "Broadband white noise\nIgnition noise\nPower line noise",
-      "domain": "E4E",
-      "scope": "E4E"
+      "tags": [
+        "e4e"
+      ]
     },
     {
       "id": "E4E03",
@@ -6734,8 +7177,9 @@
           "correct": false
         }
       ],
-      "domain": "E4E",
-      "scope": "E4E"
+      "tags": [
+        "e4e"
+      ]
     },
     {
       "id": "E4E04",
@@ -6762,8 +7206,9 @@
           "correct": true
         }
       ],
-      "domain": "E4E",
-      "scope": "E4E"
+      "tags": [
+        "e4e"
+      ]
     },
     {
       "id": "E4E05",
@@ -6790,8 +7235,9 @@
           "correct": false
         }
       ],
-      "domain": "E4E",
-      "scope": "E4E"
+      "tags": [
+        "e4e"
+      ]
     },
     {
       "id": "E4E06",
@@ -6818,8 +7264,9 @@
           "correct": false
         }
       ],
-      "domain": "E4E",
-      "scope": "E4E"
+      "tags": [
+        "e4e"
+      ]
     },
     {
       "id": "E4E07",
@@ -6846,8 +7293,9 @@
           "correct": false
         }
       ],
-      "domain": "E4E",
-      "scope": "E4E"
+      "tags": [
+        "e4e"
+      ]
     },
     {
       "id": "E4E08",
@@ -6874,8 +7322,9 @@
           "correct": false
         }
       ],
-      "domain": "E4E",
-      "scope": "E4E"
+      "tags": [
+        "e4e"
+      ]
     },
     {
       "id": "E4E09",
@@ -6902,15 +7351,17 @@
           "correct": false
         }
       ],
-      "domain": "E4E",
-      "scope": "E4E"
+      "tags": [
+        "e4e"
+      ]
     },
     {
       "id": "E4E10",
       "front": "What might be the cause of a loud roaring or buzzing AC line interference that comes and goes at intervals?",
       "back": "Arcing contacts in a thermostatically controlled device\nA defective doorbell or doorbell transformer inside a nearby residence\nA malfunctioning illuminated advertising display",
-      "domain": "E4E",
-      "scope": "E4E"
+      "tags": [
+        "e4e"
+      ]
     },
     {
       "id": "E4E11",
@@ -6937,8 +7388,9 @@
           "correct": false
         }
       ],
-      "domain": "E4E",
-      "scope": "E4E"
+      "tags": [
+        "e4e"
+      ]
     },
     {
       "id": "E5A01",
@@ -6965,8 +7417,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A02",
@@ -6993,8 +7446,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A03",
@@ -7021,8 +7475,9 @@
           "correct": true
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A04",
@@ -7049,8 +7504,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A05",
@@ -7077,8 +7533,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A06",
@@ -7105,8 +7562,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A07",
@@ -7133,8 +7591,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A08",
@@ -7161,8 +7620,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A09",
@@ -7189,8 +7649,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A10",
@@ -7217,8 +7678,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A11",
@@ -7245,8 +7707,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A12",
@@ -7273,8 +7736,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A13",
@@ -7301,8 +7765,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A14",
@@ -7329,8 +7794,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A15",
@@ -7357,8 +7823,9 @@
           "correct": false
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5A16",
@@ -7385,8 +7852,9 @@
           "correct": true
         }
       ],
-      "domain": "E5A",
-      "scope": "E5A"
+      "tags": [
+        "e5a"
+      ]
     },
     {
       "id": "E5B01",
@@ -7413,8 +7881,9 @@
           "correct": false
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5B02",
@@ -7441,8 +7910,9 @@
           "correct": true
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5B03",
@@ -7469,8 +7939,9 @@
           "correct": false
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5B04",
@@ -7497,8 +7968,9 @@
           "correct": true
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5B05",
@@ -7525,8 +7997,9 @@
           "correct": true
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5B06",
@@ -7553,8 +8026,9 @@
           "correct": false
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5B07",
@@ -7581,8 +8055,9 @@
           "correct": false
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5B08",
@@ -7609,8 +8084,9 @@
           "correct": false
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5B09",
@@ -7637,8 +8113,9 @@
           "correct": true
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5B10",
@@ -7665,8 +8142,9 @@
           "correct": false
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5B11",
@@ -7693,8 +8171,9 @@
           "correct": false
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5B12",
@@ -7721,8 +8200,9 @@
           "correct": false
         }
       ],
-      "domain": "E5B",
-      "scope": "E5B"
+      "tags": [
+        "e5b"
+      ]
     },
     {
       "id": "E5C01",
@@ -7749,8 +8229,9 @@
           "correct": false
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C"
+      "tags": [
+        "e5c"
+      ]
     },
     {
       "id": "E5C02",
@@ -7777,8 +8258,9 @@
           "correct": false
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C"
+      "tags": [
+        "e5c"
+      ]
     },
     {
       "id": "E5C03",
@@ -7805,8 +8287,9 @@
           "correct": false
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C"
+      "tags": [
+        "e5c"
+      ]
     },
     {
       "id": "E5C04",
@@ -7833,8 +8316,9 @@
           "correct": true
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C"
+      "tags": [
+        "e5c"
+      ]
     },
     {
       "id": "E5C05",
@@ -7861,8 +8345,9 @@
           "correct": false
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C"
+      "tags": [
+        "e5c"
+      ]
     },
     {
       "id": "E5C06",
@@ -7889,8 +8374,9 @@
           "correct": false
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C"
+      "tags": [
+        "e5c"
+      ]
     },
     {
       "id": "E5C07",
@@ -7917,8 +8403,9 @@
           "correct": true
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C"
+      "tags": [
+        "e5c"
+      ]
     },
     {
       "id": "E5C08",
@@ -7945,8 +8432,9 @@
           "correct": true
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C"
+      "tags": [
+        "e5c"
+      ]
     },
     {
       "id": "E5C09",
@@ -7973,8 +8461,9 @@
           "correct": false
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C"
+      "tags": [
+        "e5c"
+      ]
     },
     {
       "id": "E5C10",
@@ -8010,8 +8499,9 @@
           "correct": false
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C",
+      "tags": [
+        "e5c"
+      ],
       "figure_dependent": true
     },
     {
@@ -8048,8 +8538,9 @@
           "correct": false
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C",
+      "tags": [
+        "e5c"
+      ],
       "figure_dependent": true
     },
     {
@@ -8086,8 +8577,9 @@
           "correct": false
         }
       ],
-      "domain": "E5C",
-      "scope": "E5C",
+      "tags": [
+        "e5c"
+      ],
       "figure_dependent": true
     },
     {
@@ -8115,8 +8607,9 @@
           "correct": false
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D02",
@@ -8143,8 +8636,9 @@
           "correct": false
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D03",
@@ -8171,8 +8665,9 @@
           "correct": true
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D04",
@@ -8199,8 +8694,9 @@
           "correct": false
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D05",
@@ -8227,8 +8723,9 @@
           "correct": false
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D06",
@@ -8255,8 +8752,9 @@
           "correct": true
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D07",
@@ -8283,8 +8781,9 @@
           "correct": false
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D08",
@@ -8311,8 +8810,9 @@
           "correct": true
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D09",
@@ -8339,8 +8839,9 @@
           "correct": false
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D10",
@@ -8367,8 +8868,9 @@
           "correct": false
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D11",
@@ -8395,8 +8897,9 @@
           "correct": false
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D12",
@@ -8423,8 +8926,9 @@
           "correct": false
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D13",
@@ -8451,8 +8955,9 @@
           "correct": false
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D14",
@@ -8479,8 +8984,9 @@
           "correct": false
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E5D15",
@@ -8507,8 +9013,9 @@
           "correct": true
         }
       ],
-      "domain": "E5D",
-      "scope": "E5D"
+      "tags": [
+        "e5d"
+      ]
     },
     {
       "id": "E6A01",
@@ -8535,8 +9042,9 @@
           "correct": false
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A"
+      "tags": [
+        "e6a"
+      ]
     },
     {
       "id": "E6A02",
@@ -8563,8 +9071,9 @@
           "correct": false
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A"
+      "tags": [
+        "e6a"
+      ]
     },
     {
       "id": "E6A03",
@@ -8591,8 +9100,9 @@
           "correct": false
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A"
+      "tags": [
+        "e6a"
+      ]
     },
     {
       "id": "E6A04",
@@ -8619,8 +9129,9 @@
           "correct": false
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A"
+      "tags": [
+        "e6a"
+      ]
     },
     {
       "id": "E6A05",
@@ -8647,8 +9158,9 @@
           "correct": false
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A"
+      "tags": [
+        "e6a"
+      ]
     },
     {
       "id": "E6A06",
@@ -8675,8 +9187,9 @@
           "correct": false
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A"
+      "tags": [
+        "e6a"
+      ]
     },
     {
       "id": "E6A07",
@@ -8703,8 +9216,9 @@
           "correct": true
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A"
+      "tags": [
+        "e6a"
+      ]
     },
     {
       "id": "E6A08",
@@ -8731,8 +9245,9 @@
           "correct": true
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A"
+      "tags": [
+        "e6a"
+      ]
     },
     {
       "id": "E6A09",
@@ -8759,8 +9274,9 @@
           "correct": false
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A"
+      "tags": [
+        "e6a"
+      ]
     },
     {
       "id": "E6A10",
@@ -8796,8 +9312,9 @@
           "correct": false
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A",
+      "tags": [
+        "e6a"
+      ],
       "figure_dependent": true
     },
     {
@@ -8834,8 +9351,9 @@
           "correct": false
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A",
+      "tags": [
+        "e6a"
+      ],
       "figure_dependent": true
     },
     {
@@ -8863,8 +9381,9 @@
           "correct": true
         }
       ],
-      "domain": "E6A",
-      "scope": "E6A"
+      "tags": [
+        "e6a"
+      ]
     },
     {
       "id": "E6B01",
@@ -8891,8 +9410,9 @@
           "correct": false
         }
       ],
-      "domain": "E6B",
-      "scope": "E6B"
+      "tags": [
+        "e6b"
+      ]
     },
     {
       "id": "E6B02",
@@ -8919,8 +9439,9 @@
           "correct": true
         }
       ],
-      "domain": "E6B",
-      "scope": "E6B"
+      "tags": [
+        "e6b"
+      ]
     },
     {
       "id": "E6B03",
@@ -8947,8 +9468,9 @@
           "correct": false
         }
       ],
-      "domain": "E6B",
-      "scope": "E6B"
+      "tags": [
+        "e6b"
+      ]
     },
     {
       "id": "E6B04",
@@ -8975,8 +9497,9 @@
           "correct": false
         }
       ],
-      "domain": "E6B",
-      "scope": "E6B"
+      "tags": [
+        "e6b"
+      ]
     },
     {
       "id": "E6B05",
@@ -9003,8 +9526,9 @@
           "correct": true
         }
       ],
-      "domain": "E6B",
-      "scope": "E6B"
+      "tags": [
+        "e6b"
+      ]
     },
     {
       "id": "E6B06",
@@ -9031,8 +9555,9 @@
           "correct": true
         }
       ],
-      "domain": "E6B",
-      "scope": "E6B"
+      "tags": [
+        "e6b"
+      ]
     },
     {
       "id": "E6B07",
@@ -9059,8 +9584,9 @@
           "correct": false
         }
       ],
-      "domain": "E6B",
-      "scope": "E6B"
+      "tags": [
+        "e6b"
+      ]
     },
     {
       "id": "E6B08",
@@ -9087,8 +9613,9 @@
           "correct": false
         }
       ],
-      "domain": "E6B",
-      "scope": "E6B"
+      "tags": [
+        "e6b"
+      ]
     },
     {
       "id": "E6B09",
@@ -9115,8 +9642,9 @@
           "correct": false
         }
       ],
-      "domain": "E6B",
-      "scope": "E6B"
+      "tags": [
+        "e6b"
+      ]
     },
     {
       "id": "E6B10",
@@ -9152,8 +9680,9 @@
           "correct": false
         }
       ],
-      "domain": "E6B",
-      "scope": "E6B",
+      "tags": [
+        "e6b"
+      ],
       "figure_dependent": true
     },
     {
@@ -9181,8 +9710,9 @@
           "correct": false
         }
       ],
-      "domain": "E6B",
-      "scope": "E6B"
+      "tags": [
+        "e6b"
+      ]
     },
     {
       "id": "E6C01",
@@ -9209,8 +9739,9 @@
           "correct": false
         }
       ],
-      "domain": "E6C",
-      "scope": "E6C"
+      "tags": [
+        "e6c"
+      ]
     },
     {
       "id": "E6C02",
@@ -9237,8 +9768,9 @@
           "correct": false
         }
       ],
-      "domain": "E6C",
-      "scope": "E6C"
+      "tags": [
+        "e6c"
+      ]
     },
     {
       "id": "E6C03",
@@ -9265,8 +9797,9 @@
           "correct": false
         }
       ],
-      "domain": "E6C",
-      "scope": "E6C"
+      "tags": [
+        "e6c"
+      ]
     },
     {
       "id": "E6C04",
@@ -9293,8 +9826,9 @@
           "correct": false
         }
       ],
-      "domain": "E6C",
-      "scope": "E6C"
+      "tags": [
+        "e6c"
+      ]
     },
     {
       "id": "E6C05",
@@ -9321,8 +9855,9 @@
           "correct": true
         }
       ],
-      "domain": "E6C",
-      "scope": "E6C"
+      "tags": [
+        "e6c"
+      ]
     },
     {
       "id": "E6C06",
@@ -9349,8 +9884,9 @@
           "correct": false
         }
       ],
-      "domain": "E6C",
-      "scope": "E6C"
+      "tags": [
+        "e6c"
+      ]
     },
     {
       "id": "E6C07",
@@ -9377,8 +9913,9 @@
           "correct": false
         }
       ],
-      "domain": "E6C",
-      "scope": "E6C"
+      "tags": [
+        "e6c"
+      ]
     },
     {
       "id": "E6C08",
@@ -9414,8 +9951,9 @@
           "correct": false
         }
       ],
-      "domain": "E6C",
-      "scope": "E6C",
+      "tags": [
+        "e6c"
+      ],
       "figure_dependent": true
     },
     {
@@ -9443,8 +9981,9 @@
           "correct": false
         }
       ],
-      "domain": "E6C",
-      "scope": "E6C"
+      "tags": [
+        "e6c"
+      ]
     },
     {
       "id": "E6C10",
@@ -9480,8 +10019,9 @@
           "correct": true
         }
       ],
-      "domain": "E6C",
-      "scope": "E6C",
+      "tags": [
+        "e6c"
+      ],
       "figure_dependent": true
     },
     {
@@ -9518,8 +10058,9 @@
           "correct": false
         }
       ],
-      "domain": "E6C",
-      "scope": "E6C",
+      "tags": [
+        "e6c"
+      ],
       "figure_dependent": true
     },
     {
@@ -9547,8 +10088,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D02",
@@ -9575,8 +10117,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D03",
@@ -9603,8 +10146,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D04",
@@ -9631,8 +10175,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D05",
@@ -9659,8 +10204,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D06",
@@ -9687,8 +10233,9 @@
           "correct": true
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D07",
@@ -9715,8 +10262,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D08",
@@ -9743,8 +10291,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D09",
@@ -9771,8 +10320,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D10",
@@ -9799,8 +10349,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D11",
@@ -9827,8 +10378,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D12",
@@ -9855,8 +10407,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6D13",
@@ -9883,8 +10436,9 @@
           "correct": false
         }
       ],
-      "domain": "E6D",
-      "scope": "E6D"
+      "tags": [
+        "e6d"
+      ]
     },
     {
       "id": "E6E01",
@@ -9911,8 +10465,9 @@
           "correct": false
         }
       ],
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6E02",
@@ -9939,8 +10494,9 @@
           "correct": false
         }
       ],
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6E03",
@@ -9967,8 +10523,9 @@
           "correct": true
         }
       ],
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6E04",
@@ -9995,8 +10552,9 @@
           "correct": false
         }
       ],
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6E05",
@@ -10023,8 +10581,9 @@
           "correct": false
         }
       ],
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6E06",
@@ -10051,8 +10610,9 @@
           "correct": true
         }
       ],
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6E07",
@@ -10079,8 +10639,9 @@
           "correct": true
         }
       ],
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6E08",
@@ -10107,8 +10668,9 @@
           "correct": false
         }
       ],
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6E09",
@@ -10135,15 +10697,17 @@
           "correct": true
         }
       ],
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6E10",
       "front": "What advantage does surface-mount technology offer at RF compared to using through-hole components?",
       "back": "Smaller circuit area\nShorter circuit-board traces\nComponents have less parasitic inductance and capacitance",
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6E11",
@@ -10170,8 +10734,9 @@
           "correct": true
         }
       ],
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6E12",
@@ -10198,8 +10763,9 @@
           "correct": false
         }
       ],
-      "domain": "E6E",
-      "scope": "E6E"
+      "tags": [
+        "e6e"
+      ]
     },
     {
       "id": "E6F01",
@@ -10226,8 +10792,9 @@
           "correct": false
         }
       ],
-      "domain": "E6F",
-      "scope": "E6F"
+      "tags": [
+        "e6f"
+      ]
     },
     {
       "id": "E6F02",
@@ -10254,8 +10821,9 @@
           "correct": false
         }
       ],
-      "domain": "E6F",
-      "scope": "E6F"
+      "tags": [
+        "e6f"
+      ]
     },
     {
       "id": "E6F03",
@@ -10282,8 +10850,9 @@
           "correct": true
         }
       ],
-      "domain": "E6F",
-      "scope": "E6F"
+      "tags": [
+        "e6f"
+      ]
     },
     {
       "id": "E6F04",
@@ -10310,8 +10879,9 @@
           "correct": false
         }
       ],
-      "domain": "E6F",
-      "scope": "E6F"
+      "tags": [
+        "e6f"
+      ]
     },
     {
       "id": "E6F05",
@@ -10338,8 +10908,9 @@
           "correct": false
         }
       ],
-      "domain": "E6F",
-      "scope": "E6F"
+      "tags": [
+        "e6f"
+      ]
     },
     {
       "id": "E6F06",
@@ -10366,8 +10937,9 @@
           "correct": false
         }
       ],
-      "domain": "E6F",
-      "scope": "E6F"
+      "tags": [
+        "e6f"
+      ]
     },
     {
       "id": "E6F07",
@@ -10394,8 +10966,9 @@
           "correct": false
         }
       ],
-      "domain": "E6F",
-      "scope": "E6F"
+      "tags": [
+        "e6f"
+      ]
     },
     {
       "id": "E6F08",
@@ -10422,8 +10995,9 @@
           "correct": false
         }
       ],
-      "domain": "E6F",
-      "scope": "E6F"
+      "tags": [
+        "e6f"
+      ]
     },
     {
       "id": "E6F09",
@@ -10450,8 +11024,9 @@
           "correct": true
         }
       ],
-      "domain": "E6F",
-      "scope": "E6F"
+      "tags": [
+        "e6f"
+      ]
     },
     {
       "id": "E6F10",
@@ -10478,8 +11053,9 @@
           "correct": false
         }
       ],
-      "domain": "E6F",
-      "scope": "E6F"
+      "tags": [
+        "e6f"
+      ]
     },
     {
       "id": "E6F11",
@@ -10506,8 +11082,9 @@
           "correct": false
         }
       ],
-      "domain": "E6F",
-      "scope": "E6F"
+      "tags": [
+        "e6f"
+      ]
     },
     {
       "id": "E7A01",
@@ -10534,8 +11111,9 @@
           "correct": false
         }
       ],
-      "domain": "E7A",
-      "scope": "E7A"
+      "tags": [
+        "e7a"
+      ]
     },
     {
       "id": "E7A02",
@@ -10562,8 +11140,9 @@
           "correct": false
         }
       ],
-      "domain": "E7A",
-      "scope": "E7A"
+      "tags": [
+        "e7a"
+      ]
     },
     {
       "id": "E7A03",
@@ -10590,8 +11169,9 @@
           "correct": false
         }
       ],
-      "domain": "E7A",
-      "scope": "E7A"
+      "tags": [
+        "e7a"
+      ]
     },
     {
       "id": "E7A04",
@@ -10618,8 +11198,9 @@
           "correct": false
         }
       ],
-      "domain": "E7A",
-      "scope": "E7A"
+      "tags": [
+        "e7a"
+      ]
     },
     {
       "id": "E7A05",
@@ -10646,8 +11227,9 @@
           "correct": true
         }
       ],
-      "domain": "E7A",
-      "scope": "E7A"
+      "tags": [
+        "e7a"
+      ]
     },
     {
       "id": "E7A06",
@@ -10674,8 +11256,9 @@
           "correct": false
         }
       ],
-      "domain": "E7A",
-      "scope": "E7A"
+      "tags": [
+        "e7a"
+      ]
     },
     {
       "id": "E7A07",
@@ -10702,8 +11285,9 @@
           "correct": true
         }
       ],
-      "domain": "E7A",
-      "scope": "E7A"
+      "tags": [
+        "e7a"
+      ]
     },
     {
       "id": "E7A08",
@@ -10730,8 +11314,9 @@
           "correct": false
         }
       ],
-      "domain": "E7A",
-      "scope": "E7A"
+      "tags": [
+        "e7a"
+      ]
     },
     {
       "id": "E7A09",
@@ -10758,8 +11343,9 @@
           "correct": false
         }
       ],
-      "domain": "E7A",
-      "scope": "E7A"
+      "tags": [
+        "e7a"
+      ]
     },
     {
       "id": "E7A10",
@@ -10786,8 +11372,9 @@
           "correct": false
         }
       ],
-      "domain": "E7A",
-      "scope": "E7A"
+      "tags": [
+        "e7a"
+      ]
     },
     {
       "id": "E7A11",
@@ -10814,8 +11401,9 @@
           "correct": true
         }
       ],
-      "domain": "E7A",
-      "scope": "E7A"
+      "tags": [
+        "e7a"
+      ]
     },
     {
       "id": "E7B01",
@@ -10842,8 +11430,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B02",
@@ -10870,8 +11459,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B03",
@@ -10898,8 +11488,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B04",
@@ -10926,8 +11517,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B05",
@@ -10954,8 +11546,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B06",
@@ -10982,8 +11575,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B07",
@@ -11010,8 +11604,9 @@
           "correct": true
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B08",
@@ -11038,8 +11633,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B09",
@@ -11066,8 +11662,9 @@
           "correct": true
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B10",
@@ -11103,8 +11700,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B",
+      "tags": [
+        "e7b"
+      ],
       "figure_dependent": true
     },
     {
@@ -11141,8 +11739,9 @@
           "correct": true
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B",
+      "tags": [
+        "e7b"
+      ],
       "figure_dependent": true
     },
     {
@@ -11179,8 +11778,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B",
+      "tags": [
+        "e7b"
+      ],
       "figure_dependent": true
     },
     {
@@ -11208,8 +11808,9 @@
           "correct": true
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B14",
@@ -11236,8 +11837,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B15",
@@ -11264,8 +11866,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B16",
@@ -11292,8 +11895,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B17",
@@ -11320,8 +11924,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7B18",
@@ -11348,8 +11953,9 @@
           "correct": false
         }
       ],
-      "domain": "E7B",
-      "scope": "E7B"
+      "tags": [
+        "e7b"
+      ]
     },
     {
       "id": "E7C01",
@@ -11376,8 +11982,9 @@
           "correct": true
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7C02",
@@ -11404,8 +12011,9 @@
           "correct": false
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7C03",
@@ -11432,8 +12040,9 @@
           "correct": false
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7C04",
@@ -11460,8 +12069,9 @@
           "correct": false
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7C05",
@@ -11488,8 +12098,9 @@
           "correct": true
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7C06",
@@ -11516,8 +12127,9 @@
           "correct": false
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7C07",
@@ -11544,8 +12156,9 @@
           "correct": false
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7C08",
@@ -11572,8 +12185,9 @@
           "correct": false
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7C09",
@@ -11600,8 +12214,9 @@
           "correct": true
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7C10",
@@ -11628,8 +12243,9 @@
           "correct": false
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7C11",
@@ -11656,8 +12272,9 @@
           "correct": false
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7C12",
@@ -11684,8 +12301,9 @@
           "correct": false
         }
       ],
-      "domain": "E7C",
-      "scope": "E7C"
+      "tags": [
+        "e7c"
+      ]
     },
     {
       "id": "E7D01",
@@ -11712,8 +12330,9 @@
           "correct": true
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7D02",
@@ -11740,8 +12359,9 @@
           "correct": false
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7D03",
@@ -11768,8 +12388,9 @@
           "correct": false
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7D04",
@@ -11796,8 +12417,9 @@
           "correct": false
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7D05",
@@ -11824,8 +12446,9 @@
           "correct": true
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7D06",
@@ -11861,8 +12484,9 @@
           "correct": false
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D",
+      "tags": [
+        "e7d"
+      ],
       "figure_dependent": true
     },
     {
@@ -11899,8 +12523,9 @@
           "correct": false
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D",
+      "tags": [
+        "e7d"
+      ],
       "figure_dependent": true
     },
     {
@@ -11937,8 +12562,9 @@
           "correct": false
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D",
+      "tags": [
+        "e7d"
+      ],
       "figure_dependent": true
     },
     {
@@ -11966,8 +12592,9 @@
           "correct": false
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7D10",
@@ -11994,8 +12621,9 @@
           "correct": false
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7D11",
@@ -12022,8 +12650,9 @@
           "correct": true
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7D12",
@@ -12050,8 +12679,9 @@
           "correct": false
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7D13",
@@ -12078,15 +12708,17 @@
           "correct": false
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7D14",
       "front": "What is the purpose of connecting equal-value resistors across power supply filter capacitors connected in series?",
       "back": "Equalize the voltage across each capacitor\nDischarge the capacitors when voltage is removed\nProvide a minimum load on the supply",
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7D15",
@@ -12113,8 +12745,9 @@
           "correct": true
         }
       ],
-      "domain": "E7D",
-      "scope": "E7D"
+      "tags": [
+        "e7d"
+      ]
     },
     {
       "id": "E7E01",
@@ -12141,8 +12774,9 @@
           "correct": false
         }
       ],
-      "domain": "E7E",
-      "scope": "E7E"
+      "tags": [
+        "e7e"
+      ]
     },
     {
       "id": "E7E02",
@@ -12169,8 +12803,9 @@
           "correct": true
         }
       ],
-      "domain": "E7E",
-      "scope": "E7E"
+      "tags": [
+        "e7e"
+      ]
     },
     {
       "id": "E7E03",
@@ -12197,8 +12832,9 @@
           "correct": true
         }
       ],
-      "domain": "E7E",
-      "scope": "E7E"
+      "tags": [
+        "e7e"
+      ]
     },
     {
       "id": "E7E04",
@@ -12225,8 +12861,9 @@
           "correct": false
         }
       ],
-      "domain": "E7E",
-      "scope": "E7E"
+      "tags": [
+        "e7e"
+      ]
     },
     {
       "id": "E7E05",
@@ -12253,8 +12890,9 @@
           "correct": true
         }
       ],
-      "domain": "E7E",
-      "scope": "E7E"
+      "tags": [
+        "e7e"
+      ]
     },
     {
       "id": "E7E06",
@@ -12281,8 +12919,9 @@
           "correct": false
         }
       ],
-      "domain": "E7E",
-      "scope": "E7E"
+      "tags": [
+        "e7e"
+      ]
     },
     {
       "id": "E7E07",
@@ -12309,8 +12948,9 @@
           "correct": false
         }
       ],
-      "domain": "E7E",
-      "scope": "E7E"
+      "tags": [
+        "e7e"
+      ]
     },
     {
       "id": "E7E08",
@@ -12337,8 +12977,9 @@
           "correct": false
         }
       ],
-      "domain": "E7E",
-      "scope": "E7E"
+      "tags": [
+        "e7e"
+      ]
     },
     {
       "id": "E7E09",
@@ -12365,8 +13006,9 @@
           "correct": false
         }
       ],
-      "domain": "E7E",
-      "scope": "E7E"
+      "tags": [
+        "e7e"
+      ]
     },
     {
       "id": "E7E10",
@@ -12393,8 +13035,9 @@
           "correct": false
         }
       ],
-      "domain": "E7E",
-      "scope": "E7E"
+      "tags": [
+        "e7e"
+      ]
     },
     {
       "id": "E7E11",
@@ -12421,8 +13064,9 @@
           "correct": false
         }
       ],
-      "domain": "E7E",
-      "scope": "E7E"
+      "tags": [
+        "e7e"
+      ]
     },
     {
       "id": "E7F01",
@@ -12449,8 +13093,9 @@
           "correct": false
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F02",
@@ -12477,8 +13122,9 @@
           "correct": false
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F03",
@@ -12505,8 +13151,9 @@
           "correct": false
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F04",
@@ -12533,8 +13180,9 @@
           "correct": true
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F05",
@@ -12561,8 +13209,9 @@
           "correct": false
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F06",
@@ -12589,8 +13238,9 @@
           "correct": true
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F07",
@@ -12617,8 +13267,9 @@
           "correct": false
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F08",
@@ -12645,8 +13296,9 @@
           "correct": false
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F09",
@@ -12673,8 +13325,9 @@
           "correct": false
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F10",
@@ -12701,8 +13354,9 @@
           "correct": false
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F11",
@@ -12729,8 +13383,9 @@
           "correct": false
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F12",
@@ -12757,8 +13412,9 @@
           "correct": false
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F13",
@@ -12785,8 +13441,9 @@
           "correct": true
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7F14",
@@ -12813,8 +13470,9 @@
           "correct": false
         }
       ],
-      "domain": "E7F",
-      "scope": "E7F"
+      "tags": [
+        "e7f"
+      ]
     },
     {
       "id": "E7G01",
@@ -12841,8 +13499,9 @@
           "correct": false
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G"
+      "tags": [
+        "e7g"
+      ]
     },
     {
       "id": "E7G02",
@@ -12869,8 +13528,9 @@
           "correct": true
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G"
+      "tags": [
+        "e7g"
+      ]
     },
     {
       "id": "E7G03",
@@ -12897,8 +13557,9 @@
           "correct": true
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G"
+      "tags": [
+        "e7g"
+      ]
     },
     {
       "id": "E7G04",
@@ -12925,8 +13586,9 @@
           "correct": false
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G"
+      "tags": [
+        "e7g"
+      ]
     },
     {
       "id": "E7G05",
@@ -12953,8 +13615,9 @@
           "correct": false
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G"
+      "tags": [
+        "e7g"
+      ]
     },
     {
       "id": "E7G06",
@@ -12981,8 +13644,9 @@
           "correct": false
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G"
+      "tags": [
+        "e7g"
+      ]
     },
     {
       "id": "E7G07",
@@ -13018,8 +13682,9 @@
           "correct": false
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G",
+      "tags": [
+        "e7g"
+      ],
       "figure_dependent": true
     },
     {
@@ -13047,8 +13712,9 @@
           "correct": true
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G"
+      "tags": [
+        "e7g"
+      ]
     },
     {
       "id": "E7G09",
@@ -13084,8 +13750,9 @@
           "correct": true
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G",
+      "tags": [
+        "e7g"
+      ],
       "figure_dependent": true
     },
     {
@@ -13122,8 +13789,9 @@
           "correct": false
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G",
+      "tags": [
+        "e7g"
+      ],
       "figure_dependent": true
     },
     {
@@ -13160,8 +13828,9 @@
           "correct": false
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G",
+      "tags": [
+        "e7g"
+      ],
       "figure_dependent": true
     },
     {
@@ -13189,8 +13858,9 @@
           "correct": false
         }
       ],
-      "domain": "E7G",
-      "scope": "E7G"
+      "tags": [
+        "e7g"
+      ]
     },
     {
       "id": "E7H01",
@@ -13217,8 +13887,9 @@
           "correct": true
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H02",
@@ -13245,8 +13916,9 @@
           "correct": false
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H03",
@@ -13273,8 +13945,9 @@
           "correct": false
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H04",
@@ -13301,8 +13974,9 @@
           "correct": false
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H05",
@@ -13329,8 +14003,9 @@
           "correct": true
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H06",
@@ -13357,8 +14032,9 @@
           "correct": false
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H07",
@@ -13385,8 +14061,9 @@
           "correct": true
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H08",
@@ -13413,8 +14090,9 @@
           "correct": false
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H09",
@@ -13441,8 +14119,9 @@
           "correct": false
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H10",
@@ -13469,8 +14148,9 @@
           "correct": false
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H11",
@@ -13497,8 +14177,9 @@
           "correct": false
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H12",
@@ -13525,15 +14206,17 @@
           "correct": false
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H13",
       "front": "What is a technique for providing highly accurate and stable oscillators needed for microwave transmission and reception?",
       "back": "Use a GPS signal reference\nUse a rubidium stabilized reference oscillator\nUse a temperature-controlled high Q dielectric resonator",
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H14",
@@ -13560,8 +14243,9 @@
           "correct": false
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E7H15",
@@ -13588,8 +14272,9 @@
           "correct": true
         }
       ],
-      "domain": "E7H",
-      "scope": "E7H"
+      "tags": [
+        "e7h"
+      ]
     },
     {
       "id": "E8A01",
@@ -13616,8 +14301,9 @@
           "correct": false
         }
       ],
-      "domain": "E8A",
-      "scope": "E8A"
+      "tags": [
+        "e8a"
+      ]
     },
     {
       "id": "E8A02",
@@ -13644,8 +14330,9 @@
           "correct": false
         }
       ],
-      "domain": "E8A",
-      "scope": "E8A"
+      "tags": [
+        "e8a"
+      ]
     },
     {
       "id": "E8A03",
@@ -13672,8 +14359,9 @@
           "correct": false
         }
       ],
-      "domain": "E8A",
-      "scope": "E8A"
+      "tags": [
+        "e8a"
+      ]
     },
     {
       "id": "E8A04",
@@ -13700,8 +14388,9 @@
           "correct": false
         }
       ],
-      "domain": "E8A",
-      "scope": "E8A"
+      "tags": [
+        "e8a"
+      ]
     },
     {
       "id": "E8A05",
@@ -13728,8 +14417,9 @@
           "correct": true
         }
       ],
-      "domain": "E8A",
-      "scope": "E8A"
+      "tags": [
+        "e8a"
+      ]
     },
     {
       "id": "E8A06",
@@ -13756,8 +14446,9 @@
           "correct": false
         }
       ],
-      "domain": "E8A",
-      "scope": "E8A"
+      "tags": [
+        "e8a"
+      ]
     },
     {
       "id": "E8A07",
@@ -13784,8 +14475,9 @@
           "correct": false
         }
       ],
-      "domain": "E8A",
-      "scope": "E8A"
+      "tags": [
+        "e8a"
+      ]
     },
     {
       "id": "E8A08",
@@ -13812,8 +14504,9 @@
           "correct": false
         }
       ],
-      "domain": "E8A",
-      "scope": "E8A"
+      "tags": [
+        "e8a"
+      ]
     },
     {
       "id": "E8A09",
@@ -13840,8 +14533,9 @@
           "correct": true
         }
       ],
-      "domain": "E8A",
-      "scope": "E8A"
+      "tags": [
+        "e8a"
+      ]
     },
     {
       "id": "E8A10",
@@ -13868,8 +14562,9 @@
           "correct": false
         }
       ],
-      "domain": "E8A",
-      "scope": "E8A"
+      "tags": [
+        "e8a"
+      ]
     },
     {
       "id": "E8A11",
@@ -13896,8 +14591,9 @@
           "correct": false
         }
       ],
-      "domain": "E8A",
-      "scope": "E8A"
+      "tags": [
+        "e8a"
+      ]
     },
     {
       "id": "E8B01",
@@ -13924,8 +14620,9 @@
           "correct": false
         }
       ],
-      "domain": "E8B",
-      "scope": "E8B"
+      "tags": [
+        "e8b"
+      ]
     },
     {
       "id": "E8B02",
@@ -13952,8 +14649,9 @@
           "correct": true
         }
       ],
-      "domain": "E8B",
-      "scope": "E8B"
+      "tags": [
+        "e8b"
+      ]
     },
     {
       "id": "E8B03",
@@ -13980,8 +14678,9 @@
           "correct": false
         }
       ],
-      "domain": "E8B",
-      "scope": "E8B"
+      "tags": [
+        "e8b"
+      ]
     },
     {
       "id": "E8B04",
@@ -14008,8 +14707,9 @@
           "correct": false
         }
       ],
-      "domain": "E8B",
-      "scope": "E8B"
+      "tags": [
+        "e8b"
+      ]
     },
     {
       "id": "E8B05",
@@ -14036,8 +14736,9 @@
           "correct": true
         }
       ],
-      "domain": "E8B",
-      "scope": "E8B"
+      "tags": [
+        "e8b"
+      ]
     },
     {
       "id": "E8B06",
@@ -14064,8 +14765,9 @@
           "correct": false
         }
       ],
-      "domain": "E8B",
-      "scope": "E8B"
+      "tags": [
+        "e8b"
+      ]
     },
     {
       "id": "E8B07",
@@ -14092,8 +14794,9 @@
           "correct": false
         }
       ],
-      "domain": "E8B",
-      "scope": "E8B"
+      "tags": [
+        "e8b"
+      ]
     },
     {
       "id": "E8B08",
@@ -14120,8 +14823,9 @@
           "correct": true
         }
       ],
-      "domain": "E8B",
-      "scope": "E8B"
+      "tags": [
+        "e8b"
+      ]
     },
     {
       "id": "E8B09",
@@ -14148,8 +14852,9 @@
           "correct": false
         }
       ],
-      "domain": "E8B",
-      "scope": "E8B"
+      "tags": [
+        "e8b"
+      ]
     },
     {
       "id": "E8B10",
@@ -14176,8 +14881,9 @@
           "correct": false
         }
       ],
-      "domain": "E8B",
-      "scope": "E8B"
+      "tags": [
+        "e8b"
+      ]
     },
     {
       "id": "E8B11",
@@ -14204,8 +14910,9 @@
           "correct": false
         }
       ],
-      "domain": "E8B",
-      "scope": "E8B"
+      "tags": [
+        "e8b"
+      ]
     },
     {
       "id": "E8C01",
@@ -14232,8 +14939,9 @@
           "correct": false
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8C02",
@@ -14260,8 +14968,9 @@
           "correct": false
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8C03",
@@ -14288,8 +14997,9 @@
           "correct": false
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8C04",
@@ -14316,8 +15026,9 @@
           "correct": false
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8C05",
@@ -14344,8 +15055,9 @@
           "correct": false
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8C06",
@@ -14372,8 +15084,9 @@
           "correct": false
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8C07",
@@ -14400,8 +15113,9 @@
           "correct": false
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8C08",
@@ -14428,8 +15142,9 @@
           "correct": true
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8C09",
@@ -14456,8 +15171,9 @@
           "correct": true
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8C10",
@@ -14484,8 +15200,9 @@
           "correct": false
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8C11",
@@ -14512,8 +15229,9 @@
           "correct": false
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8C12",
@@ -14540,8 +15258,9 @@
           "correct": false
         }
       ],
-      "domain": "E8C",
-      "scope": "E8C"
+      "tags": [
+        "e8c"
+      ]
     },
     {
       "id": "E8D01",
@@ -14568,8 +15287,9 @@
           "correct": false
         }
       ],
-      "domain": "E8D",
-      "scope": "E8D"
+      "tags": [
+        "e8d"
+      ]
     },
     {
       "id": "E8D02",
@@ -14596,8 +15316,9 @@
           "correct": false
         }
       ],
-      "domain": "E8D",
-      "scope": "E8D"
+      "tags": [
+        "e8d"
+      ]
     },
     {
       "id": "E8D03",
@@ -14624,8 +15345,9 @@
           "correct": true
         }
       ],
-      "domain": "E8D",
-      "scope": "E8D"
+      "tags": [
+        "e8d"
+      ]
     },
     {
       "id": "E8D04",
@@ -14652,8 +15374,9 @@
           "correct": false
         }
       ],
-      "domain": "E8D",
-      "scope": "E8D"
+      "tags": [
+        "e8d"
+      ]
     },
     {
       "id": "E8D05",
@@ -14680,8 +15403,9 @@
           "correct": false
         }
       ],
-      "domain": "E8D",
-      "scope": "E8D"
+      "tags": [
+        "e8d"
+      ]
     },
     {
       "id": "E8D06",
@@ -14708,8 +15432,9 @@
           "correct": true
         }
       ],
-      "domain": "E8D",
-      "scope": "E8D"
+      "tags": [
+        "e8d"
+      ]
     },
     {
       "id": "E8D07",
@@ -14736,8 +15461,9 @@
           "correct": true
         }
       ],
-      "domain": "E8D",
-      "scope": "E8D"
+      "tags": [
+        "e8d"
+      ]
     },
     {
       "id": "E8D08",
@@ -14764,8 +15490,9 @@
           "correct": true
         }
       ],
-      "domain": "E8D",
-      "scope": "E8D"
+      "tags": [
+        "e8d"
+      ]
     },
     {
       "id": "E8D09",
@@ -14792,8 +15519,9 @@
           "correct": true
         }
       ],
-      "domain": "E8D",
-      "scope": "E8D"
+      "tags": [
+        "e8d"
+      ]
     },
     {
       "id": "E8D10",
@@ -14820,8 +15548,9 @@
           "correct": false
         }
       ],
-      "domain": "E8D",
-      "scope": "E8D"
+      "tags": [
+        "e8d"
+      ]
     },
     {
       "id": "E8D11",
@@ -14848,8 +15577,9 @@
           "correct": false
         }
       ],
-      "domain": "E8D",
-      "scope": "E8D"
+      "tags": [
+        "e8d"
+      ]
     },
     {
       "id": "E9A01",
@@ -14876,8 +15606,9 @@
           "correct": false
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A02",
@@ -14904,8 +15635,9 @@
           "correct": true
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A03",
@@ -14932,8 +15664,9 @@
           "correct": false
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A04",
@@ -14960,8 +15693,9 @@
           "correct": false
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A05",
@@ -14988,8 +15722,9 @@
           "correct": true
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A06",
@@ -15016,8 +15751,9 @@
           "correct": false
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A07",
@@ -15044,8 +15780,9 @@
           "correct": false
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A08",
@@ -15072,8 +15809,9 @@
           "correct": false
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A09",
@@ -15100,8 +15838,9 @@
           "correct": false
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A10",
@@ -15128,8 +15867,9 @@
           "correct": false
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A11",
@@ -15156,8 +15896,9 @@
           "correct": false
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A12",
@@ -15184,8 +15925,9 @@
           "correct": false
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9A13",
@@ -15212,8 +15954,9 @@
           "correct": false
         }
       ],
-      "domain": "E9A",
-      "scope": "E9A"
+      "tags": [
+        "e9a"
+      ]
     },
     {
       "id": "E9B01",
@@ -15249,8 +15992,9 @@
           "correct": false
         }
       ],
-      "domain": "E9B",
-      "scope": "E9B",
+      "tags": [
+        "e9b"
+      ],
       "figure_dependent": true
     },
     {
@@ -15287,8 +16031,9 @@
           "correct": false
         }
       ],
-      "domain": "E9B",
-      "scope": "E9B",
+      "tags": [
+        "e9b"
+      ],
       "figure_dependent": true
     },
     {
@@ -15325,8 +16070,9 @@
           "correct": false
         }
       ],
-      "domain": "E9B",
-      "scope": "E9B",
+      "tags": [
+        "e9b"
+      ],
       "figure_dependent": true
     },
     {
@@ -15363,8 +16109,9 @@
           "correct": false
         }
       ],
-      "domain": "E9B",
-      "scope": "E9B",
+      "tags": [
+        "e9b"
+      ],
       "figure_dependent": true
     },
     {
@@ -15401,8 +16148,9 @@
           "correct": false
         }
       ],
-      "domain": "E9B",
-      "scope": "E9B",
+      "tags": [
+        "e9b"
+      ],
       "figure_dependent": true
     },
     {
@@ -15439,8 +16187,9 @@
           "correct": false
         }
       ],
-      "domain": "E9B",
-      "scope": "E9B",
+      "tags": [
+        "e9b"
+      ],
       "figure_dependent": true
     },
     {
@@ -15468,8 +16217,9 @@
           "correct": false
         }
       ],
-      "domain": "E9B",
-      "scope": "E9B"
+      "tags": [
+        "e9b"
+      ]
     },
     {
       "id": "E9B08",
@@ -15496,8 +16246,9 @@
           "correct": true
         }
       ],
-      "domain": "E9B",
-      "scope": "E9B"
+      "tags": [
+        "e9b"
+      ]
     },
     {
       "id": "E9B09",
@@ -15524,8 +16275,9 @@
           "correct": false
         }
       ],
-      "domain": "E9B",
-      "scope": "E9B"
+      "tags": [
+        "e9b"
+      ]
     },
     {
       "id": "E9B10",
@@ -15552,8 +16304,9 @@
           "correct": false
         }
       ],
-      "domain": "E9B",
-      "scope": "E9B"
+      "tags": [
+        "e9b"
+      ]
     },
     {
       "id": "E9B11",
@@ -15580,8 +16333,9 @@
           "correct": false
         }
       ],
-      "domain": "E9B",
-      "scope": "E9B"
+      "tags": [
+        "e9b"
+      ]
     },
     {
       "id": "E9C01",
@@ -15608,8 +16362,9 @@
           "correct": true
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C02",
@@ -15636,8 +16391,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C03",
@@ -15664,8 +16420,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C04",
@@ -15692,8 +16449,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C05",
@@ -15720,8 +16478,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C06",
@@ -15748,8 +16507,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C07",
@@ -15776,8 +16536,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C08",
@@ -15804,8 +16565,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C09",
@@ -15832,8 +16594,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C10",
@@ -15860,8 +16623,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C11",
@@ -15888,8 +16652,9 @@
           "correct": true
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C12",
@@ -15916,8 +16681,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C13",
@@ -15944,8 +16710,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9C14",
@@ -15972,8 +16739,9 @@
           "correct": false
         }
       ],
-      "domain": "E9C",
-      "scope": "E9C"
+      "tags": [
+        "e9c"
+      ]
     },
     {
       "id": "E9D01",
@@ -16000,8 +16768,9 @@
           "correct": true
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9D02",
@@ -16028,8 +16797,9 @@
           "correct": false
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9D03",
@@ -16056,8 +16826,9 @@
           "correct": false
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9D04",
@@ -16084,8 +16855,9 @@
           "correct": false
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9D05",
@@ -16112,8 +16884,9 @@
           "correct": false
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9D06",
@@ -16140,8 +16913,9 @@
           "correct": false
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9D07",
@@ -16168,8 +16942,9 @@
           "correct": true
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9D08",
@@ -16196,8 +16971,9 @@
           "correct": false
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9D09",
@@ -16224,8 +17000,9 @@
           "correct": true
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9D10",
@@ -16252,8 +17029,9 @@
           "correct": false
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9D11",
@@ -16280,8 +17058,9 @@
           "correct": false
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9D12",
@@ -16308,8 +17087,9 @@
           "correct": false
         }
       ],
-      "domain": "E9D",
-      "scope": "E9D"
+      "tags": [
+        "e9d"
+      ]
     },
     {
       "id": "E9E01",
@@ -16336,8 +17116,9 @@
           "correct": false
         }
       ],
-      "domain": "E9E",
-      "scope": "E9E"
+      "tags": [
+        "e9e"
+      ]
     },
     {
       "id": "E9E02",
@@ -16364,8 +17145,9 @@
           "correct": false
         }
       ],
-      "domain": "E9E",
-      "scope": "E9E"
+      "tags": [
+        "e9e"
+      ]
     },
     {
       "id": "E9E03",
@@ -16392,8 +17174,9 @@
           "correct": true
         }
       ],
-      "domain": "E9E",
-      "scope": "E9E"
+      "tags": [
+        "e9e"
+      ]
     },
     {
       "id": "E9E04",
@@ -16420,8 +17203,9 @@
           "correct": false
         }
       ],
-      "domain": "E9E",
-      "scope": "E9E"
+      "tags": [
+        "e9e"
+      ]
     },
     {
       "id": "E9E05",
@@ -16448,8 +17232,9 @@
           "correct": false
         }
       ],
-      "domain": "E9E",
-      "scope": "E9E"
+      "tags": [
+        "e9e"
+      ]
     },
     {
       "id": "E9E06",
@@ -16476,8 +17261,9 @@
           "correct": false
         }
       ],
-      "domain": "E9E",
-      "scope": "E9E"
+      "tags": [
+        "e9e"
+      ]
     },
     {
       "id": "E9E07",
@@ -16504,8 +17290,9 @@
           "correct": false
         }
       ],
-      "domain": "E9E",
-      "scope": "E9E"
+      "tags": [
+        "e9e"
+      ]
     },
     {
       "id": "E9E08",
@@ -16532,8 +17319,9 @@
           "correct": false
         }
       ],
-      "domain": "E9E",
-      "scope": "E9E"
+      "tags": [
+        "e9e"
+      ]
     },
     {
       "id": "E9E09",
@@ -16560,8 +17348,9 @@
           "correct": false
         }
       ],
-      "domain": "E9E",
-      "scope": "E9E"
+      "tags": [
+        "e9e"
+      ]
     },
     {
       "id": "E9E10",
@@ -16588,8 +17377,9 @@
           "correct": false
         }
       ],
-      "domain": "E9E",
-      "scope": "E9E"
+      "tags": [
+        "e9e"
+      ]
     },
     {
       "id": "E9E11",
@@ -16616,8 +17406,9 @@
           "correct": false
         }
       ],
-      "domain": "E9E",
-      "scope": "E9E"
+      "tags": [
+        "e9e"
+      ]
     },
     {
       "id": "E9F01",
@@ -16644,8 +17435,9 @@
           "correct": true
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F02",
@@ -16672,8 +17464,9 @@
           "correct": false
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F03",
@@ -16700,8 +17493,9 @@
           "correct": true
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F04",
@@ -16728,8 +17522,9 @@
           "correct": false
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F05",
@@ -16756,8 +17551,9 @@
           "correct": true
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F06",
@@ -16784,8 +17580,9 @@
           "correct": false
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F07",
@@ -16812,15 +17609,17 @@
           "correct": false
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F08",
       "front": "What is a significant difference between foam dielectric coaxial cable and solid dielectric cable, assuming all other parameters are the same?",
       "back": "Foam dielectric has lower safe operating voltage limits\nFoam dielectric has lower loss per unit of length\nFoam dielectric has higher velocity factor",
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F09",
@@ -16847,8 +17646,9 @@
           "correct": false
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F10",
@@ -16875,8 +17675,9 @@
           "correct": false
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F11",
@@ -16903,8 +17704,9 @@
           "correct": false
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F12",
@@ -16931,8 +17733,9 @@
           "correct": true
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9F13",
@@ -16959,8 +17762,9 @@
           "correct": false
         }
       ],
-      "domain": "E9F",
-      "scope": "E9F"
+      "tags": [
+        "e9f"
+      ]
     },
     {
       "id": "E9G01",
@@ -16987,8 +17791,9 @@
           "correct": false
         }
       ],
-      "domain": "E9G",
-      "scope": "E9G"
+      "tags": [
+        "e9g"
+      ]
     },
     {
       "id": "E9G02",
@@ -17015,8 +17820,9 @@
           "correct": false
         }
       ],
-      "domain": "E9G",
-      "scope": "E9G"
+      "tags": [
+        "e9g"
+      ]
     },
     {
       "id": "E9G03",
@@ -17043,8 +17849,9 @@
           "correct": false
         }
       ],
-      "domain": "E9G",
-      "scope": "E9G"
+      "tags": [
+        "e9g"
+      ]
     },
     {
       "id": "E9G04",
@@ -17071,8 +17878,9 @@
           "correct": false
         }
       ],
-      "domain": "E9G",
-      "scope": "E9G"
+      "tags": [
+        "e9g"
+      ]
     },
     {
       "id": "E9G05",
@@ -17099,8 +17907,9 @@
           "correct": false
         }
       ],
-      "domain": "E9G",
-      "scope": "E9G"
+      "tags": [
+        "e9g"
+      ]
     },
     {
       "id": "E9G06",
@@ -17136,8 +17945,9 @@
           "correct": false
         }
       ],
-      "domain": "E9G",
-      "scope": "E9G",
+      "tags": [
+        "e9g"
+      ],
       "figure_dependent": true
     },
     {
@@ -17174,8 +17984,9 @@
           "correct": true
         }
       ],
-      "domain": "E9G",
-      "scope": "E9G",
+      "tags": [
+        "e9g"
+      ],
       "figure_dependent": true
     },
     {
@@ -17203,8 +18014,9 @@
           "correct": false
         }
       ],
-      "domain": "E9G",
-      "scope": "E9G"
+      "tags": [
+        "e9g"
+      ]
     },
     {
       "id": "E9G09",
@@ -17231,8 +18043,9 @@
           "correct": false
         }
       ],
-      "domain": "E9G",
-      "scope": "E9G"
+      "tags": [
+        "e9g"
+      ]
     },
     {
       "id": "E9G10",
@@ -17259,8 +18072,9 @@
           "correct": true
         }
       ],
-      "domain": "E9G",
-      "scope": "E9G"
+      "tags": [
+        "e9g"
+      ]
     },
     {
       "id": "E9G11",
@@ -17287,8 +18101,9 @@
           "correct": false
         }
       ],
-      "domain": "E9G",
-      "scope": "E9G"
+      "tags": [
+        "e9g"
+      ]
     },
     {
       "id": "E9H01",
@@ -17315,8 +18130,9 @@
           "correct": true
         }
       ],
-      "domain": "E9H",
-      "scope": "E9H"
+      "tags": [
+        "e9h"
+      ]
     },
     {
       "id": "E9H02",
@@ -17343,8 +18159,9 @@
           "correct": false
         }
       ],
-      "domain": "E9H",
-      "scope": "E9H"
+      "tags": [
+        "e9h"
+      ]
     },
     {
       "id": "E9H03",
@@ -17371,8 +18188,9 @@
           "correct": true
         }
       ],
-      "domain": "E9H",
-      "scope": "E9H"
+      "tags": [
+        "e9h"
+      ]
     },
     {
       "id": "E9H04",
@@ -17399,8 +18217,9 @@
           "correct": false
         }
       ],
-      "domain": "E9H",
-      "scope": "E9H"
+      "tags": [
+        "e9h"
+      ]
     },
     {
       "id": "E9H05",
@@ -17427,8 +18246,9 @@
           "correct": false
         }
       ],
-      "domain": "E9H",
-      "scope": "E9H"
+      "tags": [
+        "e9h"
+      ]
     },
     {
       "id": "E9H06",
@@ -17455,8 +18275,9 @@
           "correct": false
         }
       ],
-      "domain": "E9H",
-      "scope": "E9H"
+      "tags": [
+        "e9h"
+      ]
     },
     {
       "id": "E9H07",
@@ -17483,8 +18304,9 @@
           "correct": true
         }
       ],
-      "domain": "E9H",
-      "scope": "E9H"
+      "tags": [
+        "e9h"
+      ]
     },
     {
       "id": "E9H08",
@@ -17511,8 +18333,9 @@
           "correct": false
         }
       ],
-      "domain": "E9H",
-      "scope": "E9H"
+      "tags": [
+        "e9h"
+      ]
     },
     {
       "id": "E9H09",
@@ -17539,8 +18362,9 @@
           "correct": false
         }
       ],
-      "domain": "E9H",
-      "scope": "E9H"
+      "tags": [
+        "e9h"
+      ]
     },
     {
       "id": "E9H10",
@@ -17567,8 +18391,9 @@
           "correct": true
         }
       ],
-      "domain": "E9H",
-      "scope": "E9H"
+      "tags": [
+        "e9h"
+      ]
     },
     {
       "id": "E9H11",
@@ -17595,8 +18420,9 @@
           "correct": false
         }
       ],
-      "domain": "E9H",
-      "scope": "E9H"
+      "tags": [
+        "e9h"
+      ]
     }
   ]
 }

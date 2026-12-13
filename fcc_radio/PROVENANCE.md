@@ -26,7 +26,7 @@ rewritten by hand.
 The 44 figure-dependent cards (12 Technician, 5 General, 27 Extra) embed figure
 bytes from the BaksiLi `data/us/images/` directory (`E5-1.png`, `G7-1.png`, …).
 The question text always carries the figure reference (e.g. "Figure E5-1"); the
-bytes ride as a sibling `figure` media object.
+bytes ride on the front side (`front.media`).
 
 ## Conversion record
 
@@ -97,6 +97,17 @@ bytes ride as a sibling `figure` media object.
   Card counts, ids, order, options, domains, `figure_dependent` and the manifest
   rows are unchanged; the diff is the rewritten fronts and the relocated figure
   bytes alone.
+- 2026-12-13 (sixth re-emission): the one-label rewrite. The engine folded its
+  three label words (`scope`, `domain`, free-form `tags`) into one slug
+  vocabulary and the document gained its own marker, so each card's `domain` +
+  `scope` pair is now a single `tags` label — the FCC question group, slugged
+  (`T5D` → `t5d`) — and the deck declares that vocabulary once in
+  `tag_definitions` (`{"slug": "t5d", "label": "T5D"}`, the group code standing
+  in for a title the pools do not carry). The document is now marked
+  `"spec": "learn-me-deck-document"` + `"version": 1` at the top. There is no
+  second tag level: a card is tagged with its group only, never its subelement.
+  Card counts, ids, order, options, `figure_dependent` and the manifest rows are
+  unchanged; the diff is the label change and the marker.
 
 ## License
 

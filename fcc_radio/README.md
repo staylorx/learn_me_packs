@@ -7,13 +7,13 @@ learn_me install can consume these without a custom import path.
 
 ## Packs
 
-| Pack | License | Pool period | Cards | Figure-dependent | Embedded figures |
-|------|---------|-------------|-------|------------------|------------------|
-| `packs/technician_2018-2022.json` | Technician | `CC0-1.0` | 2018-2022 | 423 | 12 | 12 |
-| `packs/general_2019-2023.json` | General | `CC0-1.0` | 2019-2023 | 454 | 5 | 5 |
-| `packs/extra_2020-2024.json` | Extra | `CC0-1.0` | 2020-2024 | 622 | 27 | 27 |
+| Pack | Level | License | Pool period | Cards | Figure-dependent |
+|------|-------|---------|-------------|-------|------------------|
+| `packs/technician_2018-2022.json` | Technician | `CC0-1.0` | 2018-2022 | 423 | 12 |
+| `packs/general_2019-2023.json` | General | `CC0-1.0` | 2019-2023 | 454 | 5 |
+| `packs/extra_2020-2024.json` | Extra | `CC0-1.0` | 2020-2024 | 622 | 27 |
 
-**Total: 1,499 cards, 44 figure-dependent, 44 figures embedded.**
+**Total: 1,499 cards, 44 figure-dependent, each with its figure embedded.**
 
 Every pack carries its license + provenance at deck level — `source_license`,
 `license_url`, `source`, `provenance` — so the terms travel with the data even
@@ -25,17 +25,31 @@ Each deck id (`us-technician-2018-2022`, …) derives from the pool filename, so
 regenerated corpus keeps the same id and re-importing reuses cards instead of
 duplicating them.
 
+## The labeling — the question group
+
+Every card carries **one tag: its FCC question group** (the subelement — `T5D`,
+`E5C`, …), slugged from the pool code — `T5D` → `t5d`. The group is the deck's
+unit of study: a student reads one group at a time (`learn_me … study due --deck
+us-technician-2018-2022 --tag t5d`). The deck declares the whole vocabulary once at
+deck level in `tag_definitions` — `{"slug": "t5d", "label": "T5D"}` — the group
+code serving as its own display label, since the source pools carry no long group
+titles. There is **no second level**: the card is *not* also tagged with its
+subelement (`t5`), which would be the tag hierarchy the one-label system rejects.
+
 ## The format
 
 This is the learn_me **JSON deck document** — the same shape the engine's
 `JsonDeckParser` reads and its `InterchangeDeckFileExporter` writes
 (`packages/parser-json`). One document, one field mapping; a deck can go out and
-come back the same deck.
+come back the same deck. It states its own marker at the top — `spec`
+(`learn-me-deck-document`) and `version` (`1`) — so a consumer tells a deck
+document from a pack manifest (`learn-me-pack-manifest`).
 
 ```json
 {
+  "spec": "learn-me-deck-document",
+  "version": 1,
   "deck": "us-extra-2020-2024",
-  "domain": "Extra",
   "source_license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
   "source": "NCVEC FCC Extra Question Pool (2020-2024)",
@@ -43,24 +57,30 @@ come back the same deck.
     "source_url": "https://www.ncvec.org/index.php/amateur-question-pools",
     "sources": ["fcc-pool:US-Extra-2020-2024.json"]
   },
+  "tag_definitions": [
+    {"slug": "e5c", "label": "E5C"}
+  ],
   "cards": [
     {
       "id": "E5C10",
-      "front": "Which point on Figure E5-1 best represents the impedance …",
-      "shape": "simple_mcq",
+      "front": {
+        "text": "Which point on Figure E5-1 best represents the impedance …",
+        "media": [
+          {
+            "kind": "image",
+            "mime_type": "image/png",
+            "data": "<base64 bytes>"
+          }
+        ]
+      },
       "options": [
-        {"label": "A", "text": "…", "score": 0},
-        {"label": "B", "text": "…", "score": 5},
-        {"label": "C", "text": "…", "score": 0}
+        {"label": "A", "text": "…", "correct": false},
+        {"label": "B", "text": "…", "correct": true},
+        {"label": "C", "text": "…", "correct": false}
       ],
-      "domain": "E5C",
+      "tags": ["e5c"],
       "bok_references": "97.301",
-      "figure_dependent": true,
-      "figure": {
-        "kind": "image",
-        "mime_type": "image/png",
-        "data": "<base64 bytes>"
-      }
+      "figure_dependent": true
     }
   ]
 }
@@ -71,25 +91,20 @@ come back the same deck.
 | Field | Means |
 |-------|-------|
 | `id` | FCC pool serial (e.g. `T1A01`, `G7A09`); the card's stable identity — re-import reuses the card. |
-| `front` | The question text (always text; see the figure note below). |
-| `shape` | `simple_mcq` — one best answer among options (each FCC question has a single correct choice). |
-| `options` | Answer choices with explicit scores; best = 5, distracters = 0. |
-| `domain` | The FCC subelement group (e.g. `T1A`, `E5C`); lets the deck sort/filter in-app. |
+| `front` | The question — its text, or `{text, media}` when the question carries a figure. |
+| `options` | Answer choices, each with a `correct` flag (each FCC question has a single correct choice). |
+| `tags` | The card's one label — its question group, slugged (`t5d`). Declared once at deck level in `tag_definitions`. |
 | `bok_references` | The FCC rulebook (CFR Part 97) citation, e.g. `97.301(d)`. |
-| `figure_dependent` | `true` when the answer needs a figure referenced in the question. |
-| `figure` | Embedded media object (bytes, base64) for that figure — present on every `figure_dependent` card. |
+| `figure_dependent` | `true` when the answer needs the figure in the question. |
 
 ### How figures travel
 
-A card side in learn_me is **text *or* media**, not both — so the question keeps
-`front`, and the figure's bytes ride as a sibling `figure` media object with the
-`mime_type` and base64 `data`. No image is lost: the bytes are the pack.
-
-Today the engine **withholds** a `figure_dependent` card when no asset is attached
-("skipped rather than asked blind"). These packs attach the asset, so a serving
-surface that learns to render `figure` can start serving them — the flag is what
-it already uses to decide safe vs. not. Until then the cards are present and
-fidelity-complete even though the engine skips them at study time.
+A card side in learn_me is its words, its media, or both — so a question that
+carries a figure is a `front` **object** holding its `text` and a `media` list,
+each entry the figure's bytes (base64) with its MIME type. No image is lost: the
+bytes are the pack. The engine **withholds** a `figure_dependent` card when no
+asset is attached ("skipped rather than asked blind"); these packs attach the
+asset, so a serving surface that renders a side's media can serve the cards.
 
 ### Why JSON (not YAML)
 

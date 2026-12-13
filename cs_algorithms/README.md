@@ -24,10 +24,10 @@ programming language, which is how the course itself is run.
 ## What is in it
 
 The deck teaches the **algorithmic core** of an undergraduate algorithms course,
-one fact per card, grouped into eighteen scopes a student can study
-independently (`--scope <name>`):
+one fact per card, grouped into eighteen topics, each its own tag a student can
+study independently (`--tag <name>`):
 
-| Scope | Topic | Cards |
+| Tag | Topic | Cards |
 |-------|-------|-------|
 | `foundations` | What an algorithm is, pseudocode, correctness and loop invariants, the RAM cost model, best/worst/average case | 24 |
 | `complexity` | Asymptotic notation (O, Ω, Θ, o, ω), growth-rate ordering, proving bounds, summations, amortized analysis, space complexity | 31 |
@@ -97,10 +97,12 @@ min-cut statement as things to be read and written, not merely described. The
 maths sits inside ordinary prose — the words around each formula stay plain
 text, so a card reads as a sentence with formulas in it.
 
-**Scope = topic.** Each card carries `domain: computer-science` and a `scope`
-naming one of the eighteen topics above. A deck that mixes scopes is read one
-scope at a time (`learn_me … study due --deck cs-algorithms --scope sorting`);
-the scope is the unit the deck is studied under.
+**Tag = topic.** Each card carries one tag naming one of the eighteen topics
+above. A deck that mixes topics is read one tag at a time (`learn_me … study due
+--deck cs-algorithms --tag sorting`); the tag is the unit the deck is studied
+under. The topics form a **holdback graph** at deck level (`tag_dependencies`):
+`foundations` is introduced first, and every other topic waits on it. The
+vocabulary itself is declared once in `tag_definitions`.
 
 The deck id (`cs-algorithms`) is stable, so a regenerated corpus keeps the same
 id and re-importing reuses cards instead of duplicating them.
@@ -114,6 +116,8 @@ come back the same deck.
 
 ```json
 {
+  "spec": "learn-me-deck-document",
+  "version": 1,
   "deck": "cs-algorithms",
   "source_license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -123,27 +127,38 @@ come back the same deck.
     "generated_by": "learn_me pack curator (hand-authored DeckDocument)",
     "sources": ["texts:Cormen, Leiserson, Rivest and Stein, Introduction to Algorithms (CLRS)", "…"]
   },
+  "tag_definitions": [
+    {"slug": "foundations", "label": "foundations"},
+    {"slug": "complexity", "label": "complexity"},
+    {"slug": "sorting", "label": "sorting"}
+  ],
+  "tag_dependencies": {
+    "complexity": {"requires": ["foundations"]},
+    "sorting": {"requires": ["foundations"]}
+  },
   "cards": [
     {
       "id": "cs-algorithms-foundations-big-o-state",
       "front": "State the formal definition of O(f(n)).",
       "back": "$g(n) \\in O(f(n))$ iff $\\exists$ constants $c > 0$ and $n_0 \\ge 0$ such that $0 \\le g(n) \\le c \\cdot f(n)$ for all $n \\ge n_0$.",
-      "domain": "computer-science",
-      "scope": "foundations"
+      "tags": ["foundations"]
     }
   ]
 }
 ```
 
+(`tag_definitions` lists all eighteen topics, one `{slug, label}` per topic;
+`tag_dependencies` gives each topic's `requires` — every topic waits on
+`foundations`.)
+
 ### Card fields
 
 | Field | Means |
 |-------|-------|
-| `id` | `cs-algorithms-<scope>-<slug>`, stable per fact so a re-import reuses the card. |
+| `id` | `cs-algorithms-<tag>-<slug>`, stable per fact so a re-import reuses the card. |
 | `front` | The prompt. |
 | `back` | The answer. |
-| `domain` | `computer-science` for every card in this deck. |
-| `scope` | One of the eighteen topic scopes the deck studies under. |
+| `tags` | One of the eighteen topic tags the deck studies under. |
 
 Formulas are written in **LaTeX inside `$…$`**; the learn_me app typesets each
 run with its bundled math engine and leaves the English prose around it as plain

@@ -118,6 +118,14 @@ any single source. The conceptual references are:
    scopes require it, so the vocabulary is introduced before the algorithms that
    use it. Deliberately shallow — a floor, not a curriculum. Card ids, wording
    and the 495 count are unchanged.
+5. **The one-label rewrite** (2026-12-13): the engine folded `scope`/`domain`
+   into one slug vocabulary and the document gained its own marker, so each
+   card's `domain` + `scope` pair is now a single `tags` label (the topic,
+   slugged) and the deck-level `scope_prerequisites` floor became
+   `tag_dependencies` — the same graph, now keyed by tag. The eighteen topics are
+   declared once in `tag_definitions`. The document is marked
+   `"spec": "learn-me-deck-document"` + `"version": 1`. Card ids, wording, the 495
+   count and the graph are unchanged.
 
 Card ids are the file's `id` (the engine matches on it), so a re-import
 refreshes the facts of the existing cards in place and adds the new ones — no

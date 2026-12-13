@@ -1,6 +1,7 @@
 {
+ "spec": "learn-me-deck-document",
+ "version": 1,
  "deck": "us-skeleton",
- "domain": "anatomy",
  "source_license": "CC0-1.0",
  "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
  "source": "Curated human-skeleton hierarchy from the UBERON anatomy ontology, illustrated with Gray's Anatomy (1918) plates",
@@ -11,41 +12,53 @@
    "gray-plates:Gray's Anatomy of the Human Body (1918), public domain, via Wikimedia Commons"
   ]
  },
+ "tag_definitions": [
+  {
+   "slug": "appendicular",
+   "label": "appendicular"
+  },
+  {
+   "slug": "axial",
+   "label": "axial"
+  }
+ ],
  "cards": [
   {
    "id": "us-skeleton-skeleton-clue",
    "front": "What is the whole bony framework of the body called — the 206 bones of an adult?",
-   "back": "The skeleton.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "back": "The skeleton."
   },
   {
    "id": "us-skeleton-axial-skeleton-part-of",
    "front": "The axial skeleton is part of which structure?",
    "back": "the skeleton",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-axial-skeleton-clue",
    "front": "Which division of the skeleton is made up of the skull, the vertebral column and the rib cage?",
    "back": "The axial skeleton.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-appendicular-skeleton-part-of",
    "front": "The appendicular skeleton is part of which structure?",
    "back": "the skeleton",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-appendicular-skeleton-clue",
    "front": "Which division of the skeleton is made up of the limbs and their girdles?",
    "back": "The appendicular skeleton.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-skull-part-of",
@@ -62,15 +75,17 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-skull-clue",
    "front": "What is the bony structure of the head that encloses the brain and supports the face?",
    "back": "The skull.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-neurocranium-part-of",
@@ -87,29 +102,33 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-neurocranium-clue",
    "front": "Which part of the skull is the bony case that encloses the brain?",
    "back": "The neurocranium.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-facial-skeleton-part-of",
    "front": "The facial skeleton is part of which structure?",
    "back": "the skull",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-facial-skeleton-clue",
    "front": "Which part of the skull supports the face and holds the jaws and the teeth?",
    "back": "The facial skeleton.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-vertebral-column-part-of",
@@ -126,15 +145,17 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-vertebral-column-clue",
    "front": "What is the spine — the chain of vertebrae running from the skull to the coccyx — called?",
    "back": "The vertebral column.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-thoracic-cage-part-of",
@@ -151,29 +172,33 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-thoracic-cage-clue",
    "front": "What is the bony enclosure of the chest, formed by the ribs, the sternum and the thoracic vertebrae, called?",
    "back": "The thoracic cage.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-pectoral-girdle-part-of",
    "front": "The pectoral girdle is part of which structure?",
    "back": "the appendicular skeleton",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-pectoral-girdle-clue",
    "front": "Which ring of bones attaches the upper limb to the trunk?",
    "back": "The pectoral girdle.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-pelvic-girdle-part-of",
@@ -190,113 +215,129 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-pelvic-girdle-clue",
    "front": "Which ring of bones attaches the lower limb to the trunk and carries the body's weight?",
    "back": "The pelvic girdle.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-upper-limb-part-of",
    "front": "The upper limb is part of which structure?",
    "back": "the appendicular skeleton",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-upper-limb-clue",
    "front": "What is the region of the body — arm, forearm and hand — that the pectoral girdle supports?",
    "back": "The upper limb.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-lower-limb-part-of",
    "front": "The lower limb is part of which structure?",
    "back": "the appendicular skeleton",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-lower-limb-clue",
    "front": "What is the region of the body — thigh, leg and foot — that the pelvic girdle supports?",
    "back": "The lower limb.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-arm-part-of",
    "front": "The arm is part of which structure?",
    "back": "the upper limb",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-arm-clue",
    "front": "Which part of the upper limb lies between the shoulder and the elbow?",
    "back": "The arm.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-forearm-part-of",
    "front": "The forearm is part of which structure?",
    "back": "the upper limb",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-forearm-clue",
    "front": "Which part of the upper limb lies between the elbow and the wrist?",
    "back": "The forearm.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-thigh-part-of",
    "front": "The thigh is part of which structure?",
    "back": "the lower limb",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-thigh-clue",
    "front": "Which part of the lower limb lies between the hip and the knee?",
    "back": "The thigh.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-knee-part-of",
    "front": "The knee is part of which structure?",
    "back": "the lower limb",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-knee-clue",
    "front": "Which part of the lower limb is the joint between the thigh and the leg?",
    "back": "The knee.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-leg-part-of",
    "front": "The leg is part of which structure?",
    "back": "the lower limb",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-leg-clue",
    "front": "Which part of the lower limb lies between the knee and the ankle?",
    "back": "The leg.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-frontal-bone-part-of",
@@ -313,16 +354,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0000209"
   },
   {
    "id": "us-skeleton-frontal-bone-clue",
    "front": "Which skull bone forms the forehead and the roofs of the eye sockets?",
    "back": "The frontal bone.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0000209"
   },
   {
@@ -340,16 +383,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0000210"
   },
   {
    "id": "us-skeleton-parietal-bone-clue",
    "front": "Which pair of skull bones forms most of the vault, or roof, of the skull?",
    "back": "The parietal bones.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0000210"
   },
   {
@@ -367,16 +412,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001676"
   },
   {
    "id": "us-skeleton-occipital-bone-clue",
    "front": "Which skull bone forms the back and base of the cranium and surrounds the foramen magnum?",
    "back": "The occipital bone.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001676"
   },
   {
@@ -394,16 +441,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001678"
   },
   {
    "id": "us-skeleton-temporal-bone-clue",
    "front": "Which skull bone sits at the side and base of the skull and carries the ear canal and the mastoid process?",
    "back": "The temporal bone.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001678"
   },
   {
@@ -421,16 +470,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001677"
   },
   {
    "id": "us-skeleton-sphenoid-bone-clue",
    "front": "Which butterfly-shaped skull bone sits at the base of the cranium, behind the eyes?",
    "back": "The sphenoid bone.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001677"
   },
   {
@@ -448,16 +499,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001679"
   },
   {
    "id": "us-skeleton-ethmoid-bone-clue",
    "front": "Which skull bone lies between the eyes, forming the roof of the nasal cavity and part of the nasal septum?",
    "back": "The ethmoid bone.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001679"
   },
   {
@@ -475,16 +528,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0002397"
   },
   {
    "id": "us-skeleton-maxilla-clue",
    "front": "Which bone forms the upper jaw and carries the upper teeth?",
    "back": "The maxilla.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0002397"
   },
   {
@@ -502,16 +557,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001684"
   },
   {
    "id": "us-skeleton-mandible-clue",
    "front": "Which bone forms the lower jaw and is the only movable bone of the skull?",
    "back": "The mandible.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001684"
   },
   {
@@ -529,16 +586,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001681"
   },
   {
    "id": "us-skeleton-nasal-bone-clue",
    "front": "Which pair of small bones forms the bridge of the nose?",
    "back": "The nasal bones.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001681"
   },
   {
@@ -556,16 +615,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001680"
   },
   {
    "id": "us-skeleton-lacrimal-bone-clue",
    "front": "Which small bone sits in the inner wall of each eye socket and carries the tear duct?",
    "back": "The lacrimal bone.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001680"
   },
   {
@@ -583,16 +644,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001685"
   },
   {
    "id": "us-skeleton-hyoid-bone-clue",
    "front": "Which U-shaped bone sits in the neck, above the larynx, and is the only bone that does not join another bone?",
    "back": "The hyoid bone.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001685"
   },
   {
@@ -610,16 +673,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0002412"
   },
   {
    "id": "us-skeleton-vertebra-clue",
    "front": "What is one of the bones that stack to form the spine, 33 of them in all?",
    "back": "A vertebra.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0002412"
   },
   {
@@ -637,16 +702,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0003690"
   },
   {
    "id": "us-skeleton-sacrum-clue",
    "front": "Which bone at the base of the spine is formed by five fused vertebrae and wedges between the two hip bones?",
    "back": "The sacrum.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0003690"
   },
   {
@@ -664,16 +731,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001350"
   },
   {
    "id": "us-skeleton-coccyx-clue",
    "front": "Which small bone at the very bottom of the spine is formed by three to five fused vertebrae?",
    "back": "The coccyx.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0001350"
   },
   {
@@ -691,16 +760,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0002228"
   },
   {
    "id": "us-skeleton-rib-clue",
    "front": "What is one of the twelve pairs of curved bones that enclose the chest?",
    "back": "A rib.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0002228"
   },
   {
@@ -718,16 +789,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0000975"
   },
   {
    "id": "us-skeleton-sternum-clue",
    "front": "Which flat bone runs down the middle of the chest and joins the ribs at the front?",
    "back": "The sternum.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0000975"
   },
   {
@@ -745,16 +818,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001105"
   },
   {
    "id": "us-skeleton-clavicle-clue",
    "front": "Which long bone, the collarbone, runs from the sternum out to the shoulder blade?",
    "back": "The clavicle.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001105"
   },
   {
@@ -772,16 +847,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0006849"
   },
   {
    "id": "us-skeleton-scapula-clue",
    "front": "Which flat, triangular bone — the shoulder blade — lies over the upper ribs at the back?",
    "back": "The scapula.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0006849"
   },
   {
@@ -799,16 +876,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0000976"
   },
   {
    "id": "us-skeleton-humerus-clue",
    "front": "Which long bone forms the upper arm, between the shoulder and the elbow?",
    "back": "The humerus.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0000976"
   },
   {
@@ -826,16 +905,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001423"
   },
   {
    "id": "us-skeleton-radius-clue",
    "front": "Which forearm bone lies on the thumb side and lets the hand turn palm-up?",
    "back": "The radius.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001423"
   },
   {
@@ -853,16 +934,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001424"
   },
   {
    "id": "us-skeleton-ulna-clue",
    "front": "Which forearm bone lies on the little-finger side and forms the point of the elbow?",
    "back": "The ulna.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001424"
   },
   {
@@ -880,16 +963,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001435"
   },
   {
    "id": "us-skeleton-carpal-bones-clue",
    "front": "What are the eight small bones that make up the wrist?",
    "back": "The carpal bones.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001435"
   },
   {
@@ -907,16 +992,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001273"
   },
   {
    "id": "us-skeleton-ilium-clue",
    "front": "Which bone forms the upper, flared part of the hip bone and meets the sacrum at the sacroiliac joint?",
    "back": "The ilium.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001273"
   },
   {
@@ -934,16 +1021,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001274"
   },
   {
    "id": "us-skeleton-ischium-clue",
    "front": "Which bone forms the lower, back part of the hip bone that you sit on?",
    "back": "The ischium.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001274"
   },
   {
@@ -961,15 +1050,17 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-pubis-clue",
    "front": "Which bone forms the front, lower part of the hip bone and meets its opposite at the pubic symphysis?",
    "back": "The pubis.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "appendicular"
+   ]
   },
   {
    "id": "us-skeleton-femur-part-of",
@@ -986,16 +1077,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0000981"
   },
   {
    "id": "us-skeleton-femur-clue",
    "front": "Which is the longest and strongest bone in the body, forming the thigh?",
    "back": "The femur.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0000981"
   },
   {
@@ -1013,16 +1106,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0002446"
   },
   {
    "id": "us-skeleton-patella-clue",
    "front": "Which sesamoid bone, the kneecap, sits in front of the knee joint within the quadriceps tendon?",
    "back": "The patella.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0002446"
   },
   {
@@ -1040,16 +1135,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0000979"
   },
   {
    "id": "us-skeleton-tibia-clue",
    "front": "Which shin bone is the larger of the two bones of the leg and carries the body's weight?",
    "back": "The tibia.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0000979"
   },
   {
@@ -1067,16 +1164,18 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001446"
   },
   {
    "id": "us-skeleton-fibula-clue",
    "front": "Which slender bone lies along the outside of the leg and forms the outer ankle?",
    "back": "The fibula.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001446"
   },
   {
@@ -1094,94 +1193,106 @@
      }
     ]
    },
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001447"
   },
   {
    "id": "us-skeleton-tarsal-bones-clue",
    "front": "What are the seven bones that make up the ankle and the heel, including the calcaneus?",
    "back": "The tarsal bones.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001447"
   },
   {
    "id": "us-skeleton-forearm-members-radius",
    "front": "The forearm is made up of the ulna and the ____.",
    "back": "the radius.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001423"
   },
   {
    "id": "us-skeleton-forearm-members-ulna",
    "front": "The forearm is made up of the radius and the ____.",
    "back": "the ulna.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001424"
   },
   {
    "id": "us-skeleton-leg-members-tibia",
    "front": "The leg is made up of the fibula and the ____.",
    "back": "the tibia.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0000979"
   },
   {
    "id": "us-skeleton-leg-members-fibula",
    "front": "The leg is made up of the tibia and the ____.",
    "back": "the fibula.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001446"
   },
   {
    "id": "us-skeleton-pectoral-girdle-members-clavicle",
    "front": "The pectoral girdle is made up of the scapula and the ____.",
    "back": "the clavicle.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0001105"
   },
   {
    "id": "us-skeleton-pectoral-girdle-members-scapula",
    "front": "The pectoral girdle is made up of the clavicle and the ____.",
    "back": "the scapula.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "appendicular"
+   ],
    "bok_references": "UBERON:0006849"
   },
   {
    "id": "us-skeleton-skull-members-neurocranium",
    "front": "The skull is made up of the facial skeleton and the ____.",
    "back": "the neurocranium.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-skull-members-facial-skeleton",
    "front": "The skull is made up of the neurocranium and the ____.",
    "back": "the facial skeleton.",
-   "domain": "anatomy",
-   "scope": "skeleton"
+   "tags": [
+    "axial"
+   ]
   },
   {
    "id": "us-skeleton-thoracic-cage-members-rib",
    "front": "The thoracic cage is made up of the sternum and the ____.",
    "back": "a rib.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0002228"
   },
   {
    "id": "us-skeleton-thoracic-cage-members-sternum",
    "front": "The thoracic cage is made up of a rib and the ____.",
    "back": "the sternum.",
-   "domain": "anatomy",
-   "scope": "skeleton",
+   "tags": [
+    "axial"
+   ],
    "bok_references": "UBERON:0000975"
   }
  ]

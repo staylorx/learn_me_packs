@@ -21,10 +21,10 @@ assumes no physics beyond the motivation.
 ## What is in it
 
 The deck teaches the **conceptual and linear-algebraic core** of quantum
-mechanics, one fact per card, grouped into fourteen scopes a student can study
-independently (`--scope <name>`):
+mechanics, one fact per card, grouped into fourteen topics, each its own tag a
+student can study independently (`--tag <name>`):
 
-| Scope | Topic | Cards |
+| Tag | Topic | Cards |
 |-------|-------|-------|
 | `duality` | Wave–particle duality, de Broglie, complementarity, the classical limit | 50 |
 | `schrodinger` | The time-dependent and time-independent Schrödinger equation, stationary states, bound vs. scattering states | 36 |
@@ -83,10 +83,13 @@ resolution of the identity $\sum_n |n\rangle\langle n| = \hat{I}$ and the
 canonical commutator $[\hat{x}, \hat{p}] = i\hbar$ as things to be read and
 written, not merely described.
 
-**Scope = topic.** Each card carries `domain: quantum-mechanics` and a `scope`
-naming one of the fourteen topics above. A deck that mixes scopes is read one scope
-at a time (`learn_me … study due --deck quantum-foundations --scope well`); the
-scope is the unit the deck is studied under.
+**Tag = topic.** Each card carries one tag naming one of the fourteen topics
+above. A deck that mixes topics is read one tag at a time (`learn_me … study due
+--deck quantum-foundations --tag well`); the tag is the unit the deck is studied
+under. The topics form a **holdback graph** at deck level (`tag_dependencies`):
+everything waits on `constants`, and `operators` also waits on `hilbert`, so the
+mathematical scaffolding is introduced before the topics that stand on it. The
+vocabulary itself is declared once in `tag_definitions`.
 
 The deck id (`quantum-foundations`) is stable, so a regenerated corpus keeps the
 same id and re-importing reuses cards instead of duplicating them.
@@ -100,6 +103,8 @@ come back the same deck.
 
 ```json
 {
+  "spec": "learn-me-deck-document",
+  "version": 1,
   "deck": "quantum-foundations",
   "source_license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
@@ -109,17 +114,30 @@ come back the same deck.
     "generated_by": "learn_me pack curator (hand-authored DeckDocument)",
     "sources": ["texts:Griffiths, Introduction to Quantum Mechanics", "…"]
   },
+  "tag_definitions": [
+    {"slug": "constants", "label": "constants"},
+    {"slug": "hilbert", "label": "hilbert"},
+    {"slug": "operators", "label": "operators"},
+    {"slug": "schrodinger", "label": "schrodinger"}
+  ],
+  "tag_dependencies": {
+    "hilbert": {"requires": ["constants"]},
+    "operators": {"requires": ["constants", "hilbert"]}
+  },
   "cards": [
     {
       "id": "quantum-foundations-tise",
       "front": "Write the time-independent Schrodinger equation.",
       "back": "$-\frac{\hbar^{2}}{2m} \frac{d^{2}\psi}{dx^{2}} + V(x)\psi = E\psi$, i.e. $\hat{H}\psi = E\psi$.",
-      "domain": "quantum-mechanics",
-      "scope": "schrodinger"
+      "tags": ["schrodinger"]
     }
   ]
 }
 ```
+
+(`tag_definitions` lists all fourteen topics, one `{slug, label}` per topic;
+`tag_dependencies` gives each topic's `requires` — every topic waits on
+`constants`, and `operators` also on `hilbert`.)
 
 ### Card fields
 
@@ -128,8 +146,7 @@ come back the same deck.
 | `id` | `<deck>-<slug>`, stable per fact so a re-import reuses the card. |
 | `front` | The prompt. |
 | `back` | The answer. |
-| `domain` | `quantum-mechanics` for every card in this deck. |
-| `scope` | One of the fourteen topic scopes the deck studies under. |
+| `tags` | One of the fourteen topic tags the deck studies under. |
 
 Equations are written in **LaTeX inside `$…$`** (inline) and `$$…$$` (display)
 runs — `$\hbar$`, `$\psi$`, `$\int$`, `$\sum$`, `$\langle \psi | \phi \rangle$`,

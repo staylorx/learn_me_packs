@@ -52,12 +52,17 @@ come back the same deck. A side is its words, its media, or both.
 
 ```json
 {
+  "spec": "learn-me-deck-document",
+  "version": 1,
   "deck": "us-skeleton",
-  "domain": "anatomy",
   "source_license": "CC0-1.0",
   "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
   "source": "Curated human-skeleton hierarchy from the UBERON anatomy ontology, illustrated with Gray's Anatomy (1918) plates",
   "provenance": { "source_url": "https://www.ebi.ac.uk/ols4/ontologies/uberon" },
+  "tag_definitions": [
+    { "slug": "axial", "label": "axial" },
+    { "slug": "appendicular", "label": "appendicular" }
+  ],
   "cards": [
     {
       "id": "us-skeleton-sternum-part-of",
@@ -74,13 +79,25 @@ come back the same deck. A side is its words, its media, or both.
           }
         ]
       },
-      "domain": "anatomy",
-      "scope": "skeleton",
+      "tags": ["axial"],
       "bok_references": "UBERON:0000975"
     }
   ]
 }
 ```
+
+### The labeling — the top branch
+
+Every structure card carries **one tag: the skeleton's top branch it belongs to**
+under the deck's own UBERON `part_of` tree — `axial` (the skull, the vertebral
+column, the thoracic cage and the bones in them) or `appendicular` (the limbs and
+their girdles, and the bones in them). The branch is the deck's unit of study: a
+student reads one branch at a time (`learn_me … study due --deck us-skeleton --tag
+axial`). The two branches are declared once at deck level in `tag_definitions`.
+
+The card about the skeleton **as a whole** — the root of the tree, which belongs
+to neither branch — carries no tag, so it is served whatever branch is studied. A
+card whose branch cannot be read from its own tree is left untagged the same way.
 
 ### Card fields
 
@@ -89,8 +106,7 @@ come back the same deck. A side is its words, its media, or both.
 | `id` | `<deck>-<structure>-<kind>`, stable per fact so a re-import reuses the card. |
 | `front` | The prompt — text, or `{text, media}` when a side carries a picture. |
 | `back` | The answer — text, or `{text, media}`. |
-| `domain` | `anatomy` for every card in this deck. |
-| `scope` | `skeleton` — the scope the deck studies under. |
+| `tags` | The card's top skeletal branch — `axial` or `appendicular`; a card about the skeleton as a whole carries none. |
 | `bok_references` | The `UBERON:xxxx` id the fact came from, when it came from UBERON. |
 
 ### Why JSON (not YAML)

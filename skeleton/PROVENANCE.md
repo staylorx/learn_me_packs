@@ -66,6 +66,20 @@ This pack replaces it: 103 cards, 35 of them illustrated. The card ids changed,
 so importing it **adds** the new cards beside the old ones — remove the earlier
 `us-skeleton` import before importing this pack.
 
+## The one-label rewrite
+
+The engine folded its three label words (`scope`, `domain`, free-form `tags`)
+into one slug vocabulary, and the document gained its own marker — so the flat
+`skeleton` + `anatomy` pair every card carried is gone. Each card now carries
+**one real tag: its top skeletal branch, `axial` or `appendicular`**, read from
+the deck's own UBERON `part_of` tree (the skull, the vertebral column and the
+thoracic cage are axial; the limbs and their girdles are appendicular), and the
+deck declares the two branches once in `tag_definitions`. The card about the
+skeleton **as a whole** belongs to neither branch and is left **untagged**, so it
+is served whichever branch is studied. The document is marked
+`"spec": "learn-me-deck-document"` + `"version": 1` at the top. Card ids, wording,
+the 103 count and the 35 pictures are unchanged.
+
 ## Verification
 
 Imported end-to-end through the engine's own `JsonDeckParser` with a media store
