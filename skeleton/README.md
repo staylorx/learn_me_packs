@@ -92,12 +92,14 @@ Every structure card carries **one tag: the skeleton's top branch it belongs to*
 under the deck's own UBERON `part_of` tree — `axial` (the skull, the vertebral
 column, the thoracic cage and the bones in them) or `appendicular` (the limbs and
 their girdles, and the bones in them). The branch is the deck's unit of study: a
-student reads one branch at a time (`learn_me … study due --deck us-skeleton --tag
-axial`). The two branches are declared once at deck level in `tag_definitions`.
+run is narrowed to one branch by hand, in the app — never the default, and no
+pack-tool verb serves a card. The two branches are declared once at deck level in
+`tag_definitions`.
 
 The card about the skeleton **as a whole** — the root of the tree, which belongs
-to neither branch — carries no tag, so it is served whatever branch is studied. A
-card whose branch cannot be read from its own tree is left untagged the same way.
+to neither branch — carries no tag, so it is served whatever branch a run is
+narrowed to. A card whose branch cannot be read from its own tree is left untagged
+the same way.
 
 ### Card fields
 

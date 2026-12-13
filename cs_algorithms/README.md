@@ -25,7 +25,7 @@ programming language, which is how the course itself is run.
 
 The deck teaches the **algorithmic core** of an undergraduate algorithms course,
 one fact per card, grouped into eighteen topics, each its own tag a student can
-study independently (`--tag <name>`):
+study independently:
 
 | Tag | Topic | Cards |
 |-------|-------|-------|
@@ -66,7 +66,7 @@ recall rather than recognition:
 | **connect** | *"Connect the cut property to Kruskal's algorithm."* | *Kruskal's edge choice is safe precisely by the cut property: the lightest edge joining two components is a minimum-weight edge across the cut separating them. …* | several facts woven into one answer |
 
 **Execute and solve cards.** Alongside the concept cards, every algorithmic
-scope carries cards that ask for a *worked result* rather than a definition:
+topic carries cards that ask for a *worked result* rather than a definition:
 run BFS/DFS/Dijkstra/a max-flow on a small graph and report the discovery
 order or distances, sort a five-element list and give the comparison sequence,
 solve a particular recurrence, or count the vertices of an LP's feasible region.
@@ -98,11 +98,12 @@ maths sits inside ordinary prose — the words around each formula stay plain
 text, so a card reads as a sentence with formulas in it.
 
 **Tag = topic.** Each card carries one tag naming one of the eighteen topics
-above. A deck that mixes topics is read one tag at a time (`learn_me … study due
---deck cs-algorithms --tag sorting`); the tag is the unit the deck is studied
-under. The topics form a **holdback graph** at deck level (`tag_dependencies`):
-`foundations` is introduced first, and every other topic waits on it. The
-vocabulary itself is declared once in `tag_definitions`.
+above. The tag is the unit a run is narrowed by; the narrowing is the app's,
+chosen by hand and never the default, and no pack-tool verb serves a card — the
+tool builds, imports and checks the corpus. The topics form a **holdback graph**
+at deck level (`tag_dependencies`): `foundations` is introduced first, and every
+other topic waits on it. The vocabulary itself is declared once in
+`tag_definitions`.
 
 The deck id (`cs-algorithms`) is stable, so a regenerated corpus keeps the same
 id and re-importing reuses cards instead of duplicating them.

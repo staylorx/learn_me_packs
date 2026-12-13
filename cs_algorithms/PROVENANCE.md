@@ -3,7 +3,7 @@
 ## What the deck is
 
 An undergraduate concept deck for **computer science algorithms**: 495 one-fact
-cards grouped into eighteen topic scopes, in the learn_me `DeckDocument`
+cards grouped into eighteen topics, in the learn_me `DeckDocument`
 interchange format. Written for **undergraduate CS students**, and aligned to
 the **CU Boulder CSCI 3104 / CSPB 3104 "Algorithms"** course — the seven
 standards it is built on (big-O and complexity, divide and conquer, graph
@@ -15,7 +15,7 @@ algorithms).
 The deck presents algorithms as provable procedures: state the problem, give
 the algorithm, argue correctness, bound the cost. Every key formula and
 definition appears on its own card, several are quizzed in both directions
-(recognise the term, state the definition), the algorithmic scopes carry cards
+(recognise the term, state the definition), the algorithmic topics carry cards
 that **execute** an algorithm on a small instance or **solve** a particular
 recurrence with a worked answer, and a layer of connector cards weaves several
 facts into one answer (the Master-theorem cases, the exchange argument, the cut
@@ -23,10 +23,10 @@ and cycle properties, Dijkstra vs. Bellman-Ford, LP duality and approximation).
 
 ## Curriculum alignment (CU Boulder CSCI 3104)
 
-The scope set follows the course's own topic list and its seven graded
-standards. Mapping from the course topics to this deck's scopes:
+The tag set follows the course's own topic list and its seven graded
+standards. Mapping from the course topics to this deck's tags:
 
-| CU Boulder topic / standard | Deck scope(s) |
+| CU Boulder topic / standard | Deck tag(s) |
 |-----------------------------|---------------|
 | A — Big-O and Complexity | `foundations`, `complexity` |
 | B — Divide and Conquer (induction, recurrences) | `recurrences`, `divide-conquer` |
@@ -59,7 +59,7 @@ any single source. The conceptual references are:
 - **Erickson**, *Algorithms* (freely available course notes) — the accessible
   open reference; used as the grounding complement to CLRS.
 - **CU Boulder**, CSCI/CSPB 3104 course description and syllabus — the topic
-  list and the seven graded standards the scope set is aligned to. Recorded at
+  list and the seven graded standards the tag set is aligned to. Recorded at
   deck level as `provenance.source_url`.
 
 ## Conversion record
@@ -69,19 +69,19 @@ any single source. The conceptual references are:
   engine. No upstream source adapter was used, because the corpus is curated
   concept cards rather than a scraped question pool.
 - **Deck id:** `cs-algorithms` (stable — a regenerated corpus keeps the same id).
-- **Card ids:** `cs-algorithms-<scope>-<slug>`, unique and stable per fact.
+- **Card ids:** `cs-algorithms-<tag>-<slug>`, unique and stable per fact.
   Definition/formula cards add `-identify` (front = the term or formula) and,
   where the fact is not already asked for by a prose card, `-state`
   (front = the prompt).
-- **Scopes:** `foundations`, `complexity`, `recurrences`, `divide-conquer`,
+- **Tags:** `foundations`, `complexity`, `recurrences`, `divide-conquer`,
   `sorting`, `order-statistics`, `data-structures`, `hashing`, `greedy`,
   `dynamic-programming`, `graphs`, `graph-traversal`, `shortest-paths`, `mst`,
   `max-flow`, `linear-programming`, `approximation`, `np-completeness`.
 - **License:** `CC0-1.0` (facts, in original wording).
 
-### Card counts by scope
+### Card counts by tag
 
-| Scope | Cards | Scope | Cards |
+| Tag | Cards | Tag | Cards |
 |-------|-------|-------|-------|
 | `foundations` | 24 | `dynamic-programming` | 36 |
 | `complexity` | 31 | `graphs` | 29 |
@@ -135,7 +135,7 @@ duplicates.
 
 Imported end-to-end through the engine's own `JsonDeckParser` into a scratch
 store (`LEARN_ME_DB_PATH` pinned to a temp dir): all 493 cards imported with no
-issues; each of the eighteen scopes reads independently (`--scope`) and the
-per-scope counts sum to 495; the imported cards schedule on **SM-2** (the
+issues; the eighteen tags and their holdback graph are declared and read and the
+per-tag counts sum to 495; the imported cards schedule on **SM-2** (the
 engine's default when a pack states no algorithm), matching the house
 `sm2` convention.

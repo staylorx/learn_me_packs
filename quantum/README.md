@@ -22,7 +22,7 @@ assumes no physics beyond the motivation.
 
 The deck teaches the **conceptual and linear-algebraic core** of quantum
 mechanics, one fact per card, grouped into fourteen topics, each its own tag a
-student can study independently (`--tag <name>`):
+student can study independently:
 
 | Tag | Topic | Cards |
 |-------|-------|-------|
@@ -84,12 +84,13 @@ canonical commutator $[\hat{x}, \hat{p}] = i\hbar$ as things to be read and
 written, not merely described.
 
 **Tag = topic.** Each card carries one tag naming one of the fourteen topics
-above. A deck that mixes topics is read one tag at a time (`learn_me … study due
---deck quantum-foundations --tag well`); the tag is the unit the deck is studied
-under. The topics form a **holdback graph** at deck level (`tag_dependencies`):
-everything waits on `constants`, and `operators` also waits on `hilbert`, so the
-mathematical scaffolding is introduced before the topics that stand on it. The
-vocabulary itself is declared once in `tag_definitions`.
+above. The tag is the unit a run is narrowed by; the narrowing is the app's,
+chosen by hand and never the default, and no pack-tool verb serves a card — the
+tool builds, imports and checks the corpus. The topics form a **holdback graph**
+at deck level (`tag_dependencies`): everything waits on `constants`, and
+`operators` also waits on `hilbert`, so the mathematical scaffolding is
+introduced before the topics that stand on it. The vocabulary itself is declared
+once in `tag_definitions`.
 
 The deck id (`quantum-foundations`) is stable, so a regenerated corpus keeps the
 same id and re-importing reuses cards instead of duplicating them.

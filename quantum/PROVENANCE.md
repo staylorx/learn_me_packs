@@ -3,7 +3,7 @@
 ## What the deck is
 
 A graduate-level concept deck for the **foundations of quantum mechanics**:
-432 one-fact cards grouped into fourteen topic scopes, in the learn_me
+432 one-fact cards grouped into fourteen topics, in the learn_me
 `DeckDocument` interchange format. Written for **engineers, scientists and
 programmers**: the formalism as usable linear algebra, carried through the
 canonical solvable systems (wells, the oscillator, the hydrogen atom), the
@@ -33,7 +33,7 @@ references:
   spectral theorem, bounded vs. unbounded operators, the rigged Hilbert space.
 - **Wikipedia**, *Mathematical formulation of quantum mechanics* — the open
   reference URL recorded at deck level, used as the accessible grounding.
-- **CU Boulder** — the `constants` scope comes from a Physical Constants course
+- **CU Boulder** — the `constants` topic comes from a Physical Constants course
   sheet. Its values, and its notation (`q` for the electronic charge, the
   subscript `o` on the permittivity and electron mass, `k_B`), are reproduced
   verbatim.
@@ -49,7 +49,7 @@ references:
 - **Card ids:** `quantum-foundations-<slug>`, unique and stable per fact;
   equation cards add `-identify` (front = the equation) and, where the formula is
   not already asked for by a prose card, `-state` (front = the prompt).
-- **Scopes:** `duality`, `schrodinger`, `well`, `orthogonality`,
+- **Tags:** `duality`, `schrodinger`, `well`, `orthogonality`,
   `normalization`, `completeness`, `operators`, `hilbert`, `spin`, `perturbation`,
   `qinfo`, `computational`, `hydrogen`, `constants`.
 - **License:** `CC0-1.0` (facts, in original wording).
@@ -107,7 +107,8 @@ the facts of the existing cards in place and adds the new ones — no duplicates
 ## Verification
 
 Imported end-to-end through the engine's own `JsonDeckParser` into a scratch
-store: all 432 cards imported with no issues; each of the fourteen scopes reads
-independently (`--scope`); and the update path was measured at every revision —
-importing each earlier file in turn reuses every existing card (facts refreshed
-in place) and adds only the new ones, ending at 432 with no duplicated cards.
+store: all 432 cards imported with no issues; the fourteen tags and their
+holdback graph are declared and read; and the update path was measured at every
+revision — importing each earlier file in turn reuses every existing card (facts
+refreshed in place) and adds only the new ones, ending at 432 with no duplicated
+cards.
