@@ -12,197 +12,6 @@
       "fcc-pool:US-Technician-2018-2022.json"
     ]
   },
-  "tag_definitions": [
-    {
-      "slug": "t0a",
-      "label": "T0A"
-    },
-    {
-      "slug": "t0b",
-      "label": "T0B"
-    },
-    {
-      "slug": "t0c",
-      "label": "T0C"
-    },
-    {
-      "slug": "t1a",
-      "label": "T1A"
-    },
-    {
-      "slug": "t1b",
-      "label": "T1B"
-    },
-    {
-      "slug": "t1c",
-      "label": "T1C"
-    },
-    {
-      "slug": "t1d",
-      "label": "T1D"
-    },
-    {
-      "slug": "t1e",
-      "label": "T1E"
-    },
-    {
-      "slug": "t1f",
-      "label": "T1F"
-    },
-    {
-      "slug": "t2a",
-      "label": "T2A"
-    },
-    {
-      "slug": "t2b",
-      "label": "T2B"
-    },
-    {
-      "slug": "t2c",
-      "label": "T2C"
-    },
-    {
-      "slug": "t3a",
-      "label": "T3A"
-    },
-    {
-      "slug": "t3b",
-      "label": "T3B"
-    },
-    {
-      "slug": "t3c",
-      "label": "T3C"
-    },
-    {
-      "slug": "t4a",
-      "label": "T4A"
-    },
-    {
-      "slug": "t4b",
-      "label": "T4B"
-    },
-    {
-      "slug": "t5a",
-      "label": "T5A"
-    },
-    {
-      "slug": "t5b",
-      "label": "T5B"
-    },
-    {
-      "slug": "t5c",
-      "label": "T5C"
-    },
-    {
-      "slug": "t5d",
-      "label": "T5D"
-    },
-    {
-      "slug": "t6a",
-      "label": "T6A"
-    },
-    {
-      "slug": "t6b",
-      "label": "T6B"
-    },
-    {
-      "slug": "t6c",
-      "label": "T6C"
-    },
-    {
-      "slug": "t6d",
-      "label": "T6D"
-    },
-    {
-      "slug": "t7a",
-      "label": "T7A"
-    },
-    {
-      "slug": "t7b",
-      "label": "T7B"
-    },
-    {
-      "slug": "t7c",
-      "label": "T7C"
-    },
-    {
-      "slug": "t7d",
-      "label": "T7D"
-    },
-    {
-      "slug": "t8a",
-      "label": "T8A"
-    },
-    {
-      "slug": "t8b",
-      "label": "T8B"
-    },
-    {
-      "slug": "t8c",
-      "label": "T8C"
-    },
-    {
-      "slug": "t8d",
-      "label": "T8D"
-    },
-    {
-      "slug": "t9a",
-      "label": "T9A"
-    },
-    {
-      "slug": "t9b",
-      "label": "T9B"
-    }
-  ],
-  "tag_dependencies": {
-    "t5b": {
-      "requires": [
-        "t5a"
-      ]
-    },
-    "t5d": {
-      "requires": [
-        "t5a"
-      ]
-    },
-    "t6a": {
-      "requires": [
-        "t5a",
-        "t5b",
-        "t5c",
-        "t5d"
-      ]
-    },
-    "t6b": {
-      "requires": [
-        "t5a",
-        "t5b",
-        "t5c",
-        "t5d"
-      ]
-    },
-    "t6c": {
-      "requires": [
-        "t5a",
-        "t5b",
-        "t5c",
-        "t5d"
-      ]
-    },
-    "t6d": {
-      "requires": [
-        "t5a",
-        "t5b",
-        "t5c",
-        "t5d"
-      ]
-    },
-    "t7d": {
-      "requires": [
-        "t5a"
-      ]
-    }
-  },
   "cards": [
     {
       "id": "T0A01",
@@ -228,18 +37,12 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0a"
       ]
     },
     {
       "id": "T0A02",
       "front": "What health hazard is presented by electrical current flowing through the body?",
-      "back": "It may cause injury by heating tissue\nIt may disrupt the electrical functions of cells\nIt may cause involuntary muscle contractions",
-      "tags": [
-        "t0a"
-      ]
+      "back": "It may cause injury by heating tissue\nIt may disrupt the electrical functions of cells\nIt may cause involuntary muscle contractions"
     },
     {
       "id": "T0A03",
@@ -265,9 +68,6 @@
           "text": "The white wire",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0a"
       ]
     },
     {
@@ -294,9 +94,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0a"
       ]
     },
     {
@@ -323,18 +120,12 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0a"
       ]
     },
     {
       "id": "T0A06",
       "front": "What is a good way to guard against electrical shock at your station?",
-      "back": "Use three-wire cords and plugs for all AC powered equipment\nConnect all AC powered station equipment to a common safety ground\nUse a circuit protected by a ground-fault interrupter",
-      "tags": [
-        "t0a"
-      ]
+      "back": "Use three-wire cords and plugs for all AC powered equipment\nConnect all AC powered station equipment to a common safety ground\nUse a circuit protected by a ground-fault interrupter"
     },
     {
       "id": "T0A07",
@@ -360,9 +151,6 @@
           "text": "Mount all of the protectors on a metal plate that is in turn connected to an external ground rod",
           "correct": true
         }
-      ],
-      "tags": [
-        "t0a"
       ]
     },
     {
@@ -389,9 +177,6 @@
           "text": "A capacitor in series with the AC power source",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0a"
       ]
     },
     {
@@ -418,9 +203,6 @@
           "text": "Tune them for resonance on the lowest frequency of operation",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0a"
       ]
     },
     {
@@ -447,9 +229,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0a"
       ]
     },
     {
@@ -476,9 +255,6 @@
           "text": "You might receive an electric shock from the charge stored in large capacitors",
           "correct": true
         }
-      ],
-      "tags": [
-        "t0a"
       ]
     },
     {
@@ -505,9 +281,6 @@
           "text": "Only when the tower exceeds 30 feet in height",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -534,9 +307,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -563,9 +333,6 @@
           "text": "Never",
           "correct": true
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -592,9 +359,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -621,9 +385,6 @@
           "text": "To provide a temporary ground",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -650,9 +411,6 @@
           "text": "Enough so that if the antenna falls unexpectedly, no part of it can come closer than 10 feet to the power wires",
           "correct": true
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -679,9 +437,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -708,9 +463,6 @@
           "text": "A connection between the tower base and a cold water pipe",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -737,9 +489,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -766,9 +515,6 @@
           "text": "Common grounds must be avoided",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -795,9 +541,6 @@
           "text": "UL recommended practices",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -824,9 +567,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -853,9 +593,6 @@
           "text": "Deter unauthorized climbing of the tower",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0b"
       ]
     },
     {
@@ -882,9 +619,6 @@
           "text": "Non-ionizing radiation",
           "correct": true
         }
-      ],
-      "tags": [
-        "t0c"
       ]
     },
     {
@@ -911,9 +645,6 @@
           "text": "1296 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0c"
       ]
     },
     {
@@ -940,18 +671,12 @@
           "text": "50 watts PEP reflected power",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0c"
       ]
     },
     {
       "id": "T0C04",
       "front": "What factors affect the RF exposure of people near an amateur station antenna?",
-      "back": "Frequency and power level of the RF field\nDistance from the antenna to a person\nRadiation pattern of the antenna",
-      "tags": [
-        "t0c"
-      ]
+      "back": "Frequency and power level of the RF field\nDistance from the antenna to a person\nRadiation pattern of the antenna"
     },
     {
       "id": "T0C05",
@@ -977,18 +702,12 @@
           "text": "The human body absorbs more RF energy at some frequencies than at others",
           "correct": true
         }
-      ],
-      "tags": [
-        "t0c"
       ]
     },
     {
       "id": "T0C06",
       "front": "What is an acceptable method to determine that your station complies with FCC RF exposure regulations?",
-      "back": "By calculation based on FCC OET Bulletin 65\nBy calculation based on computer modeling\nBy measurement of field strength using calibrated equipment",
-      "tags": [
-        "t0c"
-      ]
+      "back": "By calculation based on FCC OET Bulletin 65\nBy calculation based on computer modeling\nBy measurement of field strength using calibrated equipment"
     },
     {
       "id": "T0C07",
@@ -1014,9 +733,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0c"
       ]
     },
     {
@@ -1043,9 +759,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0c"
       ]
     },
     {
@@ -1072,9 +785,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0c"
       ]
     },
     {
@@ -1101,9 +811,6 @@
           "text": "It takes into account the thermal effects of the final amplifier",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0c"
       ]
     },
     {
@@ -1130,9 +837,6 @@
           "text": "The percentage of time that a transmitter is not transmitting",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0c"
       ]
     },
     {
@@ -1159,9 +863,6 @@
           "text": "RF radiation is perfectly safe",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0c"
       ]
     },
     {
@@ -1188,9 +889,6 @@
           "text": "There is no adjustment allowed for shorter exposure times",
           "correct": false
         }
-      ],
-      "tags": [
-        "t0c"
       ]
     },
     {
@@ -1217,9 +915,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1a"
       ],
       "bok_references": [
         "97.1"
@@ -1250,9 +945,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1a"
-      ],
       "bok_references": [
         "97.1"
       ]
@@ -1281,9 +973,6 @@
           "text": "It is encouraged",
           "correct": true
         }
-      ],
-      "tags": [
-        "t1a"
       ],
       "bok_references": [
         "97.119(b)(2)"
@@ -1314,9 +1003,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1a"
-      ],
       "bok_references": [
         "97.5(b)(1)"
       ]
@@ -1345,9 +1031,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1a"
       ],
       "bok_references": [
         "97.7"
@@ -1378,9 +1061,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1a"
-      ],
       "bok_references": [
         "97.3(a)(9)"
       ]
@@ -1409,9 +1089,6 @@
           "text": "An amateur station using amateur radio satellites for relay of signals",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1a"
       ],
       "bok_references": [
         "97.3(a)(41)"
@@ -1442,9 +1119,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1a"
-      ],
       "bok_references": [
         "97.3(a)(22)"
       ]
@@ -1474,9 +1148,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1a"
-      ],
       "bok_references": [
         "97.3(a)(22)"
       ]
@@ -1485,9 +1156,6 @@
       "id": "T1A10",
       "front": "What describes the Radio Amateur Civil Emergency Service (RACES)?",
       "back": "A radio service using amateur frequencies for emergency management or civil defense communications\nA radio service using amateur stations for emergency management or civil defense communications\nAn emergency service using amateur operators certified by a civil defense organization as being enrolled in that organization",
-      "tags": [
-        "t1a"
-      ],
       "bok_references": [
         "97.3(a)(38), 97.407"
       ]
@@ -1517,9 +1185,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1a"
-      ],
       "bok_references": [
         "97.101 (d)"
       ]
@@ -1548,9 +1213,6 @@
           "text": "A department of the FCC",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1b"
       ]
     },
     {
@@ -1577,9 +1239,6 @@
           "text": "Contacts with the ISS are not permitted on amateur radio frequencies",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1b"
       ],
       "bok_references": [
         "97.301, 97.207(c)"
@@ -1610,9 +1269,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1b"
-      ],
       "bok_references": [
         "97.301(a)"
       ]
@@ -1641,9 +1297,6 @@
           "text": "6 meter band",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1b"
       ],
       "bok_references": [
         "97.301(a)"
@@ -1674,9 +1327,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1b"
-      ],
       "bok_references": [
         "97.305(c)"
       ]
@@ -1705,9 +1355,6 @@
           "text": "30 meter band only",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1b"
       ],
       "bok_references": [
         "97.301(e), 97.305"
@@ -1738,9 +1385,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1b"
-      ],
       "bok_references": [
         "97.305(a), (c)"
       ]
@@ -1770,9 +1414,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1b"
-      ],
       "bok_references": [
         "97.303"
       ]
@@ -1781,9 +1422,6 @@
       "id": "T1B09",
       "front": "Why should you not set your transmit frequency to be exactly at the edge of an amateur band or sub-band?",
       "back": "To allow for calibration error in the transmitter frequency display\nSo that modulation sidebands do not extend beyond the band edge\nTo allow for transmitter frequency drift",
-      "tags": [
-        "t1b"
-      ],
       "bok_references": [
         "97.101(a), 97.301(a-e)"
       ]
@@ -1812,9 +1450,6 @@
           "text": "10 meter band only",
           "correct": true
         }
-      ],
-      "tags": [
-        "t1b"
       ],
       "bok_references": [
         "97.301(e), 97.305(c)"
@@ -1845,9 +1480,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1b"
-      ],
       "bok_references": [
         "97.313"
       ]
@@ -1876,9 +1508,6 @@
           "text": "1500 watts",
           "correct": true
         }
-      ],
-      "tags": [
-        "t1b"
       ],
       "bok_references": [
         "97.313(b)"
@@ -1909,9 +1538,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "t1c"
-      ],
       "bok_references": [
         "97.9(a), 97.17(a)"
       ]
@@ -1940,9 +1566,6 @@
           "text": "Any licensed amateur",
           "correct": true
         }
-      ],
-      "tags": [
-        "t1c"
       ],
       "bok_references": [
         "97.19"
@@ -1973,9 +1596,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1c"
-      ],
       "bok_references": [
         "97.117"
       ]
@@ -2005,9 +1625,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1c"
-      ],
       "bok_references": [
         "97.107"
       ]
@@ -2036,9 +1653,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1c"
       ]
     },
     {
@@ -2065,9 +1679,6 @@
           "text": "From any vessel or craft located in international waters and documented or registered in the United States",
           "correct": true
         }
-      ],
-      "tags": [
-        "t1c"
       ],
       "bok_references": [
         "97.5(a)(2)"
@@ -2098,9 +1709,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1c"
-      ],
       "bok_references": [
         "97.23"
       ]
@@ -2129,9 +1737,6 @@
           "text": "Twenty years",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1c"
       ],
       "bok_references": [
         "97.25"
@@ -2162,9 +1767,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1c"
-      ],
       "bok_references": [
         "97.21(a)(b)"
       ]
@@ -2193,9 +1795,6 @@
           "text": "You must wait until you receive your license in the mail from the FCC",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1c"
       ],
       "bok_references": [
         "97.5a"
@@ -2226,9 +1825,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1c"
-      ],
       "bok_references": [
         "97.21(b)"
       ]
@@ -2257,9 +1853,6 @@
           "text": "Any country in violation of the War Powers Act of 1934",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1d"
       ],
       "bok_references": [
         "97.111(a)(1)"
@@ -2290,9 +1883,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1d"
-      ],
       "bok_references": [
         "97.113(b),97.111(b)"
       ]
@@ -2321,9 +1911,6 @@
           "text": "Only when frequencies above 1280 MHz are used",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1d"
       ],
       "bok_references": [
         "97.211(b), 97.215(b), 97.114(a)(4)"
@@ -2354,9 +1941,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1d"
-      ],
       "bok_references": [
         "97.113(a)(4), 97.113(c)"
       ]
@@ -2385,9 +1969,6 @@
           "text": "When the equipment is not the personal property of either the station licensee or the control operator or their close relatives",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1d"
       ],
       "bok_references": [
         "97.113(a)(3)(ii)"
@@ -2418,9 +1999,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1d"
-      ],
       "bok_references": [
         "97.113(a)(4)"
       ]
@@ -2449,9 +2027,6 @@
           "text": "Earth, repeater, or space stations",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1d"
       ],
       "bok_references": [
         "97.113(d)"
@@ -2482,9 +2057,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1d"
-      ],
       "bok_references": [
         "97.113(a)(3)(iii)"
       ]
@@ -2513,9 +2085,6 @@
           "text": "Only when using amateur repeaters linked to the internet",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1d"
       ],
       "bok_references": [
         "97.113(5)(b)"
@@ -2546,9 +2115,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "t1d"
-      ],
       "bok_references": [
         "97.3(a)(10)"
       ]
@@ -2577,9 +2143,6 @@
           "text": "When transmitting signals to control model craft",
           "correct": true
         }
-      ],
-      "tags": [
-        "t1d"
       ],
       "bok_references": [
         "97.119(a)"
@@ -2610,9 +2173,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "t1e"
-      ],
       "bok_references": [
         "97.7(a)"
       ]
@@ -2641,9 +2201,6 @@
           "text": "Any amateur whose license privileges allow them to transmit on the satellite uplink frequency",
           "correct": true
         }
-      ],
-      "tags": [
-        "t1e"
       ],
       "bok_references": [
         "97.301, 97.207(c)"
@@ -2674,9 +2231,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1e"
-      ],
       "bok_references": [
         "97.103(b)"
       ]
@@ -2705,9 +2259,6 @@
           "text": "The class of operator license held by the control operator",
           "correct": true
         }
-      ],
-      "tags": [
-        "t1e"
       ],
       "bok_references": [
         "97.103(b)"
@@ -2738,9 +2289,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1e"
-      ],
       "bok_references": [
         "97.3(a)(14)"
       ]
@@ -2769,9 +2317,6 @@
           "text": "When using a club station whose trustee is an Amateur Extra class operator licensee",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1e"
       ],
       "bok_references": [
         "97.301"
@@ -2802,9 +2347,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "t1e"
-      ],
       "bok_references": [
         "97.103(a)"
       ]
@@ -2834,9 +2376,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1e"
-      ],
       "bok_references": [
         "97.3(a)(6), 97.205(d)"
       ]
@@ -2845,9 +2384,6 @@
       "id": "T1E09",
       "front": "What is true of remote control operation?",
       "back": "The control operator must be at the control point\nA control operator is required at all times\nThe control operator indirectly manipulates the controls",
-      "tags": [
-        "t1e"
-      ],
       "bok_references": [
         "97.109(c)"
       ]
@@ -2876,9 +2412,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1e"
       ],
       "bok_references": [
         "97.3(a)(39)"
@@ -2909,9 +2442,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "t1e"
-      ],
       "bok_references": [
         "97.103(a)"
       ]
@@ -2940,9 +2470,6 @@
           "text": "Only when presented with a valid warrant by an FCC official or government agent",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1f"
       ],
       "bok_references": [
         "97.103(c)"
@@ -2973,9 +2500,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1f"
-      ],
       "bok_references": [
         "97.119 (a)"
       ]
@@ -3004,9 +2528,6 @@
           "text": "At least every 10 minutes during and at the end of a communication",
           "correct": true
         }
-      ],
-      "tags": [
-        "t1f"
       ],
       "bok_references": [
         "97.119(a)"
@@ -3037,9 +2558,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1f"
-      ],
       "bok_references": [
         "97.119(b)(2)"
       ]
@@ -3069,9 +2587,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1f"
-      ],
       "bok_references": [
         "97.119(b)(2)"
       ]
@@ -3080,9 +2595,6 @@
       "id": "T1F06",
       "front": "What format of a self-assigned indicator is acceptable when identifying using a phone transmission?",
       "back": "KL7CC stroke W3\nKL7CC slant W3\nKL7CC slash W3",
-      "tags": [
-        "t1f"
-      ],
       "bok_references": [
         "97.119(c)"
       ]
@@ -3111,9 +2623,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1f"
       ],
       "bok_references": [
         "97.115(a)(2)"
@@ -3144,9 +2653,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1f"
-      ],
       "bok_references": [
         "97.3(a)(47)"
       ]
@@ -3175,9 +2681,6 @@
           "text": "Message forwarding station",
           "correct": false
         }
-      ],
-      "tags": [
-        "t1f"
       ],
       "bok_references": [
         "97.3(a)(40)"
@@ -3208,9 +2711,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1f"
-      ],
       "bok_references": [
         "97.205(g)"
       ]
@@ -3240,9 +2740,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t1f"
-      ],
       "bok_references": [
         "97.5(b)(2)"
       ]
@@ -3271,9 +2768,6 @@
           "text": "Plus or minus 1 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2a"
       ]
     },
     {
@@ -3300,9 +2794,6 @@
           "text": "446.000 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2a"
       ]
     },
     {
@@ -3329,9 +2820,6 @@
           "text": "Plus or minus 1 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2a"
       ]
     },
     {
@@ -3358,9 +2846,6 @@
           "text": "Wait for the station to call CQ, then answer it",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2a"
       ]
     },
     {
@@ -3387,9 +2872,6 @@
           "text": "Transmit a signal report followed by your call sign",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2a"
       ]
     },
     {
@@ -3416,9 +2898,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2a"
       ]
     },
     {
@@ -3445,9 +2924,6 @@
           "text": "The number of simultaneous transmit frequencies used by a repeater",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2a"
       ]
     },
     {
@@ -3474,9 +2950,6 @@
           "text": "Calling any station",
           "correct": true
         }
-      ],
-      "tags": [
-        "t2a"
       ]
     },
     {
@@ -3503,9 +2976,6 @@
           "text": "The letters “QSY” followed by your call sign",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2a"
       ]
     },
     {
@@ -3532,9 +3002,6 @@
           "text": "A plan devised by a club to indicate frequency band usage",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2a"
       ]
     },
     {
@@ -3561,18 +3028,12 @@
           "text": "Multiplex",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2a"
       ]
     },
     {
       "id": "T2A12",
       "front": "What is a guideline when choosing an operating frequency for calling CQ?",
-      "back": "Listen first to be sure that no one else is using the frequency\nAsk if the frequency is in use\nMake sure you are in your assigned band",
-      "tags": [
-        "t2a"
-      ]
+      "back": "Listen first to be sure that no one else is using the frequency\nAsk if the frequency is in use\nMake sure you are in your assigned band"
     },
     {
       "id": "T2B01",
@@ -3598,9 +3059,6 @@
           "text": "Listen on a repeater’s output frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3627,9 +3085,6 @@
           "text": "CTCSS",
           "correct": true
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3656,18 +3111,12 @@
           "text": "Increase your transmit power",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
       "id": "T2B04",
       "front": "What could be the reason you are unable to access a repeater whose output you can hear?",
-      "back": "Improper transceiver offset\nThe repeater may require a proper CTCSS tone from your transceiver\nThe repeater may require a proper DCS tone from your transceiver",
-      "tags": [
-        "t2b"
-      ]
+      "back": "Improper transceiver offset\nThe repeater may require a proper CTCSS tone from your transceiver\nThe repeater may require a proper DCS tone from your transceiver"
     },
     {
       "id": "T2B05",
@@ -3693,9 +3142,6 @@
           "text": "Your transmit power is too high",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3722,9 +3168,6 @@
           "text": "Sub-audible",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3751,9 +3194,6 @@
           "text": "Sign your call after the courtesy tone",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3780,9 +3220,6 @@
           "text": "The station that has the weakest signal has priority on the frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3809,9 +3246,6 @@
           "text": "A net that meets at a particular time",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3838,9 +3272,6 @@
           "text": "QSB",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3867,9 +3298,6 @@
           "text": "QRZ",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3896,9 +3324,6 @@
           "text": "So that stations with simple transmitters can access the repeater without automated offset",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3925,9 +3350,6 @@
           "text": "On any band as long as power is limited to 25 watts",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3954,9 +3376,6 @@
           "text": "A system of repeaters linked by APRS",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2b"
       ]
     },
     {
@@ -3983,9 +3402,6 @@
           "text": "Never, FCC rules always apply",
           "correct": true
         }
-      ],
-      "tags": [
-        "t2c"
       ],
       "bok_references": [
         "97.103(a)"
@@ -4015,9 +3431,6 @@
           "text": "Normal Communications Syntax",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2c"
       ]
     },
     {
@@ -4044,9 +3457,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2c"
       ]
     },
     {
@@ -4073,9 +3483,6 @@
           "text": "Both organizations may provide communications during emergencies",
           "correct": true
         }
-      ],
-      "tags": [
-        "t2c"
       ]
     },
     {
@@ -4102,9 +3509,6 @@
           "text": "Requests to activate the net by a served agency",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2c"
       ]
     },
     {
@@ -4131,9 +3535,6 @@
           "text": "Play a pre-recorded emergency alert tone followed by your call sign",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2c"
       ]
     },
     {
@@ -4160,9 +3561,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2c"
       ]
     },
     {
@@ -4189,9 +3587,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2c"
       ]
     },
     {
@@ -4218,9 +3613,6 @@
           "text": "Yes, but only if necessary in situations involving the immediate safety of human life or protection of property",
           "correct": true
         }
-      ],
-      "tags": [
-        "t2c"
       ]
     },
     {
@@ -4247,9 +3639,6 @@
           "text": "The information needed to track the message",
           "correct": true
         }
-      ],
-      "tags": [
-        "t2c"
       ]
     },
     {
@@ -4276,9 +3665,6 @@
           "text": "A box on the message form that indicates that the message was received and/or relayed",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2c"
       ]
     },
     {
@@ -4305,9 +3691,6 @@
           "text": "A training program that certifies amateur operators for membership in the Radio Amateur Civil Emergency Service",
           "correct": false
         }
-      ],
-      "tags": [
-        "t2c"
       ]
     },
     {
@@ -4334,9 +3717,6 @@
           "text": "Try moving a few feet or changing the direction of your antenna if possible, as reflections may be causing multi-path distortion",
           "correct": true
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4363,9 +3743,6 @@
           "text": "Less tropospheric absorption",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4392,9 +3769,6 @@
           "text": "Vertical",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4421,9 +3795,6 @@
           "text": "Nothing significant will happen",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4450,9 +3821,6 @@
           "text": "Increase the antenna SWR",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4479,9 +3847,6 @@
           "text": "Pulsing",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4508,9 +3873,6 @@
           "text": "Ferromagnetic",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4537,9 +3899,6 @@
           "text": "Intermodulation distortion",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4566,9 +3925,6 @@
           "text": "Both the transmitting and receiving antennas must be of the same polarization",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4595,9 +3951,6 @@
           "text": "Error rates are likely to increase",
           "correct": true
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4624,9 +3977,6 @@
           "text": "The magnetosphere",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4653,9 +4003,6 @@
           "text": "Fog and rain will increase radio range",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4682,9 +4029,6 @@
           "text": "Colder temperatures",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3a"
       ]
     },
     {
@@ -4711,9 +4055,6 @@
           "text": "Wave spread",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3b"
       ]
     },
     {
@@ -4740,9 +4081,6 @@
           "text": "The ratio of the velocity to the wavelength",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3b"
       ]
     },
     {
@@ -4769,9 +4107,6 @@
           "text": "Ionizing and non-ionizing radiation",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3b"
       ]
     },
     {
@@ -4798,9 +4133,6 @@
           "text": "Its speed increases as the frequency increases",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3b"
       ]
     },
     {
@@ -4827,9 +4159,6 @@
           "text": "The wavelength depends on the bandwidth of the signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3b"
       ]
     },
     {
@@ -4856,9 +4185,6 @@
           "text": "Wavelength in meters equals 300 divided by frequency in megahertz",
           "correct": true
         }
-      ],
-      "tags": [
-        "t3b"
       ]
     },
     {
@@ -4885,9 +4211,6 @@
           "text": "The voltage standing wave ratio of waves",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3b"
       ]
     },
     {
@@ -4914,9 +4237,6 @@
           "text": "300 to 3000 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3b"
       ]
     },
     {
@@ -4943,9 +4263,6 @@
           "text": "300 to 3000 MHz",
           "correct": true
         }
-      ],
-      "tags": [
-        "t3b"
       ]
     },
     {
@@ -4972,9 +4289,6 @@
           "text": "300 to 3000 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3b"
       ]
     },
     {
@@ -5001,9 +4315,6 @@
           "text": "150,000 miles per hour",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3b"
       ]
     },
     {
@@ -5030,9 +4341,6 @@
           "text": "UHF signals are absorbed by the ionospheric D layer",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3c"
       ]
     },
     {
@@ -5059,9 +4367,6 @@
           "text": "There is less atmospheric interference (static) on HF",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3c"
       ]
     },
     {
@@ -5088,9 +4393,6 @@
           "text": "These types of signals are generally strongest when your antenna is aimed west",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3c"
       ]
     },
     {
@@ -5117,9 +4419,6 @@
           "text": "Gray-line propagation",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3c"
       ]
     },
     {
@@ -5146,9 +4445,6 @@
           "text": "Doppler shift",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3c"
       ]
     },
     {
@@ -5175,9 +4471,6 @@
           "text": "Faraday rotation",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3c"
       ]
     },
     {
@@ -5204,9 +4497,6 @@
           "text": "70 centimeter band",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3c"
       ]
     },
     {
@@ -5233,9 +4523,6 @@
           "text": "Temperature inversions in the atmosphere",
           "correct": true
         }
-      ],
-      "tags": [
-        "t3c"
       ]
     },
     {
@@ -5262,9 +4549,6 @@
           "text": "From shortly after sunset to dawn during periods of low sunspot activity",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3c"
       ]
     },
     {
@@ -5291,9 +4575,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3c"
       ]
     },
     {
@@ -5320,26 +4601,17 @@
           "text": "Radio waves are blocked by dust particles",
           "correct": false
         }
-      ],
-      "tags": [
-        "t3c"
       ]
     },
     {
       "id": "T4A01",
       "front": "What must be considered to determine the minimum current capacity needed for a transceiver power supply?",
-      "back": "Efficiency of the transmitter at full power output\nReceiver and control circuit power\nPower supply regulation and heat dissipation",
-      "tags": [
-        "t4a"
-      ]
+      "back": "Efficiency of the transmitter at full power output\nReceiver and control circuit power\nPower supply regulation and heat dissipation"
     },
     {
       "id": "T4A02",
       "front": "How might a computer be used as part of an amateur radio station?",
-      "back": "For logging contacts and contact information\nFor sending and/or receiving CW\nFor generating and decoding digital signals",
-      "tags": [
-        "t4a"
-      ]
+      "back": "For logging contacts and contact information\nFor sending and/or receiving CW\nFor generating and decoding digital signals"
     },
     {
       "id": "T4A03",
@@ -5365,9 +4637,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4a"
       ]
     },
     {
@@ -5394,9 +4663,6 @@
           "text": "PCI or SDI",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4a"
       ]
     },
     {
@@ -5423,9 +4689,6 @@
           "text": "In series with the power supply cable, as close as possible to the radio",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4a"
       ]
     },
     {
@@ -5452,9 +4715,6 @@
           "text": "NMEA GPS location and DC power",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4a"
       ]
     },
     {
@@ -5481,9 +4741,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4a"
       ]
     },
     {
@@ -5510,9 +4767,6 @@
           "text": "Flat strap",
           "correct": true
         }
-      ],
-      "tags": [
-        "t4a"
       ]
     },
     {
@@ -5539,9 +4793,6 @@
           "text": "Ferrite choke",
           "correct": true
         }
-      ],
-      "tags": [
-        "t4a"
       ]
     },
     {
@@ -5568,9 +4819,6 @@
           "text": "Anti-lock braking system controllers",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4a"
       ]
     },
     {
@@ -5597,9 +4845,6 @@
           "text": "Through the transceiver’s mounting bracket",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4a"
       ]
     },
     {
@@ -5626,9 +4871,6 @@
           "text": "The SWR might increase",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5655,9 +4897,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5684,9 +4923,6 @@
           "text": "To mute receiver output noise when no signal is being received",
           "correct": true
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5713,9 +4949,6 @@
           "text": "Use the scan mode to select the desired frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5742,9 +4975,6 @@
           "text": "Use the RIT control",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5771,9 +5001,6 @@
           "text": "The receiver RIT or clarifier",
           "correct": true
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5800,9 +5027,6 @@
           "text": "Remote Input Transmitter",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5829,9 +5053,6 @@
           "text": "Increases the amount of offset between receive and transmit frequencies",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5858,9 +5079,6 @@
           "text": "5000 Hz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5887,9 +5105,6 @@
           "text": "5000 Hz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5916,9 +5131,6 @@
           "text": "An asymmetric goniometer control used for antenna matching",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5945,9 +5157,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -5974,9 +5183,6 @@
           "text": "To check for messages left on a digital bulletin board",
           "correct": false
         }
-      ],
-      "tags": [
-        "t4b"
       ]
     },
     {
@@ -6003,9 +5209,6 @@
           "text": "Amperes",
           "correct": true
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6032,9 +5235,6 @@
           "text": "Amperes",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6061,9 +5261,6 @@
           "text": "Current",
           "correct": true
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6090,9 +5287,6 @@
           "text": "Smooth current",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6119,9 +5313,6 @@
           "text": "Inductance",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6148,9 +5339,6 @@
           "text": "About 240 volts",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6177,9 +5365,6 @@
           "text": "Rubber",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6206,9 +5391,6 @@
           "text": "Mercury",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6235,9 +5417,6 @@
           "text": "Vertical current",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6264,9 +5443,6 @@
           "text": "Voltage",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6293,9 +5469,6 @@
           "text": "The ohm",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6322,9 +5495,6 @@
           "text": "Frequency",
           "correct": true
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6351,9 +5521,6 @@
           "text": "Branch",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6380,9 +5547,6 @@
           "text": "Branch",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5a"
       ]
     },
     {
@@ -6409,9 +5573,6 @@
           "text": "15,000 milliamperes",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6438,9 +5599,6 @@
           "text": "150 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6467,9 +5625,6 @@
           "text": "One million volts",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6496,9 +5651,6 @@
           "text": "One one-thousandth of a volt",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6525,9 +5677,6 @@
           "text": "50 watts",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6554,9 +5703,6 @@
           "text": "3,000,000 amperes",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6583,9 +5729,6 @@
           "text": "3,525,000 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6612,9 +5755,6 @@
           "text": "1,000,000,000 microfarads",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6641,9 +5781,6 @@
           "text": "10 dB",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6670,9 +5807,6 @@
           "text": "-9 dB",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6699,9 +5833,6 @@
           "text": "28 dB",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6728,9 +5859,6 @@
           "text": "28.400 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6757,9 +5885,6 @@
           "text": "2425 GHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5b"
       ]
     },
     {
@@ -6786,9 +5911,6 @@
           "text": "Capacitance",
           "correct": true
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -6815,9 +5937,6 @@
           "text": "The henry",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -6844,9 +5963,6 @@
           "text": "Inductance",
           "correct": true
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -6873,9 +5989,6 @@
           "text": "The ohm",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -6902,9 +6015,6 @@
           "text": "Tesla",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -6931,9 +6041,6 @@
           "text": "Reflective force in antenna transmission lines",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -6960,9 +6067,6 @@
           "text": "Thermal",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -6989,9 +6093,6 @@
           "text": "Power (P) equals voltage (E) plus current (I)",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -7018,9 +6119,6 @@
           "text": "3.8 watts",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -7047,9 +6145,6 @@
           "text": "0.208 watts",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -7076,9 +6171,6 @@
           "text": "132 amperes",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -7105,9 +6197,6 @@
           "text": "The power handling capability of a component",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -7134,9 +6223,6 @@
           "text": "Ohms",
           "correct": true
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -7163,9 +6249,6 @@
           "text": "MHz",
           "correct": true
         }
-      ],
-      "tags": [
-        "t5c"
       ]
     },
     {
@@ -7192,9 +6275,6 @@
           "text": "Current (I) equals voltage (E) minus resistance (R)",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7221,9 +6301,6 @@
           "text": "Voltage (E) equals current (I) minus resistance (R)",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7250,9 +6327,6 @@
           "text": "Resistance (R) equals voltage (E) minus current (I)",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7279,9 +6353,6 @@
           "text": "270 ohms",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7308,9 +6379,6 @@
           "text": "13.5 ohms",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7337,9 +6405,6 @@
           "text": "8 ohms",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7366,9 +6431,6 @@
           "text": "1.5 amperes",
           "correct": true
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7395,9 +6457,6 @@
           "text": "100 amperes",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7424,9 +6483,6 @@
           "text": "216 amperes",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7453,9 +6509,6 @@
           "text": "1.5 volts",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7482,9 +6535,6 @@
           "text": "9 volts",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7511,9 +6561,6 @@
           "text": "20 volts",
           "correct": true
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7540,9 +6587,6 @@
           "text": "The current in the second component is zero",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7569,9 +6613,6 @@
           "text": "Its value is halved",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7598,9 +6639,6 @@
           "text": "Twice the source voltage",
           "correct": false
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7627,9 +6665,6 @@
           "text": "The same voltage as the source",
           "correct": true
         }
-      ],
-      "tags": [
-        "t5d"
       ]
     },
     {
@@ -7656,9 +6691,6 @@
           "text": "Transformer",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6a"
       ]
     },
     {
@@ -7685,9 +6717,6 @@
           "text": "Transformer",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6a"
       ]
     },
     {
@@ -7714,9 +6743,6 @@
           "text": "Field strength",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6a"
       ]
     },
     {
@@ -7743,9 +6769,6 @@
           "text": "Diode",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6a"
       ]
     },
     {
@@ -7772,9 +6795,6 @@
           "text": "Capacitor",
           "correct": true
         }
-      ],
-      "tags": [
-        "t6a"
       ]
     },
     {
@@ -7801,9 +6821,6 @@
           "text": "Diode",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6a"
       ]
     },
     {
@@ -7830,9 +6847,6 @@
           "text": "Inductor",
           "correct": true
         }
-      ],
-      "tags": [
-        "t6a"
       ]
     },
     {
@@ -7859,9 +6873,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6a"
       ]
     },
     {
@@ -7888,18 +6899,12 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6a"
       ]
     },
     {
       "id": "T6A10",
       "front": "What battery type is rechargeable?",
-      "back": "Nickel-metal hydride\nLithium-ion\nLead-acid gel-cell",
-      "tags": [
-        "t6a"
-      ]
+      "back": "Nickel-metal hydride\nLithium-ion\nLead-acid gel-cell"
     },
     {
       "id": "T6A11",
@@ -7925,9 +6930,6 @@
           "text": "Lithium-ion",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6a"
       ]
     },
     {
@@ -7954,9 +6956,6 @@
           "text": "Transistors",
           "correct": true
         }
-      ],
-      "tags": [
-        "t6b"
       ]
     },
     {
@@ -7983,9 +6982,6 @@
           "text": "Driven element",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6b"
       ]
     },
     {
@@ -8012,9 +7008,6 @@
           "text": "Voltmeter",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6b"
       ]
     },
     {
@@ -8041,9 +7034,6 @@
           "text": "Pentagrid converter",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6b"
       ]
     },
     {
@@ -8070,9 +7060,6 @@
           "text": "Multi-cell battery",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6b"
       ]
     },
     {
@@ -8099,9 +7086,6 @@
           "text": "With the letter K",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6b"
       ]
     },
     {
@@ -8128,9 +7112,6 @@
           "text": "Long Echo Delay",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6b"
       ]
     },
     {
@@ -8157,9 +7138,6 @@
           "text": "Frequency Emission Transmitter",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6b"
       ]
     },
     {
@@ -8186,9 +7164,6 @@
           "text": "Gate and base",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6b"
       ]
     },
     {
@@ -8215,9 +7190,6 @@
           "text": "Resistor",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6b"
       ]
     },
     {
@@ -8244,9 +7216,6 @@
           "text": "On resistance",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6b"
       ]
     },
     {
@@ -8273,9 +7242,6 @@
           "text": "Flow chart",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6c"
       ]
     },
     {
@@ -8311,9 +7277,6 @@
           "text": "Connector",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6c"
       ],
       "figure_dependent": true
     },
@@ -8351,9 +7314,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t6c"
-      ],
       "figure_dependent": true
     },
     {
@@ -8389,9 +7349,6 @@
           "text": "Ground symbol",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6c"
       ],
       "figure_dependent": true
     },
@@ -8429,9 +7386,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t6c"
-      ],
       "figure_dependent": true
     },
     {
@@ -8467,9 +7421,6 @@
           "text": "Transistor",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6c"
       ],
       "figure_dependent": true
     },
@@ -8507,9 +7458,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "t6c"
-      ],
       "figure_dependent": true
     },
     {
@@ -8545,9 +7493,6 @@
           "text": "Variable transformer",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6c"
       ],
       "figure_dependent": true
     },
@@ -8585,9 +7530,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "t6c"
-      ],
       "figure_dependent": true
     },
     {
@@ -8623,9 +7565,6 @@
           "text": "Variable inductor",
           "correct": true
         }
-      ],
-      "tags": [
-        "t6c"
       ],
       "figure_dependent": true
     },
@@ -8663,9 +7602,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t6c"
-      ],
       "figure_dependent": true
     },
     {
@@ -8692,9 +7628,6 @@
           "text": "Traffic nodes",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6c"
       ]
     },
     {
@@ -8721,9 +7654,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6c"
       ]
     },
     {
@@ -8750,9 +7680,6 @@
           "text": "Reflector",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6d"
       ]
     },
     {
@@ -8779,9 +7706,6 @@
           "text": "A pass transistor",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6d"
       ]
     },
     {
@@ -8818,9 +7742,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t6d"
-      ],
       "figure_dependent": true
     },
     {
@@ -8847,9 +7768,6 @@
           "text": "Relay",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6d"
       ]
     },
     {
@@ -8876,9 +7794,6 @@
           "text": "Phase inverter",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6d"
       ]
     },
     {
@@ -8905,9 +7820,6 @@
           "text": "Diode",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6d"
       ]
     },
     {
@@ -8934,9 +7846,6 @@
           "text": "Bipolar transistor",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6d"
       ]
     },
     {
@@ -8963,9 +7872,6 @@
           "text": "Capacitor",
           "correct": true
         }
-      ],
-      "tags": [
-        "t6d"
       ]
     },
     {
@@ -8992,9 +7898,6 @@
           "text": "Transformer",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6d"
       ]
     },
     {
@@ -9031,9 +7934,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "t6d"
-      ],
       "figure_dependent": true
     },
     {
@@ -9060,9 +7960,6 @@
           "text": "A circuit designed to provide high-fidelity audio",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6d"
       ]
     },
     {
@@ -9089,9 +7986,6 @@
           "text": "To couple the wire to other signals",
           "correct": false
         }
-      ],
-      "tags": [
-        "t6d"
       ]
     },
     {
@@ -9118,9 +8012,6 @@
           "text": "Total Harmonic Distortion",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7a"
       ]
     },
     {
@@ -9147,9 +8038,6 @@
           "text": "A type of antenna matching network",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7a"
       ]
     },
     {
@@ -9176,9 +8064,6 @@
           "text": "Amplifier",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7a"
       ]
     },
     {
@@ -9205,9 +8090,6 @@
           "text": "Harmonic distortion",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7a"
       ]
     },
     {
@@ -9234,9 +8116,6 @@
           "text": "Oscillator",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7a"
       ]
     },
     {
@@ -9263,9 +8142,6 @@
           "text": "Phase converter",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7a"
       ]
     },
     {
@@ -9292,9 +8168,6 @@
           "text": "The push-to-talk function that switches between receive and transmit",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7a"
       ]
     },
     {
@@ -9321,9 +8194,6 @@
           "text": "Low-pass filtering",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7a"
       ]
     },
     {
@@ -9350,9 +8220,6 @@
           "text": "Reduce the received signal noise",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7a"
       ]
     },
     {
@@ -9379,9 +8246,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7a"
       ]
     },
     {
@@ -9408,9 +8272,6 @@
           "text": "At the receiver's audio output",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7a"
       ]
     },
     {
@@ -9437,9 +8298,6 @@
           "text": "Talk farther away from the microphone",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7b"
       ]
     },
     {
@@ -9466,18 +8324,12 @@
           "text": "The deviation of an FM transmitter is set too low",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7b"
       ]
     },
     {
       "id": "T7B03",
       "front": "What can cause radio frequency interference?",
-      "back": "Fundamental overload\nHarmonics\nSpurious emissions",
-      "tags": [
-        "t7b"
-      ]
+      "back": "Fundamental overload\nHarmonics\nSpurious emissions"
     },
     {
       "id": "T7B04",
@@ -9503,9 +8355,6 @@
           "text": "Put an RF filter on the telephone",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7b"
       ]
     },
     {
@@ -9532,9 +8381,6 @@
           "text": "Switch the transmitter to a narrow-band mode",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7b"
       ]
     },
     {
@@ -9561,9 +8407,6 @@
           "text": "Install a harmonic doubler on the output of your transmitter and tune it until the interference is eliminated",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7b"
       ]
     },
     {
@@ -9590,18 +8433,12 @@
           "text": "Band-reject filter",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7b"
       ]
     },
     {
       "id": "T7B08",
       "front": "What should you do if something in a neighbor’s home is causing harmful interference to your amateur station?",
-      "back": "Work with your neighbor to identify the offending device\nPolitely inform your neighbor about the rules that prohibit the use of devices that cause interference\nCheck your station and make sure it meets the standards of good amateur practice",
-      "tags": [
-        "t7b"
-      ]
+      "back": "Work with your neighbor to identify the offending device\nPolitely inform your neighbor about the rules that prohibit the use of devices that cause interference\nCheck your station and make sure it meets the standards of good amateur practice"
     },
     {
       "id": "T7B09",
@@ -9627,18 +8464,12 @@
           "text": "A type of test set used to determine whether a transmitter complies with FCC regulation 91.15",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7b"
       ]
     },
     {
       "id": "T7B10",
       "front": "What might be a problem if you receive a report that your audio signal through the repeater is distorted or unintelligible?",
-      "back": "Your transmitter is slightly off frequency\nYour batteries are running low\nYou are in a bad location",
-      "tags": [
-        "t7b"
-      ]
+      "back": "Your transmitter is slightly off frequency\nYour batteries are running low\nYou are in a bad location"
     },
     {
       "id": "T7B11",
@@ -9664,9 +8495,6 @@
           "text": "Frequent blowing of power supply fuses",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7b"
       ]
     },
     {
@@ -9693,9 +8521,6 @@
           "text": "Be sure all TV coaxial connectors are installed properly",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7b"
       ]
     },
     {
@@ -9722,9 +8547,6 @@
           "text": "To improve the signal-to-noise ratio of a receiver",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -9751,9 +8573,6 @@
           "text": "A frequency counter",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -9780,9 +8599,6 @@
           "text": "An indication of the quality of your station’s ground connection",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -9809,9 +8625,6 @@
           "text": "10 to 1",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -9838,9 +8651,6 @@
           "text": "To improve the impedance match to the feed line",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -9867,9 +8677,6 @@
           "text": "Impedance mismatch",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -9896,9 +8703,6 @@
           "text": "It can cause distortion of your signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -9925,9 +8729,6 @@
           "text": "Directional wattmeter",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -9954,9 +8755,6 @@
           "text": "Overloading",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -9983,9 +8781,6 @@
           "text": "Ultraviolet light can damage the jacket and allow water to enter the cable",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -10012,9 +8807,6 @@
           "text": "It cannot be used at below freezing temperatures",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -10041,9 +8833,6 @@
           "text": "A 50 ohm reactance used to terminate a transmission line",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7c"
       ]
     },
     {
@@ -10070,9 +8859,6 @@
           "text": "An ohmmeter",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10099,9 +8885,6 @@
           "text": "In phase with the circuit",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10128,9 +8911,6 @@
           "text": "In phase with the circuit",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10157,9 +8937,6 @@
           "text": "An ammeter",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10186,9 +8963,6 @@
           "text": "An ohmmeter",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10215,9 +8989,6 @@
           "text": "Not allowing it to warm up properly",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10244,9 +9015,6 @@
           "text": "Voltage and resistance",
           "correct": true
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10273,9 +9041,6 @@
           "text": "Aluminum solder",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10302,9 +9067,6 @@
           "text": "A greenish tint",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10331,9 +9093,6 @@
           "text": "The circuit is a relaxation oscillator",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10360,9 +9119,6 @@
           "text": "Ensure that the circuit is operating at the correct frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10389,9 +9145,6 @@
           "text": "Ensure that the voltmeter is set to the correct frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "t7d"
       ]
     },
     {
@@ -10418,9 +9171,6 @@
           "text": "Phase shift keying (PSK)",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8a"
       ]
     },
     {
@@ -10447,9 +9197,6 @@
           "text": "PSK",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8a"
       ]
     },
     {
@@ -10476,9 +9223,6 @@
           "text": "PM",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8a"
       ]
     },
     {
@@ -10505,9 +9249,6 @@
           "text": "FM",
           "correct": true
         }
-      ],
-      "tags": [
-        "t8a"
       ]
     },
     {
@@ -10534,9 +9275,6 @@
           "text": "Slow-scan TV",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8a"
       ]
     },
     {
@@ -10563,9 +9301,6 @@
           "text": "Inverted sideband",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8a"
       ]
     },
     {
@@ -10592,9 +9327,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8a"
       ]
     },
     {
@@ -10621,9 +9353,6 @@
           "text": "15 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8a"
       ]
     },
     {
@@ -10650,9 +9379,6 @@
           "text": "Between 50 and 125 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8a"
       ]
     },
     {
@@ -10679,9 +9405,6 @@
           "text": "About 1 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8a"
       ]
     },
     {
@@ -10708,9 +9431,6 @@
           "text": "15 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8a"
       ]
     },
     {
@@ -10737,9 +9457,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8b"
       ]
     },
     {
@@ -10766,26 +9483,17 @@
           "text": "Possibility of rebooting the satellite control computer",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8b"
       ]
     },
     {
       "id": "T8B03",
       "front": "What are provided by satellite tracking programs?",
-      "back": "Maps showing the real-time position of the satellite track over the earth\nThe time, azimuth, and elevation of the start, maximum altitude, and end of a pass\nThe apparent frequency of the satellite transmission, including effects of Doppler shift",
-      "tags": [
-        "t8b"
-      ]
+      "back": "Maps showing the real-time position of the satellite track over the earth\nThe time, azimuth, and elevation of the start, maximum altitude, and end of a pass\nThe apparent frequency of the satellite transmission, including effects of Doppler shift"
     },
     {
       "id": "T8B04",
       "front": "What mode of transmission is commonly used by amateur radio satellites?",
-      "back": "SSB\nFM\nCW/data",
-      "tags": [
-        "t8b"
-      ]
+      "back": "SSB\nFM\nCW/data"
     },
     {
       "id": "T8B05",
@@ -10811,9 +9519,6 @@
           "text": "A transmission from a satellite that contains status information",
           "correct": true
         }
-      ],
-      "tags": [
-        "t8b"
       ]
     },
     {
@@ -10840,9 +9545,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8b"
       ]
     },
     {
@@ -10869,9 +9571,6 @@
           "text": "A special digital communications mode for some satellites",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8b"
       ]
     },
     {
@@ -10898,9 +9597,6 @@
           "text": "The satellite frequencies are usually variable",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8b"
       ]
     },
     {
@@ -10927,9 +9623,6 @@
           "text": "Interfering signals within the satellite uplink band",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8b"
       ]
     },
     {
@@ -10956,9 +9649,6 @@
           "text": "The satellite uses Light Emitting Optics",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8b"
       ]
     },
     {
@@ -10985,9 +9675,6 @@
           "text": "A licensed radio amateur who has registered for an access code from AMSAT",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8b"
       ]
     },
     {
@@ -11014,9 +9701,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8b"
       ]
     },
     {
@@ -11043,9 +9727,6 @@
           "text": "Phase locking",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8c"
       ]
     },
     {
@@ -11072,9 +9753,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8c"
       ]
     },
     {
@@ -11101,9 +9779,6 @@
           "text": "Simulated emergency exercises",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8c"
       ]
     },
     {
@@ -11130,9 +9805,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8c"
       ]
     },
     {
@@ -11159,9 +9831,6 @@
           "text": "An instrument for radio direction finding",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8c"
       ]
     },
     {
@@ -11188,9 +9857,6 @@
           "text": "By using CTCSS tone codes",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8c"
       ]
     },
     {
@@ -11217,9 +9883,6 @@
           "text": "A method of delivering voice communications over the internet using digital techniques",
           "correct": true
         }
-      ],
-      "tags": [
-        "t8c"
       ]
     },
     {
@@ -11246,18 +9909,12 @@
           "text": "A technique for measuring signal strength of an amateur transmitter via the internet",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8c"
       ]
     },
     {
       "id": "T8C09",
       "front": "How might you obtain a list of active nodes that use VoIP?",
-      "back": "By subscribing to an on line service\nFrom on line repeater lists maintained by the local repeater frequency coordinator\nFrom a repeater directory",
-      "tags": [
-        "t8c"
-      ]
+      "back": "By subscribing to an on line service\nFrom on line repeater lists maintained by the local repeater frequency coordinator\nFrom a repeater directory"
     },
     {
       "id": "T8C10",
@@ -11283,9 +9940,6 @@
           "text": "You must register your call sign and provide proof of license",
           "correct": true
         }
-      ],
-      "tags": [
-        "t8c"
       ]
     },
     {
@@ -11312,18 +9966,12 @@
           "text": "A beacon",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8c"
       ]
     },
     {
       "id": "T8D01",
       "front": "What is a digital communications mode?",
-      "back": "Packet radio\nIEEE 802.11\nJT65",
-      "tags": [
-        "t8d"
-      ]
+      "back": "Packet radio\nIEEE 802.11\nJT65"
     },
     {
       "id": "T8D02",
@@ -11349,9 +9997,6 @@
           "text": "Advanced Polar Radio System",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8d"
       ]
     },
     {
@@ -11378,9 +10023,6 @@
           "text": "A Global Positioning System receiver",
           "correct": true
         }
-      ],
-      "tags": [
-        "t8d"
       ]
     },
     {
@@ -11407,9 +10049,6 @@
           "text": "A frame compression scheme for TV signals",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8d"
       ]
     },
     {
@@ -11436,9 +10075,6 @@
           "text": "Providing information on the number of stations signed into a repeater",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8d"
       ]
     },
     {
@@ -11465,9 +10101,6 @@
           "text": "Phased Slide Keying",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8d"
       ]
     },
     {
@@ -11494,18 +10127,12 @@
           "text": "A digital technique for transmitting on two repeater inputs simultaneously for automatic error correction",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8d"
       ]
     },
     {
       "id": "T8D08",
       "front": "What may be included in packet transmissions?",
-      "back": "A check sum that permits error detection\nA header that contains the call sign of the station to which the information is being sent\nAutomatic repeat request in case of error",
-      "tags": [
-        "t8d"
-      ]
+      "back": "A check sum that permits error detection\nA header that contains the call sign of the station to which the information is being sent\nAutomatic repeat request in case of error"
     },
     {
       "id": "T8D09",
@@ -11531,18 +10158,12 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8d"
       ]
     },
     {
       "id": "T8D10",
       "front": "What operating activity is supported by digital mode software in the WSJT suite?",
-      "back": "Moonbounce or Earth-Moon-Earth\nWeak-signal propagation beacons\nMeteor scatter",
-      "tags": [
-        "t8d"
-      ]
+      "back": "Moonbounce or Earth-Moon-Earth\nWeak-signal propagation beacons\nMeteor scatter"
     },
     {
       "id": "T8D11",
@@ -11568,9 +10189,6 @@
           "text": "A method of compressing the data in a message so more information can be sent in a shorter time",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8d"
       ]
     },
     {
@@ -11597,9 +10215,6 @@
           "text": "An internet linking protocol used to network repeaters",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8d"
       ]
     },
     {
@@ -11626,9 +10241,6 @@
           "text": "A digital slow scan TV mode with forward error correction and automatic color compensation",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8d"
       ]
     },
     {
@@ -11655,9 +10267,6 @@
           "text": "An interlock to prevent unauthorized use of a radio",
           "correct": false
         }
-      ],
-      "tags": [
-        "t8d"
       ]
     },
     {
@@ -11684,9 +10293,6 @@
           "text": "An antenna that reverses the phase of received signals",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -11713,9 +10319,6 @@
           "text": "Strengthening the radiating elements of a beam antenna to better resist wind damage",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -11742,9 +10345,6 @@
           "text": "A vertically polarized antenna",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -11771,9 +10371,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -11800,9 +10397,6 @@
           "text": "Add capacitive loading to the ends of the radiating wires",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -11829,9 +10423,6 @@
           "text": "Isotropic antennas",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -11858,9 +10449,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -11887,9 +10475,6 @@
           "text": "12",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -11916,9 +10501,6 @@
           "text": "236",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -11945,9 +10527,6 @@
           "text": "In the direction of the feed line",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -11974,9 +10553,6 @@
           "text": "The increase in impedance on receive or transmit compared to a reference antenna",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -12003,9 +10579,6 @@
           "text": "It has 10 times the power gain of a 1/4 wavelength design",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9a"
       ]
     },
     {
@@ -12032,9 +10605,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9b"
       ]
     },
     {
@@ -12061,9 +10631,6 @@
           "text": "12 ohms",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9b"
       ]
     },
     {
@@ -12090,9 +10657,6 @@
           "text": "It is less expensive than any other type of feed line",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9b"
       ]
     },
     {
@@ -12119,9 +10683,6 @@
           "text": "It automatically selects the proper antenna for the frequency band being used",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9b"
       ]
     },
     {
@@ -12148,9 +10709,6 @@
           "text": "The loss increases",
           "correct": true
         }
-      ],
-      "tags": [
-        "t9b"
       ]
     },
     {
@@ -12177,9 +10735,6 @@
           "text": "A DB-25 connector",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9b"
       ]
     },
     {
@@ -12206,9 +10761,6 @@
           "text": "They are a bayonet type connector",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9b"
       ]
     },
     {
@@ -12235,9 +10787,6 @@
           "text": "All of these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9b"
       ]
     },
     {
@@ -12264,9 +10813,6 @@
           "text": "Interference from other stations is distorting your signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9b"
       ]
     },
     {
@@ -12293,9 +10839,6 @@
           "text": "RG-58 cable can handle higher power levels",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9b"
       ]
     },
     {
@@ -12322,9 +10865,6 @@
           "text": "75-ohm flexible coax",
           "correct": false
         }
-      ],
-      "tags": [
-        "t9b"
       ]
     }
   ]

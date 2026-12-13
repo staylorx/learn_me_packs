@@ -146,6 +146,25 @@ bytes ride on the front side (`front.media`).
   property of the corpus, it is one pack's experiment. Card counts, ids, order,
   options, figures, `tag_definitions` and the manifest rows are unchanged; the
   diff is the added `tag_dependencies` block on Technician alone.
+- 2026-12-13 (seventh re-emission — the group tags retired; job
+  `card-t_355cc398`). The one-label and holdback entries above recorded two labels
+  the radio decks briefly carried: every card's `tags` (the FCC question group
+  slugged from the pool's own numbering — `T5D` → `t5d`) and, on Technician alone,
+  a designed `tag_dependencies` holdback over a handful of those same slugs. Both
+  are gone. The group code was never a topic a student recognises — it is a
+  mechanical slice of the syllabus, a code the pool assigns and nothing more — and
+  it never earned its place as a label, so **the group tags are retired: no card
+  in any of the three packs carries a `tags` key**. With the slugs gone the
+  deck-level `tag_definitions` (which existed only to give those slugs a display
+  label, the group code standing in for a title the pools do not carry) has
+  nothing left to declare and is removed, and the Technician `tag_dependencies`
+  graph — whose nodes **are** the retired slugs — cannot outlive them and retires
+  with them. All three radio decks are now tag-free and declare **no order**. What
+  remains in each document: `spec`, `version`, `deck`, the licence block
+  (`source_license`, `license_url`, `source`, `provenance`) and `cards`. Card
+  counts (423 / 454 / 622), ids, order, options, figures and the manifest rows are
+  unchanged; the diff is the removed `tags`, `tag_definitions` and
+  `tag_dependencies` alone.
 
 ## License
 

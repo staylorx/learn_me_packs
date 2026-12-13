@@ -25,16 +25,15 @@ Each deck id (`us-technician-2018-2022`, …) derives from the pool filename, so
 regenerated corpus keeps the same id and re-importing reuses cards instead of
 duplicating them.
 
-## The labeling — the question group
+## The labeling — none
 
-Every card carries **one tag: its FCC question group** (the subelement — `T5D`,
-`E5C`, …), slugged from the pool code — `T5D` → `t5d`. The group is the deck's
-unit of study: a student reads one group at a time (`learn_me … study due --deck
-us-technician-2018-2022 --tag t5d`). The deck declares the whole vocabulary once at
-deck level in `tag_definitions` — `{"slug": "t5d", "label": "T5D"}` — the group
-code serving as its own display label, since the source pools carry no long group
-titles. There is **no second level**: the card is *not* also tagged with its
-subelement (`t5`), which would be the tag hierarchy the one-label system rejects.
+A radio card carries **no tag**. These packs once tagged every card with its FCC
+question group (the subelement — `T5D` → `t5d`), a slug sliced mechanically from
+the pool's own numbering; the group code was never a topic a student recognises
+and earned no place as a label, so it was retired. The decks declare **no tag
+vocabulary** — there is no `tag_definitions` — and **no order**: no
+`tag_dependencies`, no holdback graph. A radio card is addressed by its stable id
+(`T1A01`, …) and its deck is studied whole.
 
 ## The format
 
@@ -57,9 +56,6 @@ document from a pack manifest (`learn-me-pack-manifest`).
     "source_url": "https://www.ncvec.org/index.php/amateur-question-pools",
     "sources": ["fcc-pool:US-Extra-2020-2024.json"]
   },
-  "tag_definitions": [
-    {"slug": "e5c", "label": "E5C"}
-  ],
   "cards": [
     {
       "id": "E5C10",
@@ -78,7 +74,6 @@ document from a pack manifest (`learn-me-pack-manifest`).
         {"label": "B", "text": "…", "correct": true},
         {"label": "C", "text": "…", "correct": false}
       ],
-      "tags": ["e5c"],
       "bok_references": "97.301",
       "figure_dependent": true
     }
@@ -93,7 +88,6 @@ document from a pack manifest (`learn-me-pack-manifest`).
 | `id` | FCC pool serial (e.g. `T1A01`, `G7A09`); the card's stable identity — re-import reuses the card. |
 | `front` | The question — its text, or `{text, media}` when the question carries a figure. |
 | `options` | Answer choices, each with a `correct` flag (each FCC question has a single correct choice). |
-| `tags` | The card's one label — its question group, slugged (`t5d`). Declared once at deck level in `tag_definitions`. |
 | `bok_references` | The FCC rulebook (CFR Part 97) citation, e.g. `97.301(d)`. |
 | `figure_dependent` | `true` when the answer needs the figure in the question. |
 

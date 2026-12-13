@@ -12,208 +12,6 @@
       "fcc-pool:US-Extra-2020-2024.json"
     ]
   },
-  "tag_definitions": [
-    {
-      "slug": "e0a",
-      "label": "E0A"
-    },
-    {
-      "slug": "e1a",
-      "label": "E1A"
-    },
-    {
-      "slug": "e1b",
-      "label": "E1B"
-    },
-    {
-      "slug": "e1c",
-      "label": "E1C"
-    },
-    {
-      "slug": "e1d",
-      "label": "E1D"
-    },
-    {
-      "slug": "e1e",
-      "label": "E1E"
-    },
-    {
-      "slug": "e1f",
-      "label": "E1F"
-    },
-    {
-      "slug": "e2a",
-      "label": "E2A"
-    },
-    {
-      "slug": "e2b",
-      "label": "E2B"
-    },
-    {
-      "slug": "e2c",
-      "label": "E2C"
-    },
-    {
-      "slug": "e2d",
-      "label": "E2D"
-    },
-    {
-      "slug": "e2e",
-      "label": "E2E"
-    },
-    {
-      "slug": "e3a",
-      "label": "E3A"
-    },
-    {
-      "slug": "e3b",
-      "label": "E3B"
-    },
-    {
-      "slug": "e3c",
-      "label": "E3C"
-    },
-    {
-      "slug": "e4a",
-      "label": "E4A"
-    },
-    {
-      "slug": "e4b",
-      "label": "E4B"
-    },
-    {
-      "slug": "e4c",
-      "label": "E4C"
-    },
-    {
-      "slug": "e4d",
-      "label": "E4D"
-    },
-    {
-      "slug": "e4e",
-      "label": "E4E"
-    },
-    {
-      "slug": "e5a",
-      "label": "E5A"
-    },
-    {
-      "slug": "e5b",
-      "label": "E5B"
-    },
-    {
-      "slug": "e5c",
-      "label": "E5C"
-    },
-    {
-      "slug": "e5d",
-      "label": "E5D"
-    },
-    {
-      "slug": "e6a",
-      "label": "E6A"
-    },
-    {
-      "slug": "e6b",
-      "label": "E6B"
-    },
-    {
-      "slug": "e6c",
-      "label": "E6C"
-    },
-    {
-      "slug": "e6d",
-      "label": "E6D"
-    },
-    {
-      "slug": "e6e",
-      "label": "E6E"
-    },
-    {
-      "slug": "e6f",
-      "label": "E6F"
-    },
-    {
-      "slug": "e7a",
-      "label": "E7A"
-    },
-    {
-      "slug": "e7b",
-      "label": "E7B"
-    },
-    {
-      "slug": "e7c",
-      "label": "E7C"
-    },
-    {
-      "slug": "e7d",
-      "label": "E7D"
-    },
-    {
-      "slug": "e7e",
-      "label": "E7E"
-    },
-    {
-      "slug": "e7f",
-      "label": "E7F"
-    },
-    {
-      "slug": "e7g",
-      "label": "E7G"
-    },
-    {
-      "slug": "e7h",
-      "label": "E7H"
-    },
-    {
-      "slug": "e8a",
-      "label": "E8A"
-    },
-    {
-      "slug": "e8b",
-      "label": "E8B"
-    },
-    {
-      "slug": "e8c",
-      "label": "E8C"
-    },
-    {
-      "slug": "e8d",
-      "label": "E8D"
-    },
-    {
-      "slug": "e9a",
-      "label": "E9A"
-    },
-    {
-      "slug": "e9b",
-      "label": "E9B"
-    },
-    {
-      "slug": "e9c",
-      "label": "E9C"
-    },
-    {
-      "slug": "e9d",
-      "label": "E9D"
-    },
-    {
-      "slug": "e9e",
-      "label": "E9E"
-    },
-    {
-      "slug": "e9f",
-      "label": "E9F"
-    },
-    {
-      "slug": "e9g",
-      "label": "E9G"
-    },
-    {
-      "slug": "e9h",
-      "label": "E9H"
-    }
-  ],
   "cards": [
     {
       "id": "E0A01",
@@ -239,9 +37,6 @@
           "text": "Reduce RFI to telephones and home entertainment systems",
           "correct": false
         }
-      ],
-      "tags": [
-        "e0a"
       ]
     },
     {
@@ -268,9 +63,6 @@
           "text": "Ensure signals from your station are less than the uncontrolled Maximum Permitted Emission (MPE) limits",
           "correct": false
         }
-      ],
-      "tags": [
-        "e0a"
       ]
     },
     {
@@ -297,9 +89,6 @@
           "text": "300 to 3000 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e0a"
       ]
     },
     {
@@ -326,9 +115,6 @@
           "text": "Each transmitter operating with a duty cycle greater than 50 percent",
           "correct": false
         }
-      ],
-      "tags": [
-        "e0a"
       ]
     },
     {
@@ -355,18 +141,12 @@
           "text": "The extremely high frequency energy can damage the joints of antenna structures",
           "correct": false
         }
-      ],
-      "tags": [
-        "e0a"
       ]
     },
     {
       "id": "E0A06",
       "front": "Why are there separate electric (E) and magnetic (H) field MPE limits?",
-      "back": "The body reacts to electromagnetic radiation from both the E and H fields\nGround reflections and scattering make the field strength vary with location\nE field and H field radiation intensity peaks can occur at different locations",
-      "tags": [
-        "e0a"
-      ]
+      "back": "The body reacts to electromagnetic radiation from both the E and H fields\nGround reflections and scattering make the field strength vary with location\nE field and H field radiation intensity peaks can occur at different locations"
     },
     {
       "id": "E0A07",
@@ -392,9 +172,6 @@
           "text": "By the yellowish appearance of the gas",
           "correct": false
         }
-      ],
-      "tags": [
-        "e0a"
       ]
     },
     {
@@ -421,9 +198,6 @@
           "text": "The rate of RF energy reflected from stationary terrain",
           "correct": false
         }
-      ],
-      "tags": [
-        "e0a"
       ]
     },
     {
@@ -450,9 +224,6 @@
           "text": "Uranium Hexafluoride",
           "correct": false
         }
-      ],
-      "tags": [
-        "e0a"
       ]
     },
     {
@@ -479,9 +250,6 @@
           "text": "Polymorphic silicon",
           "correct": false
         }
-      ],
-      "tags": [
-        "e0a"
       ]
     },
     {
@@ -508,9 +276,6 @@
           "text": "Ingestion of ozone gas from the cooling system",
           "correct": false
         }
-      ],
-      "tags": [
-        "e0a"
       ]
     },
     {
@@ -537,9 +302,6 @@
           "text": "18.110 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1a"
       ],
       "bok_references": [
         "97.305, 97.307(b)"
@@ -570,9 +332,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "e1a"
-      ],
       "bok_references": [
         "97.301, 97.305"
       ]
@@ -601,9 +360,6 @@
           "text": "14.349 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1a"
       ],
       "bok_references": [
         "97.305, 97.307(b)"
@@ -634,9 +390,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1a"
-      ],
       "bok_references": [
         "97.301, 97.305"
       ]
@@ -665,9 +418,6 @@
           "text": "100 watts PEP effective radiated power relative to an isotropic radiator",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1a"
       ],
       "bok_references": [
         "97.313"
@@ -698,9 +448,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1a"
-      ],
       "bok_references": [
         "97.303(h)(1)"
       ]
@@ -729,9 +476,6 @@
           "text": "5 watts EIRP (Equivalent isotropic radiated power)",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1a"
       ],
       "bok_references": [
         "97.313(k)"
@@ -762,9 +506,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1a"
-      ],
       "bok_references": [
         "97.219"
       ]
@@ -793,9 +534,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1a"
       ],
       "bok_references": [
         "97.219"
@@ -826,9 +564,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1a"
-      ],
       "bok_references": [
         "97.11"
       ]
@@ -858,9 +593,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1a"
-      ],
       "bok_references": [
         "97.5"
       ]
@@ -889,9 +621,6 @@
           "text": "They are not permitted above 54 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1a"
       ]
     },
     {
@@ -918,9 +647,6 @@
           "text": "Any person named in an amateur station license grant or a person holding an unrestricted Radiotelephone Operator Permit",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1a"
       ],
       "bok_references": [
         "97.5"
@@ -951,9 +677,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "e1a"
-      ],
       "bok_references": [
         "97.313(l)"
       ]
@@ -982,9 +705,6 @@
           "text": "An emission outside the signal's necessary bandwidth that can be reduced or eliminated without affecting the information transmitted",
           "correct": true
         }
-      ],
-      "tags": [
-        "e1b"
       ],
       "bok_references": [
         "97.3"
@@ -1015,9 +735,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1b"
-      ],
       "bok_references": [
         "97.307(f)(2)"
       ]
@@ -1046,9 +763,6 @@
           "text": "30 miles",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1b"
       ],
       "bok_references": [
         "97.13"
@@ -1079,9 +793,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1b"
-      ],
       "bok_references": [
         "97.13, 1.1305-1.1319"
       ]
@@ -1110,9 +821,6 @@
           "text": "An area in Florida surrounding Cape Canaveral",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1b"
       ],
       "bok_references": [
         "97.3"
@@ -1143,9 +851,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1b"
-      ],
       "bok_references": [
         "97.15"
       ]
@@ -1174,9 +879,6 @@
           "text": "Use of wireless devices in vehicles",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1b"
       ],
       "bok_references": [
         "97.15"
@@ -1207,9 +909,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "e1b"
-      ],
       "bok_references": [
         "97.121"
       ]
@@ -1238,9 +937,6 @@
           "text": "Any FCC-licensed amateur station participating in the Military Auxiliary Radio System (MARS)",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1b"
       ],
       "bok_references": [
         "97.407"
@@ -1271,9 +967,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1b"
-      ],
       "bok_references": [
         "97.407"
       ]
@@ -1302,9 +995,6 @@
           "text": "Use of wireless devices in a vehicle is exempt from regulation",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1b"
       ],
       "bok_references": [
         "97.15"
@@ -1335,9 +1025,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1b"
-      ],
       "bok_references": [
         "97.303(b)"
       ]
@@ -1366,9 +1053,6 @@
           "text": "2.8 kHz",
           "correct": true
         }
-      ],
-      "tags": [
-        "e1c"
       ],
       "bok_references": [
         "97.303"
@@ -1399,9 +1083,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1c"
-      ],
       "bok_references": [
         "97.117"
       ]
@@ -1431,9 +1112,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1c"
-      ],
       "bok_references": [
         "97.109(d)"
       ]
@@ -1462,9 +1140,6 @@
           "text": "A forecast of intermittent aurora radio propagation",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1c"
       ]
     },
     {
@@ -1491,9 +1166,6 @@
           "text": "When approved by the National Telecommunication and Information Administration",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1c"
       ],
       "bok_references": [
         "97.221(c)(1), 97.115(c)"
@@ -1523,9 +1195,6 @@
           "text": "You must append \"/CEPT\" to your call sign",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1c"
       ]
     },
     {
@@ -1552,9 +1221,6 @@
           "text": "26 dB",
           "correct": true
         }
-      ],
-      "tags": [
-        "e1c"
       ],
       "bok_references": [
         "97.3(a)(8)"
@@ -1585,9 +1251,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1c"
-      ],
       "bok_references": [
         "97.213"
       ]
@@ -1616,9 +1279,6 @@
           "text": "3.0",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1c"
       ],
       "bok_references": [
         "97.307"
@@ -1649,9 +1309,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1c"
-      ],
       "bok_references": [
         "97.307"
       ]
@@ -1680,9 +1337,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1c"
       ],
       "bok_references": [
         "97.5"
@@ -1713,9 +1367,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "e1c"
-      ],
       "bok_references": [
         "97.305(c)"
       ]
@@ -1744,9 +1395,6 @@
           "text": "Operators must inform the FAA of their intent to operate, giving their call sign and distance to the nearest runway",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1c"
       ],
       "bok_references": [
         "97.303(g)"
@@ -1777,9 +1425,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1c"
-      ],
       "bok_references": [
         "97.303(g)"
       ]
@@ -1808,9 +1453,6 @@
           "text": "One-way transmission that initiates, modifies, or terminates the functions of a device at a distance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1d"
       ],
       "bok_references": [
         "97.3"
@@ -1841,9 +1483,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1d"
-      ],
       "bok_references": [
         "97.211(b)"
       ]
@@ -1872,9 +1511,6 @@
           "text": "An amateur station that receives telemetry from a satellite or balloon more than 50 kilometers above the surface of the earth",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1d"
       ],
       "bok_references": [
         "97.3(a)(45)"
@@ -1905,9 +1541,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1d"
-      ],
       "bok_references": [
         "97.119(a)"
       ]
@@ -1916,9 +1549,6 @@
       "id": "E1D05",
       "front": "What must be posted at the station location of a station being operated by telecommand on or within 50 km of the earth's surface?",
       "back": "A photocopy of the station license\nA label with the name, address, and telephone number of the station licensee\nA label with the name, address, and telephone number of the control operator",
-      "tags": [
-        "e1d"
-      ],
       "bok_references": [
         "97.213(d)"
       ]
@@ -1947,9 +1577,6 @@
           "text": "100 watts",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1d"
       ],
       "bok_references": [
         "97.215(c)"
@@ -1980,9 +1607,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1d"
-      ],
       "bok_references": [
         "97.207"
       ]
@@ -2011,9 +1635,6 @@
           "text": "2 meters",
           "correct": true
         }
-      ],
-      "tags": [
-        "e1d"
       ],
       "bok_references": [
         "97.207"
@@ -2044,9 +1665,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1d"
-      ],
       "bok_references": [
         "97.207"
       ]
@@ -2075,9 +1693,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1d"
       ],
       "bok_references": [
         "97.211"
@@ -2108,9 +1723,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "e1d"
-      ],
       "bok_references": [
         "97.209"
       ]
@@ -2139,9 +1751,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1d"
       ],
       "bok_references": [
         "97.207(e), 97.203(g)"
@@ -2172,9 +1781,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1e"
-      ],
       "bok_references": [
         "97.527"
       ]
@@ -2203,9 +1809,6 @@
           "text": "The ARRL",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1e"
       ],
       "bok_references": [
         "97.523"
@@ -2236,9 +1839,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1e"
-      ],
       "bok_references": [
         "97.521"
       ]
@@ -2267,9 +1867,6 @@
           "text": "The procedure by which a VEC confirms that the VE applicant meets FCC requirements to serve as an examiner",
           "correct": true
         }
-      ],
-      "tags": [
-        "e1e"
       ],
       "bok_references": [
         "97.509, 97.525"
@@ -2300,9 +1897,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1e"
-      ],
       "bok_references": [
         "97.503"
       ]
@@ -2331,9 +1925,6 @@
           "text": "The VE session manager",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1e"
       ],
       "bok_references": [
         "97.509"
@@ -2364,9 +1955,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1e"
-      ],
       "bok_references": [
         "97.509"
       ]
@@ -2395,9 +1983,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1e"
       ],
       "bok_references": [
         "97.509"
@@ -2428,9 +2013,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1e"
-      ],
       "bok_references": [
         "97.509"
       ]
@@ -2459,9 +2041,6 @@
           "text": "They must collect and send the documents to the FCC according to instructions",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1e"
       ],
       "bok_references": [
         "97.509(h)"
@@ -2492,9 +2071,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1e"
-      ],
       "bok_references": [
         "97.509(m)"
       ]
@@ -2523,9 +2099,6 @@
           "text": "Destroy the application form",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1e"
       ],
       "bok_references": [
         "97.509(j)"
@@ -2556,9 +2129,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1f"
-      ],
       "bok_references": [
         "97.305"
       ]
@@ -2587,9 +2157,6 @@
           "text": "Full privileges, up to and including those of the Amateur Extra Class license, on the 80, 40, 20, 15, and 10 meter bands",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1f"
       ],
       "bok_references": [
         "97.107"
@@ -2620,9 +2187,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1f"
-      ],
       "bok_references": [
         "97.315"
       ]
@@ -2651,9 +2215,6 @@
           "text": "A line roughly parallel to and east of the U.S. Pacific coastline",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1f"
       ],
       "bok_references": [
         "97.3"
@@ -2684,9 +2245,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "e1f"
-      ],
       "bok_references": [
         "97.303"
       ]
@@ -2715,9 +2273,6 @@
           "text": "To provide temporary operation while awaiting normal licensing",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1f"
       ],
       "bok_references": [
         "1.931"
@@ -2748,9 +2303,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "e1f"
-      ],
       "bok_references": [
         "97.113"
       ]
@@ -2780,9 +2332,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e1f"
-      ],
       "bok_references": [
         "97.113(c)"
       ]
@@ -2791,9 +2340,6 @@
       "id": "E1F09",
       "front": "What conditions apply when transmitting spread spectrum emissions?",
       "back": "A station transmitting SS emission must not cause harmful interference to other stations employing other authorized emissions\nThe transmitting station must be in an area regulated by the FCC or in a country that permits SS emissions\nThe transmission must not be used to obscure the meaning of any communication",
-      "tags": [
-        "e1f"
-      ],
       "bok_references": [
         "97.311"
       ]
@@ -2822,9 +2368,6 @@
           "text": "Only Amateur Extra Class operators",
           "correct": false
         }
-      ],
-      "tags": [
-        "e1f"
       ],
       "bok_references": [
         "97.201"
@@ -2855,9 +2398,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "e1f"
-      ],
       "bok_references": [
         "97.317"
       ]
@@ -2886,18 +2426,12 @@
           "text": "From north to south",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2a"
       ]
     },
     {
       "id": "E2A02",
       "front": "What occurs when a satellite is using an inverted linear transponder?",
-      "back": "Doppler shift is reduced because the uplink and downlink shifts are in opposite directions\nSignal position in the band is reversed\nUpper sideband on the uplink becomes lower sideband on the downlink, and vice versa",
-      "tags": [
-        "e2a"
-      ]
+      "back": "Doppler shift is reduced because the uplink and downlink shifts are in opposite directions\nSignal position in the band is reversed\nUpper sideband on the uplink becomes lower sideband on the downlink, and vice versa"
     },
     {
       "id": "E2A03",
@@ -2923,9 +2457,6 @@
           "text": "The signal is passed through a mixer and the difference rather than the sum is transmitted",
           "correct": true
         }
-      ],
-      "tags": [
-        "e2a"
       ]
     },
     {
@@ -2952,9 +2483,6 @@
           "text": "Whether the satellite is in a polar or equatorial orbit",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2a"
       ]
     },
     {
@@ -2981,9 +2509,6 @@
           "text": "The uplink and downlink frequency ranges",
           "correct": true
         }
-      ],
-      "tags": [
-        "e2a"
       ]
     },
     {
@@ -3010,18 +2535,12 @@
           "text": "Encrypting codes used for spread spectrum modulation",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2a"
       ]
     },
     {
       "id": "E2A07",
       "front": "What types of signals can be relayed through a linear transponder?",
-      "back": "FM and CW\nSSB and SSTV\nPSK and packet",
-      "tags": [
-        "e2a"
-      ]
+      "back": "FM and CW\nSSB and SSTV\nPSK and packet"
     },
     {
       "id": "E2A08",
@@ -3047,9 +2566,6 @@
           "text": "To avoid interfering with terrestrial QSOs",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2a"
       ]
     },
     {
@@ -3076,9 +2592,6 @@
           "text": "Which sideband to use",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2a"
       ]
     },
     {
@@ -3105,9 +2618,6 @@
           "text": "LEO",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2a"
       ]
     },
     {
@@ -3134,9 +2644,6 @@
           "text": "A log-periodic dipole array",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2a"
       ]
     },
     {
@@ -3163,9 +2670,6 @@
           "text": "To relay messages between satellites",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2a"
       ]
     },
     {
@@ -3192,9 +2696,6 @@
           "text": "Node hopping",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2a"
       ]
     },
     {
@@ -3221,9 +2722,6 @@
           "text": "120",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3250,9 +2748,6 @@
           "text": "1080",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3279,9 +2774,6 @@
           "text": "By scanning odd numbered lines in one field and even numbered lines in the next",
           "correct": true
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3308,9 +2800,6 @@
           "text": "Color is amplitude modulated on the frequency modulated intensity signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3337,9 +2826,6 @@
           "text": "Vestigial sideband provides high frequency emphasis to sharpen the picture",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3366,9 +2852,6 @@
           "text": "Spread spectrum modulation achieved by applying FM modulation following single sideband amplitude modulation",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3395,9 +2878,6 @@
           "text": "Spectral intensity",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3424,9 +2904,6 @@
           "text": "Using USB and demodulating the signal with a computer sound card",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3453,9 +2930,6 @@
           "text": "No other hardware is needed",
           "correct": true
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3482,9 +2956,6 @@
           "text": "Sync frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3511,9 +2982,6 @@
           "text": "To identify the call sign of the station transmitting",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3540,9 +3008,6 @@
           "text": "A two-tone signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2b"
       ]
     },
     {
@@ -3569,9 +3034,6 @@
           "text": "No additional indicator is required",
           "correct": true
         }
-      ],
-      "tags": [
-        "e2c"
       ]
     },
     {
@@ -3598,9 +3060,6 @@
           "text": "An automatic method for rapidly zero beating or tuning to a station's frequency before calling that station",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2c"
       ]
     },
     {
@@ -3627,9 +3086,6 @@
           "text": "33 centimeters",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2c"
       ]
     },
     {
@@ -3656,9 +3112,6 @@
           "text": "The 60 meter band channel centered on 5373 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2c"
       ]
     },
     {
@@ -3685,9 +3138,6 @@
           "text": "To relay calls to and from a DX station",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2c"
       ]
     },
     {
@@ -3714,9 +3164,6 @@
           "text": "In the middle of the band, usually 25 kHz above the national calling frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2c"
       ]
     },
     {
@@ -3743,9 +3190,6 @@
           "text": "The rules of order for meetings between contest sponsors",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2c"
       ]
     },
     {
@@ -3772,9 +3216,6 @@
           "text": "Contacts using tactical call signs",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2c"
       ]
     },
     {
@@ -3801,18 +3242,12 @@
           "text": "A 440 MHz transceiver with a 9600 baud modem",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2c"
       ]
     },
     {
       "id": "E2C10",
       "front": "Why might a DX station state that they are listening on another frequency?",
-      "back": "Because the DX station may be transmitting on a frequency that is prohibited to some responding stations\nTo separate the calling stations from the DX station\nTo improve operating efficiency by reducing interference",
-      "tags": [
-        "e2c"
-      ]
+      "back": "Because the DX station may be transmitting on a frequency that is prohibited to some responding stations\nTo separate the calling stations from the DX station\nTo improve operating efficiency by reducing interference"
     },
     {
       "id": "E2C11",
@@ -3838,9 +3273,6 @@
           "text": "Send the call sign of the DX station three times, the words this is,then your call sign three times",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2c"
       ]
     },
     {
@@ -3867,9 +3299,6 @@
           "text": "Custom code plugs for the local trunking systems",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2c"
       ]
     },
     {
@@ -3896,18 +3325,12 @@
           "text": "APRS",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2d"
       ]
     },
     {
       "id": "E2D02",
       "front": "What is a good technique for making meteor scatter contacts?",
-      "back": "15-second timed transmission sequences with stations alternating based on location\nUse of special digital modes\nShort transmissions with rapidly repeated call signs and signal reports",
-      "tags": [
-        "e2d"
-      ]
+      "back": "15-second timed transmission sequences with stations alternating based on location\nUse of special digital modes\nShort transmissions with rapidly repeated call signs and signal reports"
     },
     {
       "id": "E2D03",
@@ -3933,9 +3356,6 @@
           "text": "JT65",
           "correct": true
         }
-      ],
-      "tags": [
-        "e2d"
       ]
     },
     {
@@ -3962,9 +3382,6 @@
           "text": "Doppler shift of beacon signals",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2d"
       ]
     },
     {
@@ -3991,9 +3408,6 @@
           "text": "Permits fast-scan TV transmissions over narrow bandwidth",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2d"
       ]
     },
     {
@@ -4020,9 +3434,6 @@
           "text": "High-speed CW identification to avoid fading",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2d"
       ]
     },
     {
@@ -4049,9 +3460,6 @@
           "text": "AMTOR",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2d"
       ]
     },
     {
@@ -4078,9 +3486,6 @@
           "text": "Connect",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2d"
       ]
     },
     {
@@ -4107,9 +3512,6 @@
           "text": "IEEE 802.11",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2d"
       ]
     },
     {
@@ -4136,9 +3538,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2d"
       ]
     },
     {
@@ -4165,9 +3564,6 @@
           "text": "Latitude and longitude",
           "correct": true
         }
-      ],
-      "tags": [
-        "e2d"
       ]
     },
     {
@@ -4194,9 +3590,6 @@
           "text": "Spread spectrum",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
@@ -4223,9 +3616,6 @@
           "text": "Final Error Correction",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
@@ -4252,9 +3642,6 @@
           "text": "It depends on the lunar phase",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
@@ -4281,9 +3668,6 @@
           "text": "The mark and space signal have been inverted",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
@@ -4310,9 +3694,6 @@
           "text": "MFSK",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
@@ -4339,18 +3720,12 @@
           "text": "1200 baud",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
       "id": "E2E07",
       "front": "What is a possible reason that attempts to initiate contact with a digital station on a clear frequency are unsuccessful?",
-      "back": "Your transmit frequency is incorrect\nThe protocol version you are using is not supported by the digital station\nAnother station you are unable to hear is using the frequency",
-      "tags": [
-        "e2e"
-      ]
+      "back": "Your transmit frequency is incorrect\nThe protocol version you are using is not supported by the digital station\nAnother station you are unable to hear is using the frequency"
     },
     {
       "id": "E2E08",
@@ -4376,9 +3751,6 @@
           "text": "AMTOR",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
@@ -4405,9 +3777,6 @@
           "text": "PSK31",
           "correct": true
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
@@ -4434,9 +3803,6 @@
           "text": "300-baud packet",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
@@ -4463,9 +3829,6 @@
           "text": "Only direct FSK can be decoded by computer",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
@@ -4492,9 +3855,6 @@
           "text": "ALE radios activate when they hear their signal echoed by back scatter",
           "correct": false
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
@@ -4521,9 +3881,6 @@
           "text": "300 baud packet",
           "correct": true
         }
-      ],
-      "tags": [
-        "e2e"
       ]
     },
     {
@@ -4550,9 +3907,6 @@
           "text": "12,000 miles, if the moon is visible by both stations",
           "correct": true
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4579,9 +3933,6 @@
           "text": "The returning echo is several hertz lower in frequency than the transmitted signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4608,9 +3959,6 @@
           "text": "When the MUF is above 30 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4637,9 +3985,6 @@
           "text": "Probability of tropospheric propagation",
           "correct": true
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4666,9 +4011,6 @@
           "text": "Sprites and jets",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4695,9 +4037,6 @@
           "text": "Wait 24 hours before attempting another communication on the band",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4724,9 +4063,6 @@
           "text": "Urban areas",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4753,9 +4089,6 @@
           "text": "The D layer",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4782,9 +4115,6 @@
           "text": "220 MHz - 450 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4811,9 +4141,6 @@
           "text": "Dust devil",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4840,9 +4167,6 @@
           "text": "2500 miles",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4869,9 +4193,6 @@
           "text": "Meteor showers concentrated in the extreme northern and southern latitudes",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4898,9 +4219,6 @@
           "text": "RTTY",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4927,9 +4245,6 @@
           "text": "Waves produced by a loop antenna",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3a"
       ]
     },
     {
@@ -4956,9 +4271,6 @@
           "text": "Propagation between points at the same latitude",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -4985,9 +4297,6 @@
           "text": "7500 miles",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -5014,9 +4323,6 @@
           "text": "Late at night",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -5043,9 +4349,6 @@
           "text": "Refracted rays and reflected waves",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -5072,9 +4375,6 @@
           "text": "6 meters to 2 meters",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -5101,9 +4401,6 @@
           "text": "6 meters",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -5130,9 +4427,6 @@
           "text": "They become phase locked",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -5159,9 +4453,6 @@
           "text": "Grayline",
           "correct": true
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -5188,9 +4479,6 @@
           "text": "Around the equinoxes, especially the fall equinox",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -5217,9 +4505,6 @@
           "text": "Signals travel faster along ionospheric chords",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -5246,9 +4531,6 @@
           "text": "Any time",
           "correct": true
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -5275,9 +4557,6 @@
           "text": "Signals reflected back toward the transmitting station",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3b"
       ]
     },
     {
@@ -5304,9 +4583,6 @@
           "text": "Evaluating high voltage sources for x-rays",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5333,9 +4609,6 @@
           "text": "An increase in the critical frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5362,9 +4635,6 @@
           "text": "NVIS",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5391,9 +4661,6 @@
           "text": "Duration of long-delayed echoes",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5420,9 +4687,6 @@
           "text": "Westward",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5449,9 +4713,6 @@
           "text": "By approximately four times the distance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5478,9 +4739,6 @@
           "text": "Class X",
           "correct": true
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5507,9 +4765,6 @@
           "text": "Waning sunspot numbers",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5536,9 +4791,6 @@
           "text": "Four times as great",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5565,9 +4817,6 @@
           "text": "The solar emission at 304 GHz, correlated to x-ray flare levels",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5594,9 +4843,6 @@
           "text": "AC current and impedance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5623,9 +4869,6 @@
           "text": "It peaks at roughly 14 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5652,9 +4895,6 @@
           "text": "Elliptical",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5681,9 +4921,6 @@
           "text": "Downward bending due to density variations in the atmosphere",
           "correct": true
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5710,9 +4947,6 @@
           "text": "Long-path propagation is likely",
           "correct": false
         }
-      ],
-      "tags": [
-        "e3c"
       ]
     },
     {
@@ -5739,9 +4973,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4a"
       ]
     },
     {
@@ -5768,9 +4999,6 @@
           "text": "SWR and time",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4a"
       ]
     },
     {
@@ -5797,9 +5025,6 @@
           "text": "A time-domain reflectometer",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4a"
       ]
     },
     {
@@ -5826,9 +5051,6 @@
           "text": "A DC voltage standard is displayed and the probe is adjusted until the displayed voltage is accurate",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4a"
       ]
     },
     {
@@ -5855,9 +5077,6 @@
           "text": "It divides a higher frequency signal so a low-frequency counter can display the input frequency",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4a"
       ]
     },
     {
@@ -5884,9 +5103,6 @@
           "text": "Excessive blanking occurs, which prevents display of the signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4a"
       ]
     },
     {
@@ -5913,9 +5129,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4a"
       ]
     },
     {
@@ -5942,9 +5155,6 @@
           "text": "An antenna analyzer",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4a"
       ]
     },
     {
@@ -5971,9 +5181,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4a"
       ]
     },
     {
@@ -6000,9 +5207,6 @@
           "text": "Logic analyzer",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4a"
       ]
     },
     {
@@ -6029,9 +5233,6 @@
           "text": "Connect the antenna feed line directly to the analyzer's connector",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4a"
       ]
     },
     {
@@ -6058,9 +5259,6 @@
           "text": "Temperature coefficient of the logic",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4b"
       ]
     },
     {
@@ -6087,9 +5285,6 @@
           "text": "When used as an ammeter, the full scale reading in amps divided by ohms per volt rating will determine the size of shunt needed",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4b"
       ]
     },
     {
@@ -6116,9 +5311,6 @@
           "text": "S22",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4b"
       ]
     },
     {
@@ -6145,9 +5337,6 @@
           "text": "S22",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4b"
       ]
     },
     {
@@ -6174,9 +5363,6 @@
           "text": "50 ohms through 1/8 wavelength, 1/4 wavelength, and 1/2 wavelength of coaxial cable",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4b"
       ]
     },
     {
@@ -6203,9 +5389,6 @@
           "text": "75 watts",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4b"
       ]
     },
     {
@@ -6232,9 +5415,6 @@
           "text": "Frequency order of the measurements",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4b"
       ]
     },
     {
@@ -6261,9 +5441,6 @@
           "text": "The resonant frequency of the circuit",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4b"
       ]
     },
     {
@@ -6290,9 +5467,6 @@
           "text": "There is more power going into the antenna",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4b"
       ]
     },
     {
@@ -6319,18 +5493,12 @@
           "text": "Modulate the transmitter using two RF signals having harmonically related frequencies and observe the RF output with a logic analyzer",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4b"
       ]
     },
     {
       "id": "E4B11",
       "front": "What can be measured with a vector network analyzer?",
-      "back": "Input impedance\nOutput impedance\nReflection coefficient",
-      "tags": [
-        "e4b"
-      ]
+      "back": "Input impedance\nOutput impedance\nReflection coefficient"
     },
     {
       "id": "E4C01",
@@ -6356,9 +5524,6 @@
           "text": "It can combine with strong signals on nearby frequencies to generate interference",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6385,9 +5550,6 @@
           "text": "A properly adjusted product detector",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6414,9 +5576,6 @@
           "text": "Frequency discrimination",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6443,9 +5602,6 @@
           "text": "The ratio in dB of the noise generated by the receiver to the theoretical minimum noise",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6472,9 +5628,6 @@
           "text": "The galactic noise contribution to minimum detectable signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6501,9 +5654,6 @@
           "text": "-148 dBm",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6530,9 +5680,6 @@
           "text": "The maximum detectable spectrum",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6559,9 +5706,6 @@
           "text": "The reference voltage of the analog-to-digital converter",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6588,9 +5732,6 @@
           "text": "Improved receiver noise figure",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6617,9 +5758,6 @@
           "text": "Multiple frequencies can be received simultaneously if desired",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6646,9 +5784,6 @@
           "text": "Atmospheric noise is generally greater than internally generated noise even after attenuation",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6675,9 +5810,6 @@
           "text": "Analog-to-digital converter sample width in bits",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6704,9 +5836,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6733,9 +5862,6 @@
           "text": "15.210 MHz",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6762,9 +5888,6 @@
           "text": "Local oscillator phase noise mixing with adjacent strong signals to create interference to desired signals",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4c"
       ]
     },
     {
@@ -6791,9 +5914,6 @@
           "text": "The minimum difference in dB between two signals which produce third-order intermodulation products greater than the noise floor",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -6820,9 +5940,6 @@
           "text": "Oscillator instability and severe audio distortion of all but the strongest received signals",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -6849,9 +5966,6 @@
           "text": "When the signals from the transmitters are reflected in phase from airplanes passing overhead",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -6878,9 +5992,6 @@
           "text": "Utilizing a Class D final amplifier",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -6907,9 +6018,6 @@
           "text": "173.35 MHz and 139.40 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -6936,9 +6044,6 @@
           "text": "Intermodulation",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -6965,9 +6070,6 @@
           "text": "Switch from fast AGC to slow AGC",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -6994,9 +6096,6 @@
           "text": "Positive feedback",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -7023,9 +6122,6 @@
           "text": "To allow selection of the optimum RF amplifier device",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -7052,9 +6148,6 @@
           "text": "A pair of 1 mW input signals will produce a third-order intermodulation product that is 40 dB stronger than the input signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -7081,9 +6174,6 @@
           "text": "Odd-order intermodulation produces three products for every input signal within the band of interest",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -7110,9 +6200,6 @@
           "text": "Squelch gain rollback",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4d"
       ]
     },
     {
@@ -7139,18 +6226,12 @@
           "text": "Ringing in the DSP filter will completely remove the spaces between the CW characters",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4e"
       ]
     },
     {
       "id": "E4E02",
       "front": "What types of noise can often be reduced with a digital signal processing noise filter?",
-      "back": "Broadband white noise\nIgnition noise\nPower line noise",
-      "tags": [
-        "e4e"
-      ]
+      "back": "Broadband white noise\nIgnition noise\nPower line noise"
     },
     {
       "id": "E4E03",
@@ -7176,9 +6257,6 @@
           "text": "Signals that have a sharply peaked frequency distribution",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4e"
       ]
     },
     {
@@ -7205,9 +6283,6 @@
           "text": "By connecting the radio's power leads directly to the battery and by installing coaxial capacitors in line with the alternator leads",
           "correct": true
         }
-      ],
-      "tags": [
-        "e4e"
       ]
     },
     {
@@ -7234,9 +6309,6 @@
           "text": "By using a ground-fault current interrupter in the circuit used to power the motor",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4e"
       ]
     },
     {
@@ -7263,9 +6335,6 @@
           "text": "A whining type noise that continually pulses off and on",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4e"
       ]
     },
     {
@@ -7292,9 +6361,6 @@
           "text": "Tying all ground connections to a common point resulting in differential-mode currents in the shield",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4e"
       ]
     },
     {
@@ -7321,9 +6387,6 @@
           "text": "Return current",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4e"
       ]
     },
     {
@@ -7350,18 +6413,12 @@
           "text": "FM signals can no longer be demodulated",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4e"
       ]
     },
     {
       "id": "E4E10",
       "front": "What might be the cause of a loud roaring or buzzing AC line interference that comes and goes at intervals?",
-      "back": "Arcing contacts in a thermostatically controlled device\nA defective doorbell or doorbell transformer inside a nearby residence\nA malfunctioning illuminated advertising display",
-      "tags": [
-        "e4e"
-      ]
+      "back": "Arcing contacts in a thermostatically controlled device\nA defective doorbell or doorbell transformer inside a nearby residence\nA malfunctioning illuminated advertising display"
     },
     {
       "id": "E4E11",
@@ -7387,9 +6444,6 @@
           "text": "Your station receiver IF amplifier stage is defective",
           "correct": false
         }
-      ],
-      "tags": [
-        "e4e"
       ]
     },
     {
@@ -7416,9 +6470,6 @@
           "text": "Resistance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7445,9 +6496,6 @@
           "text": "The frequency at which the reactive impedance equals the resistive impedance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7474,9 +6522,6 @@
           "text": "Approximately equal to circuit resistance",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7503,9 +6548,6 @@
           "text": "High compared to the circuit resistance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7532,9 +6574,6 @@
           "text": "It has no effect on impedance matching",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7561,9 +6600,6 @@
           "text": "It equals 2 multiplied by pi, multiplied by frequency, multiplied by inductance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7590,9 +6626,6 @@
           "text": "L/R",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7619,9 +6652,6 @@
           "text": "The voltage and current are 180 degrees out of phase",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7648,9 +6678,6 @@
           "text": "Reactance of the inductance multiplied by the reactance of the capacitance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7677,9 +6704,6 @@
           "text": "Reactance of the inductance multiplied by the reactance of the capacitance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7706,9 +6730,6 @@
           "text": "23.67 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7735,9 +6756,6 @@
           "text": "15.7 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7764,9 +6782,6 @@
           "text": "Phase shift can become uncontrolled",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7793,9 +6808,6 @@
           "text": "1.78 MHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7822,9 +6834,6 @@
           "text": "Higher self-resonant frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7851,9 +6860,6 @@
           "text": "7.12 MHz",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5a"
       ]
     },
     {
@@ -7880,9 +6886,6 @@
           "text": "A time factor of one",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -7909,9 +6912,6 @@
           "text": "B",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -7938,9 +6938,6 @@
           "text": "Square the magnitude and subtract 90 degrees from the angle",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -7967,9 +6964,6 @@
           "text": "220 seconds",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -7996,9 +6990,6 @@
           "text": "It becomes the reciprocal",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -8025,9 +7016,6 @@
           "text": "A measure of the efficiency of a transformer",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -8054,9 +7042,6 @@
           "text": "68.2 degrees with the voltage lagging the current",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -8083,9 +7068,6 @@
           "text": "76 degrees with the voltage lagging the current",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -8112,9 +7094,6 @@
           "text": "Current leads voltage by 90 degrees",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -8141,9 +7120,6 @@
           "text": "Voltage and current are in phase",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -8170,9 +7146,6 @@
           "text": "76 degrees with the voltage leading the current",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -8199,9 +7172,6 @@
           "text": "The inverse of Q factor",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5b"
       ]
     },
     {
@@ -8228,9 +7198,6 @@
           "text": "Omega",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5c"
       ]
     },
     {
@@ -8257,9 +7224,6 @@
           "text": "By Y and G values",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5c"
       ]
     },
     {
@@ -8286,9 +7250,6 @@
           "text": "A negative phase angle",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5c"
       ]
     },
     {
@@ -8315,9 +7276,6 @@
           "text": "Rectangular coordinates",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5c"
       ]
     },
     {
@@ -8344,9 +7302,6 @@
           "text": "Far field diagram",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5c"
       ]
     },
     {
@@ -8373,9 +7328,6 @@
           "text": "25 ohms resistance in series with 50 ohms capacitive reactance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5c"
       ]
     },
     {
@@ -8402,9 +7354,6 @@
           "text": "On the horizontal axis",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5c"
       ]
     },
     {
@@ -8431,9 +7380,6 @@
           "text": "Polar coordinates",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5c"
       ]
     },
     {
@@ -8460,9 +7406,6 @@
           "text": "The X axis represents the magnitude and the Y axis represents the phase angle",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5c"
       ]
     },
     {
@@ -8498,9 +7441,6 @@
           "text": "Point 6",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5c"
       ],
       "figure_dependent": true
     },
@@ -8538,9 +7478,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e5c"
-      ],
       "figure_dependent": true
     },
     {
@@ -8577,9 +7514,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e5c"
-      ],
       "figure_dependent": true
     },
     {
@@ -8606,9 +7540,6 @@
           "text": "Thermal effects on the surface of the conductor decrease the impedance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8635,9 +7566,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8664,9 +7592,6 @@
           "text": "Precision printed circuit conductors above a ground plane that provide constant impedance interconnects at microwave frequencies",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8693,9 +7618,6 @@
           "text": "To reduce noise figure",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8722,9 +7644,6 @@
           "text": "0.577",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8751,9 +7670,6 @@
           "text": "In a circle around the conductor",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8780,9 +7696,6 @@
           "text": "1.42 mW",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8809,9 +7722,6 @@
           "text": "600 watts",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8838,9 +7748,6 @@
           "text": "It is dissipated in the formation of inductive and capacitive fields",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8867,9 +7774,6 @@
           "text": "By multiplying the reactive power by the power factor",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8896,9 +7800,6 @@
           "text": "1.73",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8925,9 +7826,6 @@
           "text": "50 watts",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8954,9 +7852,6 @@
           "text": "200 watts",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -8983,9 +7878,6 @@
           "text": "Power consumed in circuit Q",
           "correct": false
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -9012,9 +7904,6 @@
           "text": "0.707",
           "correct": true
         }
-      ],
-      "tags": [
-        "e5d"
       ]
     },
     {
@@ -9041,9 +7930,6 @@
           "text": "In very low-frequency RF circuits",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6a"
       ]
     },
     {
@@ -9070,9 +7956,6 @@
           "text": "Insulated gate",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6a"
       ]
     },
     {
@@ -9099,9 +7982,6 @@
           "text": "Excess holes in P-type material combine with the electrons in N-type material, converting the entire diode into an insulator",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6a"
       ]
     },
     {
@@ -9128,9 +8008,6 @@
           "text": "Donor impurity",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6a"
       ]
     },
     {
@@ -9157,9 +8034,6 @@
           "text": "They are both high impedance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6a"
       ]
     },
     {
@@ -9186,9 +8060,6 @@
           "text": "The switching speed",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6a"
       ]
     },
     {
@@ -9215,9 +8086,6 @@
           "text": "Base-to-emitter voltage of approximately 0.6 to 0.7 volts",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6a"
       ]
     },
     {
@@ -9244,9 +8112,6 @@
           "text": "Alpha cutoff frequency",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6a"
       ]
     },
     {
@@ -9273,9 +8138,6 @@
           "text": "Any FET for which holes are the majority carriers",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6a"
       ]
     },
     {
@@ -9311,9 +8173,6 @@
           "text": "6",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6a"
       ],
       "figure_dependent": true
     },
@@ -9351,9 +8210,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e6a"
-      ],
       "figure_dependent": true
     },
     {
@@ -9380,9 +8236,6 @@
           "text": "To reduce the chance of static damage to the gate",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6a"
       ]
     },
     {
@@ -9409,9 +8262,6 @@
           "text": "An internal capacitance that varies with the applied voltage",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6b"
       ]
     },
     {
@@ -9438,9 +8288,6 @@
           "text": "Less forward voltage drop",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6b"
       ]
     },
     {
@@ -9467,9 +8314,6 @@
           "text": "Inductive bias",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6b"
       ]
     },
     {
@@ -9496,9 +8340,6 @@
           "text": "Zener diode",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6b"
       ]
     },
     {
@@ -9525,9 +8366,6 @@
           "text": "Low junction capacitance",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6b"
       ]
     },
     {
@@ -9554,9 +8392,6 @@
           "text": "As a VHF/UHF mixer or detector",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6b"
       ]
     },
     {
@@ -9583,9 +8418,6 @@
           "text": "Charge carrier depletion",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6b"
       ]
     },
     {
@@ -9612,9 +8444,6 @@
           "text": "Thermionic emission diode",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6b"
       ]
     },
     {
@@ -9641,9 +8470,6 @@
           "text": "As a high-voltage rectifier",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6b"
       ]
     },
     {
@@ -9680,9 +8506,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e6b"
-      ],
       "figure_dependent": true
     },
     {
@@ -9709,9 +8532,6 @@
           "text": "Capacitance of an RF coupling capacitor",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6b"
       ]
     },
     {
@@ -9738,9 +8558,6 @@
           "text": "To increase the sensitivity",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6c"
       ]
     },
     {
@@ -9767,9 +8584,6 @@
           "text": "The feedback loop becomes unstable",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6c"
       ]
     },
     {
@@ -9796,9 +8610,6 @@
           "text": "Proprietary logic devices manufactured by Tri-State Devices",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6c"
       ]
     },
     {
@@ -9825,9 +8636,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6c"
       ]
     },
     {
@@ -9854,9 +8662,6 @@
           "text": "Lower power consumption",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6c"
       ]
     },
     {
@@ -9883,9 +8688,6 @@
           "text": "Bandwidth is very limited",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6c"
       ]
     },
     {
@@ -9912,9 +8714,6 @@
           "text": "A resistor connected to an op-amp output that prevents signals from exceeding the power supply voltage",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6c"
       ]
     },
     {
@@ -9951,9 +8750,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e6c"
-      ],
       "figure_dependent": true
     },
     {
@@ -9980,9 +8776,6 @@
           "text": "A type of transistor whose gain can be changed by digital logic circuits",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6c"
       ]
     },
     {
@@ -10018,9 +8811,6 @@
           "text": "4",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6c"
       ],
       "figure_dependent": true
     },
@@ -10058,9 +8848,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e6c"
-      ],
       "figure_dependent": true
     },
     {
@@ -10087,9 +8874,6 @@
           "text": "Temporary changes of the core permeability could result",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10116,9 +8900,6 @@
           "text": "Motional inductance and loss resistance in series, paralleled with motional capacitance and a capacitor representing electrode and stray capacitance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10145,9 +8926,6 @@
           "text": "Increased conductivity in the presence of light",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10174,9 +8952,6 @@
           "text": "Cobalt and aluminum",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10203,9 +8978,6 @@
           "text": "Ferrite toroids are easier to use with surface mount technology",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10232,9 +9004,6 @@
           "text": "Permeability",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10261,9 +9030,6 @@
           "text": "Stabilizing current",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10290,9 +9056,6 @@
           "text": "Powdered-iron cores use smaller diameter wire for the same inductance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10319,9 +9082,6 @@
           "text": "Steel-core toroids",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10348,9 +9108,6 @@
           "text": "Toroidal cores have lower Q characteristics",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10377,9 +9134,6 @@
           "text": "Powdered iron",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10406,9 +9160,6 @@
           "text": "Adjacent inductors become over-coupled",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10435,9 +9186,6 @@
           "text": "Non-linear core hysteresis",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6d"
       ]
     },
     {
@@ -10464,9 +9212,6 @@
           "text": "Lower transconductance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6e"
       ]
     },
     {
@@ -10493,9 +9238,6 @@
           "text": "SOT",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6e"
       ]
     },
     {
@@ -10522,9 +9264,6 @@
           "text": "Gallium nitride",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6e"
       ]
     },
     {
@@ -10551,9 +9290,6 @@
           "text": "10 ohms",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6e"
       ]
     },
     {
@@ -10580,9 +9316,6 @@
           "text": "-20 dBm",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6e"
       ]
     },
     {
@@ -10609,9 +9342,6 @@
           "text": "Controlled gain, low noise figure, and constant input and output impedance over the specified frequency range",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6e"
       ]
     },
     {
@@ -10638,9 +9368,6 @@
           "text": "Microstrip",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6e"
       ]
     },
     {
@@ -10667,9 +9394,6 @@
           "text": "Directly to the bias voltage (VCC IN) lead",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6e"
       ]
     },
     {
@@ -10696,18 +9420,12 @@
           "text": "Surface mount",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6e"
       ]
     },
     {
       "id": "E6E10",
       "front": "What advantage does surface-mount technology offer at RF compared to using through-hole components?",
-      "back": "Smaller circuit area\nShorter circuit-board traces\nComponents have less parasitic inductance and capacitance",
-      "tags": [
-        "e6e"
-      ]
+      "back": "Smaller circuit area\nShorter circuit-board traces\nComponents have less parasitic inductance and capacitance"
     },
     {
       "id": "E6E11",
@@ -10733,9 +9451,6 @@
           "text": "A total of two rows of connecting pins placed on opposite sides of the package (Dual In-line Package)",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6e"
       ]
     },
     {
@@ -10762,9 +9477,6 @@
           "text": "Unsuitable for combining analog and digital signals",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6e"
       ]
     },
     {
@@ -10791,9 +9503,6 @@
           "text": "Holes",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6f"
       ]
     },
     {
@@ -10820,9 +9529,6 @@
           "text": "It becomes unstable",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6f"
       ]
     },
     {
@@ -10849,9 +9555,6 @@
           "text": "An LED and a phototransistor",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6f"
       ]
     },
     {
@@ -10878,9 +9581,6 @@
           "text": "The tendency of a battery to discharge when exposed to light",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6f"
       ]
     },
     {
@@ -10907,9 +9607,6 @@
           "text": "A device for generating RTTY signals by means of a rotating light source",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6f"
       ]
     },
     {
@@ -10936,9 +9633,6 @@
           "text": "A liquid semiconductor",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6f"
       ]
     },
     {
@@ -10965,9 +9659,6 @@
           "text": "A semiconductor passive delay line",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6f"
       ]
     },
     {
@@ -10994,9 +9685,6 @@
           "text": "Optoisolators eliminate the effects of reflected light in the control circuit",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6f"
       ]
     },
     {
@@ -11023,9 +9711,6 @@
           "text": "The relative fraction of light that is converted to current",
           "correct": true
         }
-      ],
-      "tags": [
-        "e6f"
       ]
     },
     {
@@ -11052,9 +9737,6 @@
           "text": "Copper oxide",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6f"
       ]
     },
     {
@@ -11081,9 +9763,6 @@
           "text": "12 V",
           "correct": false
         }
-      ],
-      "tags": [
-        "e6f"
       ]
     },
     {
@@ -11110,9 +9789,6 @@
           "text": "A bipolar amplifier",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7a"
       ]
     },
     {
@@ -11139,9 +9815,6 @@
           "text": "It decodes a binary number for display on a seven-segment LED display",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7a"
       ]
     },
     {
@@ -11168,9 +9841,6 @@
           "text": "A multiplexer",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7a"
       ]
     },
     {
@@ -11197,9 +9867,6 @@
           "text": "8",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7a"
       ]
     },
     {
@@ -11226,9 +9893,6 @@
           "text": "Astable multivibrator",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7a"
       ]
     },
     {
@@ -11255,9 +9919,6 @@
           "text": "It maintains a constant output voltage, regardless of variations in the input voltage",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7a"
       ]
     },
     {
@@ -11284,9 +9945,6 @@
           "text": "It produces logic 0 at its output only when all inputs are logic 1",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7a"
       ]
     },
     {
@@ -11313,9 +9971,6 @@
           "text": "It produces logic 1 at its output if all inputs are logic 0",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7a"
       ]
     },
     {
@@ -11342,9 +9997,6 @@
           "text": "It produces logic 1 at its output if only one input is logic 1",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7a"
       ]
     },
     {
@@ -11371,9 +10023,6 @@
           "text": "A table of logic symbols that indicate the logic states of an op-amp",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7a"
       ]
     },
     {
@@ -11400,9 +10049,6 @@
           "text": "Positive Logic",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7a"
       ]
     },
     {
@@ -11429,9 +10075,6 @@
           "text": "Less than 180 degrees",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11458,9 +10101,6 @@
           "text": "A frequency doubling amplifier",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11487,9 +10127,6 @@
           "text": "A temperature compensating load resistor to improve linearity",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11516,9 +10153,6 @@
           "text": "At a point where the load line intersects the zero bias current curve",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11545,9 +10179,6 @@
           "text": "Use a phase inverter in the output filter",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11574,9 +10205,6 @@
           "text": "Class AB",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11603,9 +10231,6 @@
           "text": "Signal distortion and excessive bandwidth",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11632,9 +10257,6 @@
           "text": "By feeding an in-phase component of the output back to the input",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11661,9 +10283,6 @@
           "text": "The tuning capacitor is adjusted for minimum plate current, and the loading capacitor is adjusted for maximum permissible plate current",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11699,9 +10318,6 @@
           "text": "Feedback",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ],
       "figure_dependent": true
     },
@@ -11739,9 +10355,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "e7b"
-      ],
       "figure_dependent": true
     },
     {
@@ -11778,9 +10391,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e7b"
-      ],
       "figure_dependent": true
     },
     {
@@ -11807,9 +10417,6 @@
           "text": "An amplifier with a low impedance output that follows the base input voltage",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11836,9 +10443,6 @@
           "text": "Switching amplifiers use push-pull circuits",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11865,9 +10469,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11894,9 +10495,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11923,9 +10521,6 @@
           "text": "Because they maintain the sidebands, thus causing multiple duplicate signals",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11952,9 +10547,6 @@
           "text": "Low bandwidth",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7b"
       ]
     },
     {
@@ -11981,9 +10573,6 @@
           "text": "A capacitor is connected between the input and ground, another capacitor is connected between the output and ground, and an inductor is connected between input and output",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12010,9 +10599,6 @@
           "text": "It is a notch filter",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12039,9 +10625,6 @@
           "text": "Greater transformation range",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12068,9 +10651,6 @@
           "text": "Reactive currents are dissipated in matched resistances",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12097,9 +10677,6 @@
           "text": "A Chebyshev filter",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12126,9 +10703,6 @@
           "text": "Gradual passband rolloff with extreme stop band ripple",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12155,9 +10729,6 @@
           "text": "A matching network in which all components are isolated from ground",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12184,9 +10755,6 @@
           "text": "The amplitude of the signals passing through the filter",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12213,9 +10781,6 @@
           "text": "A filter with narrow bandwidth and steep skirts made using quartz crystals ~~",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12242,9 +10807,6 @@
           "text": "An L-C filter",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12271,9 +10833,6 @@
           "text": "Noise factor",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12300,9 +10859,6 @@
           "text": "Pi-networks provide balanced input and output",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7c"
       ]
     },
     {
@@ -12329,9 +10885,6 @@
           "text": "The conduction of a control element is varied to maintain a constant output voltage",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7d"
       ]
     },
     {
@@ -12358,9 +10911,6 @@
           "text": "It gives a ramp voltage at its output",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7d"
       ]
     },
     {
@@ -12387,9 +10937,6 @@
           "text": "A varactor diode",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7d"
       ]
     },
     {
@@ -12416,9 +10963,6 @@
           "text": "A shunt current source",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7d"
       ]
     },
     {
@@ -12445,9 +10989,6 @@
           "text": "A shunt regulator",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7d"
       ]
     },
     {
@@ -12483,9 +11024,6 @@
           "text": "It provides D1 with current",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7d"
       ],
       "figure_dependent": true
     },
@@ -12523,9 +11061,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e7d"
-      ],
       "figure_dependent": true
     },
     {
@@ -12562,9 +11097,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e7d"
-      ],
       "figure_dependent": true
     },
     {
@@ -12591,9 +11123,6 @@
           "text": "Matching of day and night charge rates",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7d"
       ]
     },
     {
@@ -12620,9 +11149,6 @@
           "text": "It uses a large power factor compensation capacitor to recover power from the unused portion of the AC cycle",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7d"
       ]
     },
     {
@@ -12649,9 +11175,6 @@
           "text": "Maintains nearly constant output voltage over a wide range of load current",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7d"
       ]
     },
     {
@@ -12678,9 +11201,6 @@
           "text": "Maximum that the output voltage may decrease at rated load",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7d"
       ]
     },
     {
@@ -12707,18 +11227,12 @@
           "text": "Output voltage multiplied by output current",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7d"
       ]
     },
     {
       "id": "E7D14",
       "front": "What is the purpose of connecting equal-value resistors across power supply filter capacitors connected in series?",
-      "back": "Equalize the voltage across each capacitor\nDischarge the capacitors when voltage is removed\nProvide a minimum load on the supply",
-      "tags": [
-        "e7d"
-      ]
+      "back": "Equalize the voltage across each capacitor\nDischarge the capacitors when voltage is removed\nProvide a minimum load on the supply"
     },
     {
       "id": "E7D15",
@@ -12744,9 +11258,6 @@
           "text": "To allow the filter capacitors to charge gradually",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7d"
       ]
     },
     {
@@ -12773,9 +11284,6 @@
           "text": "A balanced modulator on the oscillator",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7e"
       ]
     },
     {
@@ -12802,9 +11310,6 @@
           "text": "To produce PM or FM signals by using an electrically variable inductance or capacitance",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7e"
       ]
     },
     {
@@ -12831,9 +11336,6 @@
           "text": "A circuit for detecting FM signals",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7e"
       ]
     },
     {
@@ -12860,9 +11362,6 @@
           "text": "By driving a product detector with a DSB signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7e"
       ]
     },
     {
@@ -12889,9 +11388,6 @@
           "text": "A pre-emphasis network",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7e"
       ]
     },
     {
@@ -12918,9 +11414,6 @@
           "text": "To remove third-order distortion products",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7e"
       ]
     },
     {
@@ -12947,9 +11440,6 @@
           "text": "The basic oscillator frequency in an FM transmitter that is multiplied to increase the deviation and carrier frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7e"
       ]
     },
     {
@@ -12976,9 +11466,6 @@
           "text": "1.414 and 0.707 times the input frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7e"
       ]
     },
     {
@@ -13005,9 +11492,6 @@
           "text": "A beat frequency is generated",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7e"
       ]
     },
     {
@@ -13034,9 +11518,6 @@
           "text": "By sensing the change of reactance in the diode with respect to frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7e"
       ]
     },
     {
@@ -13063,9 +11544,6 @@
           "text": "Phase comparator",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7e"
       ]
     },
     {
@@ -13092,9 +11570,6 @@
           "text": "A switching mixer is used to generate I and Q signals directly from the RF input",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13121,9 +11596,6 @@
           "text": "A phase-inverting filter",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13150,9 +11622,6 @@
           "text": "An elliptical filter",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13179,9 +11648,6 @@
           "text": "Signals are combined in quadrature phase relationship",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13208,9 +11674,6 @@
           "text": "At four times the rate of the highest frequency component of the signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13237,9 +11700,6 @@
           "text": "10 bits",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13266,9 +11726,6 @@
           "text": "Converting 8-bit data to 16-bit data",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13295,9 +11752,6 @@
           "text": "Removing unnecessary significant digits",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13324,9 +11778,6 @@
           "text": "It notches out the sampling frequency to avoid sampling errors",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13353,9 +11804,6 @@
           "text": "Processor latency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13382,9 +11830,6 @@
           "text": "Missing codes and jitter",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13411,9 +11856,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13440,9 +11882,6 @@
           "text": "Provide incremental signal delays for filter algorithms",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13469,9 +11908,6 @@
           "text": "Double-precision math routines",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7f"
       ]
     },
     {
@@ -13498,9 +11934,6 @@
           "text": "1000 ohms",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7g"
       ]
     },
     {
@@ -13527,9 +11960,6 @@
           "text": "Undesired oscillations added to the desired signal",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7g"
       ]
     },
     {
@@ -13556,9 +11986,6 @@
           "text": "Very high",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7g"
       ]
     },
     {
@@ -13585,9 +12012,6 @@
           "text": "The potential between the amplifier input terminals of the op-amp in an open loop condition",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7g"
       ]
     },
     {
@@ -13614,9 +12038,6 @@
           "text": "Increase both gain and Q",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7g"
       ]
     },
     {
@@ -13643,9 +12064,6 @@
           "text": "The frequency at which the amplifier's offset voltage is zero",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7g"
       ]
     },
     {
@@ -13682,9 +12100,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e7g"
-      ],
       "figure_dependent": true
     },
     {
@@ -13711,9 +12126,6 @@
           "text": "It does not vary with frequency",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7g"
       ]
     },
     {
@@ -13749,9 +12161,6 @@
           "text": "-2.3 volts",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7g"
       ],
       "figure_dependent": true
     },
@@ -13789,9 +12198,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e7g"
-      ],
       "figure_dependent": true
     },
     {
@@ -13828,9 +12234,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e7g"
-      ],
       "figure_dependent": true
     },
     {
@@ -13857,9 +12260,6 @@
           "text": "A RF amplifier used in the UHF and microwave regions",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7g"
       ]
     },
     {
@@ -13886,9 +12286,6 @@
           "text": "Colpitts, Hartley and Pierce",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -13915,9 +12312,6 @@
           "text": "Excess loading of the microphone by an oscillator",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -13944,9 +12338,6 @@
           "text": "Through a neutralizing capacitor",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -13973,9 +12364,6 @@
           "text": "Through a neutralizing capacitor",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -14002,9 +12390,6 @@
           "text": "Through a quartz crystal",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -14031,9 +12416,6 @@
           "text": "Negative feedback and balanced feedback",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -14060,9 +12442,6 @@
           "text": "Mechanically isolate the oscillator circuitry from its enclosure",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -14089,9 +12468,6 @@
           "text": "Non-inductive resistors",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -14118,9 +12494,6 @@
           "text": "A diode-switching matrix synthesizer",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -14147,9 +12520,6 @@
           "text": "Frequently used receiver and transmitter frequencies",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -14176,9 +12546,6 @@
           "text": "Nyquist limit noise",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -14205,18 +12572,12 @@
           "text": "Bias the crystal at a specified current",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
       "id": "E7H13",
       "front": "What is a technique for providing highly accurate and stable oscillators needed for microwave transmission and reception?",
-      "back": "Use a GPS signal reference\nUse a rubidium stabilized reference oscillator\nUse a temperature-controlled high Q dielectric resonator",
-      "tags": [
-        "e7h"
-      ]
+      "back": "Use a GPS signal reference\nUse a rubidium stabilized reference oscillator\nUse a temperature-controlled high Q dielectric resonator"
     },
     {
       "id": "E7H14",
@@ -14242,9 +12603,6 @@
           "text": "An electronic circuit consisting of a precision push-pull amplifier with a differential input",
           "correct": false
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -14271,9 +12629,6 @@
           "text": "Frequency synthesis, FM demodulation",
           "correct": true
         }
-      ],
-      "tags": [
-        "e7h"
       ]
     },
     {
@@ -14300,9 +12655,6 @@
           "text": "Differential analysis",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8a"
       ]
     },
     {
@@ -14329,9 +12681,6 @@
           "text": "Phase reversal",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8a"
       ]
     },
     {
@@ -14358,9 +12707,6 @@
           "text": "A cosine wave",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8a"
       ]
     },
     {
@@ -14387,9 +12733,6 @@
           "text": "A method of decimation by randomly skipping samples",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8a"
       ]
     },
     {
@@ -14416,9 +12759,6 @@
           "text": "A true-RMS calculating meter",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8a"
       ]
     },
     {
@@ -14445,9 +12785,6 @@
           "text": "100 to 1",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8a"
       ]
     },
     {
@@ -14474,9 +12811,6 @@
           "text": "Amplifier gain",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8a"
       ]
     },
     {
@@ -14503,9 +12837,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8a"
       ]
     },
     {
@@ -14532,9 +12863,6 @@
           "text": "256",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8a"
       ]
     },
     {
@@ -14561,9 +12889,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8a"
       ]
     },
     {
@@ -14590,9 +12915,6 @@
           "text": "Power factor",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8a"
       ]
     },
     {
@@ -14619,9 +12941,6 @@
           "text": "The bandwidth of the transmitted signal divided by the modulating signal frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8b"
       ]
     },
     {
@@ -14648,9 +12967,6 @@
           "text": "It does not depend on the RF carrier frequency",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8b"
       ]
     },
     {
@@ -14677,9 +12993,6 @@
           "text": "1000",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8b"
       ]
     },
     {
@@ -14706,9 +13019,6 @@
           "text": "1/3",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8b"
       ]
     },
     {
@@ -14735,9 +13045,6 @@
           "text": "1.67",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8b"
       ]
     },
     {
@@ -14764,9 +13071,6 @@
           "text": "47",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8b"
       ]
     },
     {
@@ -14793,9 +13097,6 @@
           "text": "OFDM signals are not allowed on amateur bands",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8b"
       ]
     },
     {
@@ -14822,9 +13123,6 @@
           "text": "A digital modulation technique using subcarriers at frequencies chosen to avoid intersymbol interference",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8b"
       ]
     },
     {
@@ -14851,9 +13149,6 @@
           "text": "The ratio of the highest audio modulating frequency to the average audio modulating frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8b"
       ]
     },
     {
@@ -14880,9 +13175,6 @@
           "text": "Two or more information streams are merged into a digital combiner, which then pulse position modulates the transmitter",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8b"
       ]
     },
     {
@@ -14909,9 +13201,6 @@
           "text": "Two or more signals are quadrature modulated to increase bandwidth efficiency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8b"
       ]
     },
     {
@@ -14938,9 +13227,6 @@
           "text": "By varying the frequency shift of the transmitted signal according to a predefined algorithm",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -14967,9 +13253,6 @@
           "text": "The number of characters carried per second by the station-to-station link",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -14996,9 +13279,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -15025,9 +13305,6 @@
           "text": "Use of trapezoidal data pulses",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -15054,9 +13331,6 @@
           "text": "104 Hz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -15083,9 +13357,6 @@
           "text": "1.0 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -15112,9 +13383,6 @@
           "text": "5.76 kHz",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -15141,9 +13409,6 @@
           "text": "If errors are detected, a retransmission is requested",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -15170,9 +13435,6 @@
           "text": "Gray code",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -15199,9 +13461,6 @@
           "text": "Using forward error correction",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -15228,9 +13487,6 @@
           "text": "Baud is only used for RTTY",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -15257,9 +13513,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8c"
       ]
     },
     {
@@ -15286,9 +13539,6 @@
           "text": "If interference is detected by the receiver it will signal the transmitter to change frequencies",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8d"
       ]
     },
     {
@@ -15315,9 +13565,6 @@
           "text": "Phase compandored spread spectrum",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8d"
       ]
     },
     {
@@ -15344,9 +13591,6 @@
           "text": "The frequency of the transmitted signal is changed very rapidly according to a pseudorandom sequence also used by the receiving station",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8d"
       ]
     },
     {
@@ -15373,9 +13617,6 @@
           "text": "Limits data speed",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8d"
       ]
     },
     {
@@ -15402,9 +13643,6 @@
           "text": "High-pass filters at the transmitter output",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8d"
       ]
     },
     {
@@ -15431,9 +13669,6 @@
           "text": "Some types of errors can be detected",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8d"
       ]
     },
     {
@@ -15460,9 +13695,6 @@
           "text": "Excessive transmit audio levels",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8d"
       ]
     },
     {
@@ -15489,9 +13721,6 @@
           "text": "Intermodulation Distortion (IMD)",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8d"
       ]
     },
     {
@@ -15518,9 +13747,6 @@
           "text": "-30 dB",
           "correct": true
         }
-      ],
-      "tags": [
-        "e8d"
       ]
     },
     {
@@ -15547,9 +13773,6 @@
           "text": "Baudot uses 7 data bits per character, ASCII uses 8; Baudot has no letters/figures shift code, ASCII uses 2 letters/figures shift codes",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8d"
       ]
     },
     {
@@ -15576,9 +13799,6 @@
           "text": "It uses one character as a shift code to send numeric and special characters",
           "correct": false
         }
-      ],
-      "tags": [
-        "e8d"
       ]
     },
     {
@@ -15605,9 +13825,6 @@
           "text": "A spacecraft antenna used to direct signals toward Earth",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15634,9 +13851,6 @@
           "text": "286 watts",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15663,9 +13877,6 @@
           "text": "The resistance in the atmosphere that an antenna must overcome to be able to radiate a signal",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15692,9 +13903,6 @@
           "text": "The input power level",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15721,9 +13929,6 @@
           "text": "Radiation resistance plus loss resistance",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15750,9 +13955,6 @@
           "text": "300 watts",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15779,9 +13981,6 @@
           "text": "63.2 watts",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15808,9 +14007,6 @@
           "text": "The angle formed between two imaginary lines drawn through the element ends",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15837,9 +14033,6 @@
           "text": "Effective radiated power divided by transmitter output",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15866,9 +14059,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15895,9 +14085,6 @@
           "text": "Take-off angle",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15924,9 +14111,6 @@
           "text": "2.79 dB",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15953,9 +14137,6 @@
           "text": "Apparent power",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9a"
       ]
     },
     {
@@ -15991,9 +14172,6 @@
           "text": "30 degrees",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9b"
       ],
       "figure_dependent": true
     },
@@ -16031,9 +14209,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e9b"
-      ],
       "figure_dependent": true
     },
     {
@@ -16069,9 +14244,6 @@
           "text": "24 dB",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9b"
       ],
       "figure_dependent": true
     },
@@ -16109,9 +14281,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e9b"
-      ],
       "figure_dependent": true
     },
     {
@@ -16147,9 +14316,6 @@
           "text": "Polarization",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9b"
       ],
       "figure_dependent": true
     },
@@ -16187,9 +14353,6 @@
           "correct": false
         }
       ],
-      "tags": [
-        "e9b"
-      ],
       "figure_dependent": true
     },
     {
@@ -16216,9 +14379,6 @@
           "text": "The radiation from the isotropic antenna is 2.15 dB stronger than that from the directional antenna",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9b"
       ]
     },
     {
@@ -16245,9 +14405,6 @@
           "text": "The region where the shape of the antenna pattern is independent of distance",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9b"
       ]
     },
     {
@@ -16274,9 +14431,6 @@
           "text": "Calculus differentiation with respect to physical properties",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9b"
       ]
     },
     {
@@ -16303,9 +14457,6 @@
           "text": "A wire is modeled as a series of segments, each having a distinct value of voltage across it",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9b"
       ]
     },
     {
@@ -16332,9 +14483,6 @@
           "text": "The antenna will become mechanically unstable",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9b"
       ]
     },
     {
@@ -16361,9 +14509,6 @@
           "text": "A figure-8 oriented along the axis of the array",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16390,9 +14535,6 @@
           "text": "Omni-directional",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16419,9 +14561,6 @@
           "text": "A Figure-8 end-fire along the axis of the array",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16448,9 +14587,6 @@
           "text": "The front-to-back ratio decreases",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16477,9 +14613,6 @@
           "text": "A multiband dipole antenna using one-way circular polarization for frequency diversity",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16506,9 +14639,6 @@
           "text": "It decreases the ground loss",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16535,9 +14665,6 @@
           "text": "450 ohms",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16564,9 +14691,6 @@
           "text": "A dipole configured to provide forward gain",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16593,9 +14717,6 @@
           "text": "A wide band dipole using shorted coaxial cable for the radiating elements and fed with aÿ4:1 balun",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16622,9 +14743,6 @@
           "text": "A vertical array capable of quickly changing the direction of maximum radiation by changing phasing lines",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16651,9 +14769,6 @@
           "text": "The low-angle radiation increases",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16680,9 +14795,6 @@
           "text": "An end-fed folded dipole antenna",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16709,9 +14821,6 @@
           "text": "The horizontal beamwidth decreases",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16738,9 +14847,6 @@
           "text": "The horizontal beamwidth increases in the uphill direction",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9c"
       ]
     },
     {
@@ -16767,9 +14873,6 @@
           "text": "6 dB",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -16796,9 +14899,6 @@
           "text": "Arrange two Yagis collinear to each other with the driven elements fed 180 degrees out of phase",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -16825,9 +14925,6 @@
           "text": "At a voltage node",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -16854,9 +14951,6 @@
           "text": "To minimize the Q",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -16883,9 +14977,6 @@
           "text": "The SWR is reduced",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -16912,9 +15003,6 @@
           "text": "It is unchanged if the loading coil is located at a voltage maximum point",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -16941,9 +15029,6 @@
           "text": "Improved radiation efficiency",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -16970,9 +15055,6 @@
           "text": "More common-mode current is present on the feed line",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -16999,9 +15081,6 @@
           "text": "To cancel capacitive reactance",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -17028,9 +15107,6 @@
           "text": "The radiation resistance increases and the capacitive reactance increases",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -17057,9 +15133,6 @@
           "text": "Solid wire",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -17086,9 +15159,6 @@
           "text": "An electrically short connection to 3 or 4 interconnected ground rods via a series RF choke",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9d"
       ]
     },
     {
@@ -17115,9 +15185,6 @@
           "text": "The stub matching system",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9e"
       ]
     },
     {
@@ -17144,9 +15211,6 @@
           "text": "The stub match",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9e"
       ]
     },
     {
@@ -17173,9 +15237,6 @@
           "text": "The stub match",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9e"
       ]
     },
     {
@@ -17202,9 +15263,6 @@
           "text": "To transform the antenna impedance to a higher value",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9e"
       ]
     },
     {
@@ -17231,9 +15289,6 @@
           "text": "The driven element radiation resistance must be higher than the characteristic impedance of the transmission line",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9e"
       ]
     },
     {
@@ -17260,9 +15315,6 @@
           "text": "450 ohms",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9e"
       ]
     },
     {
@@ -17289,9 +15341,6 @@
           "text": "Dielectric constant",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9e"
       ]
     },
     {
@@ -17318,9 +15367,6 @@
           "text": "It is used to feed low-impedance loads from a high-impedance source",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9e"
       ]
     },
     {
@@ -17347,9 +15393,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9e"
       ]
     },
     {
@@ -17376,9 +15419,6 @@
           "text": "Connect a 1/2 wavelength shorted stub of 75-ohm cable in parallel with the 50-ohm cable where it attaches to the antenna",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9e"
       ]
     },
     {
@@ -17405,9 +15445,6 @@
           "text": "It creates a low-angle radiation pattern",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9e"
       ]
     },
     {
@@ -17434,9 +15471,6 @@
           "text": "The velocity of the wave in the transmission line divided by the velocity of light in a vacuum",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
@@ -17463,9 +15497,6 @@
           "text": "The center conductor resistivity",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
@@ -17492,9 +15523,6 @@
           "text": "Electrical signals move more slowly in a coaxial cable than in air",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
@@ -17521,9 +15549,6 @@
           "text": "The same as the output impedance of the generator",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
@@ -17550,9 +15575,6 @@
           "text": "3.5 meters",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
@@ -17579,9 +15601,6 @@
           "text": "13.3 meters",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
@@ -17608,18 +15627,12 @@
           "text": "Lower velocity factor",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
       "id": "E9F08",
       "front": "What is a significant difference between foam dielectric coaxial cable and solid dielectric cable, assuming all other parameters are the same?",
-      "back": "Foam dielectric has lower safe operating voltage limits\nFoam dielectric has lower loss per unit of length\nFoam dielectric has higher velocity factor",
-      "tags": [
-        "e9f"
-      ]
+      "back": "Foam dielectric has lower safe operating voltage limits\nFoam dielectric has lower loss per unit of length\nFoam dielectric has higher velocity factor"
     },
     {
       "id": "E9F09",
@@ -17645,9 +15658,6 @@
           "text": "5.2 meters",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
@@ -17674,9 +15684,6 @@
           "text": "Zero",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
@@ -17703,9 +15710,6 @@
           "text": "Infinite",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
@@ -17732,9 +15736,6 @@
           "text": "Very low impedance",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
@@ -17761,9 +15762,6 @@
           "text": "The same as the generator output impedance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9f"
       ]
     },
     {
@@ -17790,9 +15788,6 @@
           "text": "Radio propagation",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9g"
       ]
     },
     {
@@ -17819,9 +15814,6 @@
           "text": "Resistance lines and reactance chords",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9g"
       ]
     },
     {
@@ -17848,9 +15840,6 @@
           "text": "Trigonometric functions",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9g"
       ]
     },
     {
@@ -17877,9 +15866,6 @@
           "text": "Voltage and impedance",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9g"
       ]
     },
     {
@@ -17906,9 +15892,6 @@
           "text": "Determine the loss/100 feet of a transmission line, given the velocity factor and conductor materials",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9g"
       ]
     },
     {
@@ -17944,9 +15927,6 @@
           "text": "Polar axis",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9g"
       ],
       "figure_dependent": true
     },
@@ -17984,9 +15964,6 @@
           "correct": true
         }
       ],
-      "tags": [
-        "e9g"
-      ],
       "figure_dependent": true
     },
     {
@@ -18013,9 +15990,6 @@
           "text": "Reassigning prime center with regard to the reactance axis",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9g"
       ]
     },
     {
@@ -18042,9 +16016,6 @@
           "text": "Radiation-pattern circles",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9g"
       ]
     },
     {
@@ -18071,9 +16042,6 @@
           "text": "Points with constant reactance",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9g"
       ]
     },
     {
@@ -18100,9 +16068,6 @@
           "text": "In fractions of antenna electrical frequency",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9g"
       ]
     },
     {
@@ -18129,9 +16094,6 @@
           "text": "It should be one or more wavelengths long",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9h"
       ]
     },
     {
@@ -18158,9 +16120,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9h"
       ]
     },
     {
@@ -18187,9 +16146,6 @@
           "text": "Forward gain compared to average gain over the entire hemisphere",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9h"
       ]
     },
     {
@@ -18216,9 +16172,6 @@
           "text": "It increases signal strength by providing a better match to the feed line",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9h"
       ]
     },
     {
@@ -18245,9 +16198,6 @@
           "text": "All these choices are correct",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9h"
       ]
     },
     {
@@ -18274,9 +16224,6 @@
           "text": "A fixed receiving station uses three different antennas to plot the location of the signal source",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9h"
       ]
     },
     {
@@ -18303,9 +16250,6 @@
           "text": "To prevent receiver overload which reduces pattern nulls",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9h"
       ]
     },
     {
@@ -18332,9 +16276,6 @@
           "text": "It provides diversity reception that cancels multipath signals",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9h"
       ]
     },
     {
@@ -18361,9 +16302,6 @@
           "text": "A stealth antenna built to look like a flagpole",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9h"
       ]
     },
     {
@@ -18390,9 +16328,6 @@
           "text": "By increasing the number of turns and/or the area",
           "correct": true
         }
-      ],
-      "tags": [
-        "e9h"
       ]
     },
     {
@@ -18419,9 +16354,6 @@
           "text": "High radiation angle",
           "correct": false
         }
-      ],
-      "tags": [
-        "e9h"
       ]
     }
   ]
