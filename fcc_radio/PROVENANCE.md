@@ -240,6 +240,27 @@ bytes ride on the front side (`front.media`).
   Card counts (423 / 454 / 622), ids, order, options, figures and the manifest
   rows are unchanged; the diff is the added deck-level `tag_definitions` and the
   added per-card `tags` alone.
+- 2026-12-13 (one topic-level edge per radio pool; job `card-t_8b5704fe`). Each
+  radio deck now declares a **single** `tag_dependencies` edge: its components
+  topic waits on electrical principles. Technician — `electrical-components`
+  requires `electrical-principles`; General — `circuit-components` requires
+  `electrical-principles` (the G5/G6 pair); Extra — `circuit-components` requires
+  `electrical-principles` (the E5/E6 pair). `mode` stays the default (`all`), so
+  the prerequisite topic is introduced once **every** card carrying it has been
+  reviewed once — exactly the holdback this is meant to show. **The edge is
+  DESIGNED, not derived:** the FCC/NCVEC pools are *sectioned*, not ordered — a
+  pool lists its subelements (T1 … T0) and their groups as a flat set of related
+  questions and declares no prerequisite between them — so nothing upstream
+  states this order; it is an editorial judgement that a student meets the
+  components topic (resistors, capacitors, inductors) only after the electrical
+  quantities those components act on. Both slugs are the eighth re-emission's own
+  topic slugs (`card-t_0927cbd2`), read off each deck's `tag_definitions`, never
+  a retired group code. **Exactly one edge per pack, and no second edge** — not
+  antennas, not propagation, not safety: the point of "a very small order" is
+  that a student meets one real ordering and the rest of each deck stays free.
+  Card counts (423 / 454 / 622), ids, order, options, figures,
+  `tag_definitions` and the manifest rows are unchanged; the diff is the added
+  deck-level `tag_dependencies` block alone.
 
 ## License
 

@@ -54,6 +54,13 @@
       "label": "Electrical Safety"
     }
   ],
+  "tag_dependencies": {
+    "electrical-components": {
+      "requires": [
+        "electrical-principles"
+      ]
+    }
+  },
   "cards": [
     {
       "id": "T0A01",

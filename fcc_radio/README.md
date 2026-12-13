@@ -35,8 +35,13 @@ subelement is the question id's first two characters (`T5D03` → `T5`, `E7A05` 
 document — `{"slug": "electrical-principles", "label": "Electrical Principles"}`
 — so a display reads the title and not the slug. The question **group** code
 (`T5D` → `t5d`) these packs briefly carried was retired: a pool's own numbering is
-not a topic a student recognises. There is **no tag hierarchy** and **no order**:
-no second tag level, no `tag_dependencies`, no holdback graph. A card is addressed
+not a topic a student recognises. There is **no tag hierarchy** — no second tag
+level. Each deck declares **one designed order, and no second edge**: its
+components topic waits on electrical principles (Technician `electrical-components`
+requires `electrical-principles`; General and Extra `circuit-components` requires
+`electrical-principles`), and nothing else is gated — the rest of each deck stays
+free. The pools are *sectioned*, not ordered, so the edge is an editorial
+judgement, not a derived fact ([PROVENANCE.md](PROVENANCE.md)). A card is addressed
 by its stable id (`T1A01`, …) as well as its topic.
 
 ## The format
@@ -63,6 +68,9 @@ document from a pack manifest (`learn-me-pack-manifest`).
   "tag_definitions": [
     {"slug": "electrical-principles", "label": "Electrical Principles"}
   ],
+  "tag_dependencies": {
+    "circuit-components": {"requires": ["electrical-principles"]}
+  },
   "cards": [
     {
       "id": "E5C10",

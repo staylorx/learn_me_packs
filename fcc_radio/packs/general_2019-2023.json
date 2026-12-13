@@ -54,6 +54,13 @@
       "label": "Electrical and RF Safety"
     }
   ],
+  "tag_dependencies": {
+    "circuit-components": {
+      "requires": [
+        "electrical-principles"
+      ]
+    }
+  },
   "cards": [
     {
       "id": "G0A01",

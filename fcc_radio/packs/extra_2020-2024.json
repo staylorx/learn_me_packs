@@ -54,6 +54,13 @@
       "label": "Safety"
     }
   ],
+  "tag_dependencies": {
+    "circuit-components": {
+      "requires": [
+        "electrical-principles"
+      ]
+    }
+  },
   "cards": [
     {
       "id": "E0A01",
