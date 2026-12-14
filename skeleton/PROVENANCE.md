@@ -62,23 +62,67 @@ association (*Sternum → Rib*) with the relation left unstated, it carried
 developmental and overly broad parents, and it had no pictures, which made the
 terms hard to tell apart.
 
-This pack replaces it: 103 cards, 35 of them illustrated. The card ids changed,
+This pack replaces it: 103 cards, 35 of them illustrated (grown to 129 cards and
+46 plates by the completeness rebuild recorded below). The card ids changed,
 so importing it **adds** the new cards beside the old ones — remove the earlier
 `us-skeleton` import before importing this pack.
 
-## The one-label rewrite
+## The labeling — one slug vocabulary, the card's region chain
 
 The engine folded its three label words (`scope`, `domain`, free-form `tags`)
 into one slug vocabulary, and the document gained its own marker — so the flat
-`skeleton` + `anatomy` pair every card carried is gone. Each card now carries
-**one real tag: its top skeletal branch, `axial` or `appendicular`**, read from
-the deck's own UBERON `part_of` tree (the skull, the vertebral column and the
-thoracic cage are axial; the limbs and their girdles are appendicular), and the
-deck declares the two branches once in `tag_definitions`. The card about the
-skeleton **as a whole** belongs to neither branch and is left **untagged**, so it
-is served whichever branch is studied. The document is marked
-`"spec": "learn-me-deck-document"` + `"version": 1` at the top. Card ids, wording,
-the 103 count and the 35 pictures are unchanged.
+`skeleton` + `anatomy` pair every card carried is gone, and the document is
+marked `"spec": "learn-me-deck-document"` + `"version": 1` at the top.
+
+Each card carries the **chain of containing regions** it sits in, read off the
+deck's own UBERON `part_of` tree, innermost last: a frontal bone is `axial` ›
+`skull` › `neurocranium`, a metacarpal `appendicular` › `upper-limb` › `hand`,
+and a region card ends the chain with its own slug. A run can be narrowed to any
+of them, so a coarse cut (`axial`) and a fine one (`facial-skeleton`) both work
+off the same vocabulary. The eighteen slugs are declared once at deck level in
+`tag_definitions`, each with a human-readable label. The card about the skeleton
+**as a whole** belongs to no region and is left **untagged**, so it is served
+whichever region is studied.
+
+(An earlier pass carried a single tag — the top branch, `axial` or
+`appendicular` — which lost every finer group; the chain replaced it.)
+
+## Completeness — a card for every bone (2026-12-14)
+
+The deck originally stopped short of the full skeleton: four facial bones, the
+auditory ossicles, and everything distal to the carpal and tarsal groups had no
+card. This rebuild closes that gap and states the deck's own boundary of
+granularity.
+
+- **Added** (13 structures, 26 cards — a *part of* card and a *clue* card each):
+  the **zygomatic** (`UBERON:0001683`), **palatine** (`UBERON:0001682`),
+  **inferior nasal concha** (`UBERON:0005922`) and **vomer** (`UBERON:0002396`)
+  of the facial skeleton; the **malleus** (`UBERON:0001689`), **incus**
+  (`UBERON:0001688`) and **stapes** (`UBERON:0001687`); the **metacarpals**
+  (`UBERON:0002374`) and **hand phalanges** (`UBERON:0001436`); the
+  **metatarsals** (`UBERON:0001448`) and **foot phalanges** (`UBERON:0001449`).
+- **Two new regions** the tree was missing: the **hand** (`UBERON:0002398`) and
+  the **foot** (`UBERON:0002387`), each with its *locate* and *clue* pair, so the
+  metacarpals/phalanges and metatarsals/phalanges have an immediate parent.
+- **Re-parented**: the **carpal bones** now read *part of the hand* (was *the
+  upper limb*) and the **tarsal bones** *part of the foot* (was *the lower
+  limb*), so the hand and foot each hold their full set. The card ids did not
+  change, so a re-import refreshes the two answers in place.
+- **Grouping is the deck's stated granularity**: small multiples that read as one
+  structure — the carpals, the metacarpals, the tarsals, the metatarsals, and the
+  phalanges of the hand and of the foot — are one card each, not one card per
+  bone, exactly as the carpals and tarsals already were.
+- **Illustration**: each new *part of* card carries a Gray's Anatomy (1918)
+  plate of its structure on the answer side (zygomatic `Gray166`, palatine
+  `Gray168`, inferior nasal concha `Gray171`, vomer `Gray174`, malleus
+  `Gray916`, incus `Gray917`, stapes `Gray918`, metacarpals `Gray230`,
+  hand phalanges `Gray220`, metatarsals `Gray285`, foot phalanges `Gray269`),
+  fetched from Wikimedia Commons and processed exactly as the rest (greyscale on
+  white, ≤ 640 px wide, 16-colour PNG, inline base64, handle = SHA-256 of the
+  bytes).
+- **Tags**: the labeling moved from the single top branch to the full region
+  chain (previous section); the chain and the eighteen `tag_definitions` came in
+  with this rebuild. Card count 103 → **129**; illustrated 35 → **46**.
 
 ## Verification
 
@@ -86,6 +130,13 @@ Imported end-to-end through the engine's own `JsonDeckParser` with a media store
 wired (throwaway test, since removed): **103/103 cards imported, no issues
 reported, 35 cards carrying a picture**, and the sternum card answers *the
 thoracic cage*.
+
+Re-verified after the completeness rebuild (2026-12-14): `learn_me deck import`
+of the current file into a scratch store reports **129/129 cards, 0 collisions,
+no issues**; `study list` reads back 129 cards, all on `sm2`, **46 carrying a
+picture** (the original 35 plus the 11 new plates); the new cards answer
+correctly (the metacarpals card reads *part of the hand*), and the re-parented
+carpal and tarsal *part of* cards now answer *the hand* and *the foot*.
 
 ## License
 

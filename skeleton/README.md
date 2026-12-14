@@ -27,6 +27,14 @@ region it belongs to, and from a description back to the name — and each card
 carries the **immediate** anatomical parent rather than everything UBERON's
 `part_of` closure drags in.
 
+**Coverage.** Every named bone or bone group of the adult skeleton has its own
+pair of cards: the eight cranial bones, the fourteen facial bones, the six
+auditory ossicles and the hyoid, the vertebra, the sacrum and the coccyx, the
+ribs and the sternum, the two girdles, and the limb bones down to the hand and
+the foot. Small multiples that read as one structure — the carpals, the
+metacarpals, the tarsals, the metatarsals, and the phalanges of the hand and of
+the foot — are **one card each**, not one card per bone.
+
 **Media.** The locate cards carry a public-domain **Gray's Anatomy (1918)**
 plate of the structure on the answer side, so flipping a card shows what the
 term actually is. The plates travel inline (base64) with a caption naming the
@@ -60,8 +68,10 @@ come back the same deck. A side is its words, its media, or both.
   "source": "Curated human-skeleton hierarchy from the UBERON anatomy ontology, illustrated with Gray's Anatomy (1918) plates",
   "provenance": { "source_url": "https://www.ebi.ac.uk/ols4/ontologies/uberon" },
   "tag_definitions": [
-    { "slug": "axial", "label": "axial" },
-    { "slug": "appendicular", "label": "appendicular" }
+    { "slug": "axial", "label": "Axial Skeleton" },
+    { "slug": "appendicular", "label": "Appendicular Skeleton" },
+    { "slug": "skull", "label": "Skull" },
+    { "slug": "thoracic-cage", "label": "Thoracic Cage" }
   ],
   "cards": [
     {
@@ -79,27 +89,32 @@ come back the same deck. A side is its words, its media, or both.
           }
         ]
       },
-      "tags": ["axial"],
+      "tags": ["axial", "thoracic-cage"],
       "bok_references": "UBERON:0000975"
     }
   ]
 }
 ```
 
-### The labeling — the top branch
+### The labeling — the card's place in the tree
 
-Every structure card carries **one tag: the skeleton's top branch it belongs to**
-under the deck's own UBERON `part_of` tree — `axial` (the skull, the vertebral
-column, the thoracic cage and the bones in them) or `appendicular` (the limbs and
-their girdles, and the bones in them). The branch is the deck's unit of study: a
-run is narrowed to one branch by hand, in the app — never the default, and no
-pack-tool verb serves a card. The two branches are declared once at deck level in
-`tag_definitions`.
+Every structure card carries the skeleton's **chain of containing regions** as
+tags, innermost last — each tag is the slug of a region in the deck's own UBERON
+`part_of` tree. A frontal bone sits in the neurocranium, in the skull, in the
+axial skeleton, so it is tagged `axial`, `skull`, `neurocranium`; a metacarpal
+sits in the hand, in the upper limb, in the appendicular skeleton, so it is
+tagged `appendicular`, `upper-limb`, `hand`. A **region card carries its own
+chain**, ending in its own slug (the hand card ends `…hand`). Narrowing a run to
+any one of them — by hand, in the app; never the default, and no pack-tool verb
+serves a card — selects that region and everything inside it, so `axial` still
+reaches the whole axial half and `facial-skeleton` reaches just the face. The
+slugs are declared once at deck level in `tag_definitions`, each with a
+human-readable label (`facial-skeleton` reads *Facial Skeleton*).
 
 The card about the skeleton **as a whole** — the root of the tree, which belongs
-to neither branch — carries no tag, so it is served whatever branch a run is
-narrowed to. A card whose branch cannot be read from its own tree is left untagged
-the same way.
+to no region — carries no tag, so it is served whatever region a run is narrowed
+to. A card whose place cannot be read from its own tree is left untagged the same
+way.
 
 ### Card fields
 
@@ -108,7 +123,7 @@ the same way.
 | `id` | `<deck>-<structure>-<kind>`, stable per fact so a re-import reuses the card. |
 | `front` | The prompt — text, or `{text, media}` when a side carries a picture. |
 | `back` | The answer — text, or `{text, media}`. |
-| `tags` | The card's top skeletal branch — `axial` or `appendicular`; a card about the skeleton as a whole carries none. |
+| `tags` | The card's chain of containing regions (slugs), innermost last — e.g. `["axial","skull","facial-skeleton"]`; the skeleton-as-a-whole card carries none. |
 | `bok_references` | The `UBERON:xxxx` id the fact came from, when it came from UBERON. |
 
 ### Why JSON (not YAML)
